@@ -1,0 +1,22 @@
+{
+  "address": "9Bjiimy2keHk1XQ3eNexjRdsMSZHEX2VTj4MmfTBpL3i",
+  "name": "Madou.TV",
+  "symbol": "M.D,TV",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "4DeqSNNHMtakKVfuzpCc2o4DesDHquFpxrRFmb5sy6uVaAgcDTB16M8mxYqRLfij6WASG7X8q2KH3NxhELSjhhfK",
+  "first_mint_time": 1737116496,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "3eS8SJF41mkDjRMnmtUGv153kmRLtjMdtbgMgS888mUSGTQK3Wb57xLtSVPSokgG2qF4eqYyJzJBnTiDUXC2h5nQ",
+  "created_time": 1737116493,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "940557438816849",
+  "price": 3.053035549932729e-08,
+  "market_total": 2,
+  "market_cap": 30.530330353692715,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7w7EdKfS2HoPaESUF7vx7dt9uxz4VEov7zhP518KYH32",
+  "firstPool_createdAt": "2025-01-17T12:38:35Z"
+}

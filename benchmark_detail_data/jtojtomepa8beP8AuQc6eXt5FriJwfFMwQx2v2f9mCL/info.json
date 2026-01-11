@@ -1,0 +1,22 @@
+{
+  "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+  "name": "JITO",
+  "symbol": "JTO",
+  "decimals": 9,
+  "holder": 79807,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "Pay5KQqvaPxEey8xdibLiB3WfGfdKo3SfPreuSXeGWm",
+  "create_tx": "4f6au7kCHT41kEtHmrvPzktJiZEuj8d4aa7jeuu8UoNMYMRXR5NcijqrqiyDCrUDwHfLNvpVQ5GBUmjdLQCwPfN1",
+  "created_time": 1701117684,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999649181683943",
+  "price": 1.0883026584865816,
+  "market_total": 97,
+  "market_cap": 1088302276.6900756,
+  "fdv": 1088087472.5789707,
+  "liquidity": 609155.4759152711,
+  "firstPool_id": "BRLLmdtPGuuFn3BU6orYw4KHaohAEptBToi3dwRUnHQZ",
+  "firstPool_createdAt": "2023-12-06T18:05:29Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "AMF2cioTWvbMjU2UBEc8SybZxGsGd8qhzuHCt3yrdRiT",
+  "name": "Smawt Bob",
+  "symbol": "SMAWT",
+  "decimals": 6,
+  "holder": 8,
+  "first_mint_tx": "K5rnVDycNfAbMfNsMXj779gTHJPZQxhK12NvsxKVRxNRqiGs9yHj4C9QHvLBM6CUhj6ggEdfWuPNWBe4MXLaHd5",
+  "first_mint_time": 1737124691,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "56R7e2Fh8fCo9toDeVWPpmWs3hUdFKQ3PHnvUV94yPk1Hqg9PMNU6T71fjNcs68isp5fNgpzPY36AnDzM3jV3sdB",
+  "created_time": 1737124685,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "948799835526793",
+  "price": 5.714774573832034e-08,
+  "market_total": 2,
+  "market_cap": 57.14774533204227,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "2m8onuCYXxgNqs8Cwte2hPJcfg6wTgbL2h2sbirb9oA5",
+  "firstPool_createdAt": "2025-01-17T15:23:49Z"
+}

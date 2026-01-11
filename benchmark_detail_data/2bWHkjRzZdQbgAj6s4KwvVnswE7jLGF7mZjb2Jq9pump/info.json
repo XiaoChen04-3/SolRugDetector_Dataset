@@ -1,0 +1,22 @@
+{
+  "address": "2bWHkjRzZdQbgAj6s4KwvVnswE7jLGF7mZjb2Jq9pump",
+  "name": "Netflix's Pangolin",
+  "symbol": "Kulu",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "tTdk1GCimBdzK2xhvJDpfXswHLb3NLMF9KuDx7sQvxazdV4sbXMJ1WuYPFbfDczJr3geNDDYLznYvPaYUSb3vhq",
+  "first_mint_time": 1745516711,
+  "creator": "gtaPm2UoHkc9smB7kNgST8To8mrTGX5T7fes8rtcWZR",
+  "create_tx": "tTdk1GCimBdzK2xhvJDpfXswHLb3NLMF9KuDx7sQvxazdV4sbXMJ1WuYPFbfDczJr3geNDDYLznYvPaYUSb3vhq",
+  "created_time": 1745516711,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "295236935446067",
+  "price": 4.908746291787175e-06,
+  "market_total": 1,
+  "market_cap": 49087.46291787175,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "DFeZADDF4c3ycRRCtoacJHRam8855Sp2WMph8eBMJG8Z",
+  "firstPool_createdAt": "2025-04-24T17:47:16Z"
+}

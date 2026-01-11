@@ -1,0 +1,22 @@
+{
+  "address": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump",
+  "name": "Bertram The Pomeranian",
+  "symbol": "Bert",
+  "decimals": 6,
+  "holder": 25332,
+  "first_mint_tx": "2vKHAK9jSXmmTsVjTTSywxqUeuHQAFMCeGihEakGMRyBhM8VXkeE3pX1WwAMCJZcbUxtAaPGTbYWo4ANt52AGBMN",
+  "first_mint_time": 1727735800,
+  "creator": "z4qkPueeSmcEx1qJPCcrFBAkmz2NoWNXkbLfhsFqiBi",
+  "create_tx": "2vKHAK9jSXmmTsVjTTSywxqUeuHQAFMCeGihEakGMRyBhM8VXkeE3pX1WwAMCJZcbUxtAaPGTbYWo4ANt52AGBMN",
+  "created_time": 1727735800,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "978059459737968",
+  "price": 0.03940950999570162,
+  "market_total": 65,
+  "market_cap": 38544844.05493397,
+  "fdv": 38571055.19381658,
+  "liquidity": 1149173.497756802,
+  "firstPool_id": "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump",
+  "firstPool_createdAt": "2024-09-30T22:36:40Z"
+}

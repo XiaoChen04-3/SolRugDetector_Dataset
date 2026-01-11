@@ -1,0 +1,22 @@
+{
+  "address": "F3LsxRH7TVu3QB5ZQBVraKYo6NzpMAK9fd3cyhLGsWmi",
+  "name": "TrumpPump",
+  "symbol": "TrumpPump",
+  "decimals": 9,
+  "holder": 19,
+  "first_mint_tx": "2SQmsBvMCNpBnEo5wPyFftyzzJBvQWJu8VDrzWSPd7iaAcHdAg1tG5ih2U1oK1TueH4Bg5nqvxkGhhgd1npYKryT",
+  "first_mint_time": 1748278701,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "2SQmsBvMCNpBnEo5wPyFftyzzJBvQWJu8VDrzWSPd7iaAcHdAg1tG5ih2U1oK1TueH4Bg5nqvxkGhhgd1npYKryT",
+  "created_time": 1748278701,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999965180964915668",
+  "price": 6.604143101435054e-08,
+  "market_total": 1,
+  "market_cap": 66.04143101435054,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GEECw5dgAhzUngfaWW8f8Yn49hUKtq1apkiTRji6NPD4",
+  "firstPool_createdAt": "2025-05-26T17:00:13Z"
+}

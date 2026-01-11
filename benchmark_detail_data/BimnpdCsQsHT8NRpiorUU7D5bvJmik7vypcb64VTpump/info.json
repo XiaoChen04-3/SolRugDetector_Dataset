@@ -1,0 +1,22 @@
+{
+  "address": "BimnpdCsQsHT8NRpiorUU7D5bvJmik7vypcb64VTpump",
+  "name": "auto fun",
+  "symbol": "AUTO",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "4N91s3pcZsjmvsQyvkVKL8X5Zue1JrZdC1AkJEUcNzpt6goNyHiwLJBLu8mJN3xaTwaoVbBob85ucwJxpgTvNN5H",
+  "first_mint_time": 1745516355,
+  "creator": "GfHViFGvDqhzbaRHYmCgJ9SmBSqQ4gPxDdRfSw1VK1qR",
+  "create_tx": "4N91s3pcZsjmvsQyvkVKL8X5Zue1JrZdC1AkJEUcNzpt6goNyHiwLJBLu8mJN3xaTwaoVbBob85ucwJxpgTvNN5H",
+  "created_time": 1745516355,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "92892073403",
+  "price": 1.174592501577072e-07,
+  "market_total": 1,
+  "market_cap": 1174.592501577072,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "9Qrx1ScpaY2iZ8E5iAnrZRRjBqrQyEruMwgWmXjtHXDf",
+  "firstPool_createdAt": "2025-04-24T17:40:36Z"
+}

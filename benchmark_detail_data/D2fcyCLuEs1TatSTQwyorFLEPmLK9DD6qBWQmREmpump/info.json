@@ -1,0 +1,22 @@
+{
+  "address": "D2fcyCLuEs1TatSTQwyorFLEPmLK9DD6qBWQmREmpump",
+  "name": "fin",
+  "symbol": "fin",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "nDekX5mWxDs6oKRacQdFhxqo2ExAirx7yBUqnBd3uURXGQ21TvfyvAebaiPcbbmaTz3nW1mVr8uS7NQPMepoxTa",
+  "first_mint_time": 1747937898,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "nDekX5mWxDs6oKRacQdFhxqo2ExAirx7yBUqnBd3uURXGQ21TvfyvAebaiPcbbmaTz3nW1mVr8uS7NQPMepoxTa",
+  "created_time": 1747937898,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.04706434366595e-06,
+  "market_total": 1,
+  "market_cap": 5047.06434366595,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "D2fcyCLuEs1TatSTQwyorFLEPmLK9DD6qBWQmREmpump",
+  "firstPool_createdAt": "2025-05-22T18:18:18Z"
+}

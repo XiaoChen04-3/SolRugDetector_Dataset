@@ -1,0 +1,22 @@
+{
+  "address": "83kGGSggYGP2ZEEyvX54SkZR1kFn84RgGCDyptbDbonk",
+  "name": "wechat doge",
+  "symbol": "旺柴",
+  "decimals": 6,
+  "holder": 5953,
+  "first_mint_tx": "2EPZvi175zBMTbxp3kdGwPVTifLkhdUxj5eQxRWfNzH7tok2xv7Ntp24NYwNPVnm9DMCDS8GW3cthkT2huHpT5Va",
+  "first_mint_time": 1751611293,
+  "creator": "Fv11VKRcn2SuWrpqojAsnpeuzFCN6d93JToZ2Z5C38DN",
+  "create_tx": "2EPZvi175zBMTbxp3kdGwPVTifLkhdUxj5eQxRWfNzH7tok2xv7Ntp24NYwNPVnm9DMCDS8GW3cthkT2huHpT5Va",
+  "created_time": 1751611293,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999757848350603",
+  "price": 0.0030698586594303363,
+  "market_total": 28,
+  "market_cap": 3069116.1589760245,
+  "fdv": 3062822.2800754216,
+  "liquidity": 247840.22209591162,
+  "firstPool_id": "83kGGSggYGP2ZEEyvX54SkZR1kFn84RgGCDyptbDbonk",
+  "firstPool_createdAt": "2025-07-04T06:41:33Z"
+}

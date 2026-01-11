@@ -1,0 +1,22 @@
+{
+  "address": "FQ81CKigPutgei6iUXPdK6zFWNfBxx1PaQGEmxBiPump",
+  "name": "PlayStation",
+  "symbol": "PS",
+  "decimals": 6,
+  "holder": 12,
+  "first_mint_tx": "3NjDrVtNbb8q9GWh5QwHaPkJBTdUtUwsPP4xK8Z7wGDLV89wSkFDMuEheZFQvBgk9uDisEouuJDz4P513vdjSd8K",
+  "first_mint_time": 1745467202,
+  "creator": "45V5mhPtBEhKcQwvtTgv9f3iKkr8JABZ3TKxKDuCcgbc",
+  "create_tx": "3NjDrVtNbb8q9GWh5QwHaPkJBTdUtUwsPP4xK8Z7wGDLV89wSkFDMuEheZFQvBgk9uDisEouuJDz4P513vdjSd8K",
+  "created_time": 1745467202,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "239629247531",
+  "price": 1.8085714324001785e-05,
+  "market_total": 1,
+  "market_cap": 3616.8869319831874,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "75o2iJmEDEZ9TWDwad6zu4NxHJgDtzC81822cxrmrG6q",
+  "firstPool_createdAt": "2025-04-24T04:02:13Z"
+}

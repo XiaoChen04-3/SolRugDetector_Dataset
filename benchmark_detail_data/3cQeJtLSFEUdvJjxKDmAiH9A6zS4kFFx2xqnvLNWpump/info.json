@@ -1,0 +1,22 @@
+{
+  "address": "3cQeJtLSFEUdvJjxKDmAiH9A6zS4kFFx2xqnvLNWpump",
+  "name": "creative bits AI",
+  "symbol": "CBAI",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "5urjNnEYaCXQgeeHNfCHYBZ2NmSW43PtQ7fJPwGP64jeRE4VcabvTputHr9EQ8uPG7TMkdAKdKxG49hJA2XQfsU2",
+  "first_mint_time": 1745169692,
+  "creator": "BHR4y8oEq5q4wtXkvekVcWYJaFUkVyMrsDzxVr1JjsFD",
+  "create_tx": "5urjNnEYaCXQgeeHNfCHYBZ2NmSW43PtQ7fJPwGP64jeRE4VcabvTputHr9EQ8uPG7TMkdAKdKxG49hJA2XQfsU2",
+  "created_time": 1745169692,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "145380416106",
+  "price": 0.0004945705523100413,
+  "market_total": 1,
+  "market_cap": 71.90087268860805,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "HHJisjYXphdTq4WMVXgzrP2m1LW7pa6W9rooeGiGX4CZ",
+  "firstPool_createdAt": "2025-04-20T17:23:14Z"
+}

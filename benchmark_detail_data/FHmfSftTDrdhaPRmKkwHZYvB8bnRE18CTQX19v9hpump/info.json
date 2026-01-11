@@ -1,0 +1,22 @@
+{
+  "address": "FHmfSftTDrdhaPRmKkwHZYvB8bnRE18CTQX19v9hpump",
+  "name": "StopTrump",
+  "symbol": "StopTrump",
+  "decimals": 6,
+  "holder": 820,
+  "first_mint_tx": "5et2oMYXBdZ9QrLAb4XExZRk2edfdtAen7FbvKoDndmahv1r6PHtqVsmH56w2EZeRCVi9gqqUHb4fN3d7sucaCAX",
+  "first_mint_time": 1738173119,
+  "creator": "DuSnSyRvz6J5MFDMLDTZJiVMgfy7oc7WTguWFKh8KGKw",
+  "create_tx": "5et2oMYXBdZ9QrLAb4XExZRk2edfdtAen7FbvKoDndmahv1r6PHtqVsmH56w2EZeRCVi9gqqUHb4fN3d7sucaCAX",
+  "created_time": 1738173119,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999656943000752",
+  "price": 7.215645668775257e-06,
+  "market_total": 1,
+  "market_cap": 7213.335348227976,
+  "fdv": 7209.669510429606,
+  "liquidity": 5197.226416932115,
+  "firstPool_id": "FHmfSftTDrdhaPRmKkwHZYvB8bnRE18CTQX19v9hpump",
+  "firstPool_createdAt": "2025-01-29T17:51:59Z"
+}

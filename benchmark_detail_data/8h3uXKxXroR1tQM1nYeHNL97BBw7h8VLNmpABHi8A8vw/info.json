@@ -1,0 +1,22 @@
+{
+  "address": "8h3uXKxXroR1tQM1nYeHNL97BBw7h8VLNmpABHi8A8vw",
+  "name": "$BABYLANDWOLF",
+  "symbol": "$BLW",
+  "decimals": 6,
+  "holder": 11,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "8LcZrMUCJ3Ldonhu1AyHXbWga7Ed5oVi34BQ2PwZYvTW",
+  "create_tx": "4JVkHVg7811QPebq5aTqgaH7g4bTkQ1AVhabdBYCckwq6yt1gH6sHHp7nr4JMrCV61434DfQ8mB3H5iBSgUtSBLM",
+  "created_time": 1709924421,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "963160187372284",
+  "price": null,
+  "market_total": 2,
+  "market_cap": null,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "6AzcN43WLwrSGF5teEHYhiHpaRcjHYYLtFLx5jPLbXvj",
+  "firstPool_createdAt": "2024-06-10T06:20:37.396Z"
+}

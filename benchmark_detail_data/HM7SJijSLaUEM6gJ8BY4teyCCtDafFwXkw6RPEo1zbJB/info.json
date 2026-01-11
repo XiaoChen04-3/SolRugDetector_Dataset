@@ -1,0 +1,22 @@
+{
+  "address": "HM7SJijSLaUEM6gJ8BY4teyCCtDafFwXkw6RPEo1zbJB",
+  "name": "neur.sh",
+  "symbol": "NEUR",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "2RgiaZHZmdoGDAnRPgVkQiyDA1c6UBHtU6tRypABUEyJSqbjNUhRwD5Nah8KhGBcWcq9bxHgh3zvucs6YLVyRZ7d",
+  "first_mint_time": 1737114131,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "3uoRFr2XRod6AemAAVo7vN7FLtxd6nunuXeCRpDChBZodezf4Q22YBAYEUCErxTqhVNQpHpQLVNQwtVTLAbDSPZB",
+  "created_time": 1737114129,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "905764702573935",
+  "price": 1.066744e-08,
+  "market_total": 2,
+  "market_cap": 10.66740943691032,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "4sohukZvSk9Ht1WfdyDDgGhNkJyuaGpQgqBNyWSim1WC",
+  "firstPool_createdAt": "2025-01-17T11:45:34Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV",
+  "name": "Doodles",
+  "symbol": "DOOD",
+  "decimals": 9,
+  "holder": 127871,
+  "first_mint_tx": "4waj6TQtxFEQ4vtT3vuZFy9oP7fHvsmsVtE3kXwPdKLV8cxebVnT19kWag1m1S8G5af3U9bmkno1xtT6CQjAVXBX",
+  "first_mint_time": 1746666124,
+  "creator": "8SbFVURYsZNZa4EsHKpNJJxwNAiSimghGvQ1sd6nJzyK",
+  "create_tx": "58WBqf8yUYe1BJPC48rcM77x51ceeskMGbV46kjDX5tKRdtPrTVAqrvFWKQBM7yQxMbyyFBNpKPEMzM7jaxa51pC",
+  "created_time": 1746666116,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9999755936935208575",
+  "price": 0.0065202313632421885,
+  "market_total": 55,
+  "market_cap": 65200722.294235565,
+  "fdv": 65184428.876462586,
+  "liquidity": 684978.5758020807,
+  "firstPool_id": "7kNj2SvyKX9GVos7dcLX9pfzzPnWxEBUQ7EkzJN7kwW5",
+  "firstPool_createdAt": "2025-05-08T06:44:50Z"
+}

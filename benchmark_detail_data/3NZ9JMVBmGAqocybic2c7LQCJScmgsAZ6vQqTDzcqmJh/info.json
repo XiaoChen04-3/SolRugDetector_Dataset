@@ -1,0 +1,22 @@
+{
+  "address": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+  "name": "Wrapped BTC (Wormhole)",
+  "symbol": "WBTC",
+  "decimals": 8,
+  "holder": 55148,
+  "first_mint_tx": "5sv7w5B4CseQ8qfvPMAEE9nyu4wgNwwjv2ohwfj7roCzLLk8FsPMm9zT7d42VLKcHre3JgfCHd6Ai8S3EzpHzg7o",
+  "first_mint_time": 1721187140,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+  "freeze_authority": null,
+  "supply": "367079977858",
+  "price": 111157.17252583567,
+  "market_total": 369,
+  "market_cap": 408036224.79614776,
+  "fdv": 408245967.3015951,
+  "liquidity": 39928542.5186224,
+  "firstPool_id": "6BVnCYbEQZXkDZuQyaKTQMPs4HjpKcd7poMxKnRNEX32",
+  "firstPool_createdAt": "2024-04-15T20:20:40Z"
+}

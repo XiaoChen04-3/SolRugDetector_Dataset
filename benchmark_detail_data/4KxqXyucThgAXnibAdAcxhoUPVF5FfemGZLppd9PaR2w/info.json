@@ -1,0 +1,22 @@
+{
+  "address": "4KxqXyucThgAXnibAdAcxhoUPVF5FfemGZLppd9PaR2w",
+  "name": "Dolan Duck",
+  "symbol": "Dolan Duck",
+  "decimals": 6,
+  "holder": 137,
+  "first_mint_tx": "2igUQciwshMnJ2z2ZsTUHq2P5EEgtCKZmJfkikpC7n5GJNtzoe3Tiki1WEfpUw9y3CcfyGZyvxriaouWJ33jPteb",
+  "first_mint_time": 1735448912,
+  "creator": "9Qz9yaKgoegNQKavW7xfMzj3VrPr37t5X11bShVLMNat",
+  "create_tx": "2igUQciwshMnJ2z2ZsTUHq2P5EEgtCKZmJfkikpC7n5GJNtzoe3Tiki1WEfpUw9y3CcfyGZyvxriaouWJ33jPteb",
+  "created_time": 1735448912,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "6166461895563876006",
+  "price": 5.812861261320117e-12,
+  "market_total": 2,
+  "market_cap": 51.66987787839587,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "4eps16zD2JqLkLMwGLSpgDLPnRKu21DcHZ6K1p2ZjUJV",
+  "firstPool_createdAt": "2024-12-29T05:12:36Z"
+}

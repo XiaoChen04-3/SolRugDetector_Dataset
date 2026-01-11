@@ -1,0 +1,22 @@
+{
+  "address": "DGitNaN1HXb5npxYDbkQ3fwVaCXYYDFeyqPjX3QJxYoQ",
+  "name": "ROCK",
+  "symbol": "ROCK",
+  "decimals": 6,
+  "holder": 158,
+  "first_mint_tx": "3jRnv1HKYnxsLcAjJgyCuTuuLB5bcvhRth8aRzftU4hrfH1XaQnYtXeir1cMiYaRkwG8Ja5ZNPFDTH6SzAHds7no",
+  "first_mint_time": 1756733618,
+  "creator": "3K3qNLLE49zXoemQfDBqrN21DU849w6fSyrRmejyTWRB",
+  "create_tx": "3jRnv1HKYnxsLcAjJgyCuTuuLB5bcvhRth8aRzftU4hrfH1XaQnYtXeir1cMiYaRkwG8Ja5ZNPFDTH6SzAHds7no",
+  "created_time": 1756733618,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "987066652802472",
+  "price": 3.9731107469592733e-07,
+  "market_total": 2,
+  "market_cap": 393.98022316533877,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "Fd8VzuWtiYkfE6D3kXbW7uaYwqees2d2G1NeiK8TiA27",
+  "firstPool_createdAt": "2025-09-01T13:34:43Z"
+}

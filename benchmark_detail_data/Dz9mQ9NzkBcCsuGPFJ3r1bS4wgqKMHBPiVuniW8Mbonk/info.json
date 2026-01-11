@@ -1,0 +1,22 @@
+{
+  "address": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "name": "USELESS COIN",
+  "symbol": "USELESS",
+  "decimals": 6,
+  "holder": 37910,
+  "first_mint_tx": "4J9icKwQNTHmhCWSqkeJA4jwcRVmhmSqKELi9BuLJjTDvEgNniMKSjPGvrTAA33RgnGodDuvMSmtKf4sRem4jayx",
+  "first_mint_time": 1746886853,
+  "creator": "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+  "create_tx": "4J9icKwQNTHmhCWSqkeJA4jwcRVmhmSqKELi9BuLJjTDvEgNniMKSjPGvrTAA33RgnGodDuvMSmtKf4sRem4jayx",
+  "created_time": 1746886853,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999090795377493",
+  "price": 0.2925342293241661,
+  "market_total": 246,
+  "market_cap": 292268255.8506239,
+  "fdv": 291037517.9948704,
+  "liquidity": 5509640.8586864155,
+  "firstPool_id": "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk",
+  "firstPool_createdAt": "2025-05-10T14:20:53Z"
+}

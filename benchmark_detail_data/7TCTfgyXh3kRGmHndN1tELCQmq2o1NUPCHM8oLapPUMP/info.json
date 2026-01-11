@@ -1,0 +1,22 @@
+{
+  "address": "7TCTfgyXh3kRGmHndN1tELCQmq2o1NUPCHM8oLapPUMP",
+  "name": "KAIREN",
+  "symbol": "KAIREN",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "bZsfXa2euy6Bp3Cukeppw5gBfncQk2HXgrrAcQNtydEnUBNeF5gXdEvDrawVng3ZB74CCi7Fte72j7jEmFNXxPJ",
+  "first_mint_time": 1745503465,
+  "creator": "FHrkxyAQYDRWAKo6fo93o58fPeYriwCDfipg24225WJU",
+  "create_tx": "bZsfXa2euy6Bp3Cukeppw5gBfncQk2HXgrrAcQNtydEnUBNeF5gXdEvDrawVng3ZB74CCi7Fte72j7jEmFNXxPJ",
+  "created_time": 1745503465,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "250893493903",
+  "price": 0.0005712795727845869,
+  "market_total": 1,
+  "market_cap": 5712795.727845869,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3nPXPdCpSBWPGev1vpzwPRuN75kB2d6iwCZu4p8BGdaK",
+  "firstPool_createdAt": "2025-04-24T14:06:25Z"
+}

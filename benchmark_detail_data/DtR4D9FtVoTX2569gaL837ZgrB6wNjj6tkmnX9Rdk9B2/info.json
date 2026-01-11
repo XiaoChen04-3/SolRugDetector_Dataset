@@ -1,0 +1,22 @@
+{
+  "address": "DtR4D9FtVoTX2569gaL837ZgrB6wNjj6tkmnX9Rdk9B2",
+  "name": "aura",
+  "symbol": "aura",
+  "decimals": 6,
+  "holder": 34093,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "AEVBLSdFeRnSsGaW9avmzJGDkPwaYMT2K4983QqEuw5U",
+  "create_tx": "fe8r3BkZAhACBwBNSCVMXi7vnexpApy7MChQUmUM6uMpfpFTZ5kvT4zzFpMh77F412yQAvoFHTQyH3HEkhmeNZG",
+  "created_time": 1717098847,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "963285832147439",
+  "price": 0.07329648674505049,
+  "market_total": 56,
+  "market_cap": 70605467.2276897,
+  "fdv": 70636098.08420636,
+  "liquidity": 2475530.862765969,
+  "firstPool_id": "DYx8RRqzSrcaxQs5CiQ8gLjhYHCHvxo7Va8zsNqnSazi",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

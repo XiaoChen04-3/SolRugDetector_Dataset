@@ -1,0 +1,22 @@
+{
+  "address": "Htk3aKiapkCiCbsLwaXFU6zLbgsyWdhNTG9xBEn93L1c",
+  "name": "ButtWifHat",
+  "symbol": "$BWH",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "33cpCvESgza1uGyFYgADRfLqDvB7nQadozXRtCjLYSLquBwaZAL3bSUgNbjRw6BSfsb7okRmzQC1PzU6szWQjXsN",
+  "first_mint_time": 1736684546,
+  "creator": "8fy6qZNKZCTWkQ3MTcsayqTex3itdZgVRsfd4BU1jW9",
+  "create_tx": "33cpCvESgza1uGyFYgADRfLqDvB7nQadozXRtCjLYSLquBwaZAL3bSUgNbjRw6BSfsb7okRmzQC1PzU6szWQjXsN",
+  "created_time": 1736684546,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "996328065765455",
+  "price": 1.0380966253939232e-10,
+  "market_total": 2,
+  "market_cap": 0.10380966253939232,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GBApKgDPQxz8nEEVwrvTaeeXHN6BPvaBpgTQvXSRh92g",
+  "firstPool_createdAt": "2025-01-12T12:29:44Z"
+}

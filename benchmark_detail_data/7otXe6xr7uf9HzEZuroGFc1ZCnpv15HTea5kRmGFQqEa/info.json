@@ -1,0 +1,22 @@
+{
+  "address": "7otXe6xr7uf9HzEZuroGFc1ZCnpv15HTea5kRmGFQqEa",
+  "name": "Pets Are Legends",
+  "symbol": "PAL",
+  "decimals": 6,
+  "holder": 104,
+  "first_mint_tx": "1CV4sXp8twTNzjemhPyBBr84k5M5483qeMkzbmP67ZKGk9FqAhery8EgvTvcF6hruDCu5SHQnSe3hgmqG6TR3j2",
+  "first_mint_time": 1734684691,
+  "creator": "cYW54hKwuGrMbFGWZxCqQ66gh6q4nxRLMhXhN6iQXzu",
+  "create_tx": "1CV4sXp8twTNzjemhPyBBr84k5M5483qeMkzbmP67ZKGk9FqAhery8EgvTvcF6hruDCu5SHQnSe3hgmqG6TR3j2",
+  "created_time": 1734684691,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "26458907815967",
+  "price": 2.7783706e-09,
+  "market_total": 2,
+  "market_cap": 2.7783706,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "D7zBHvreYbwfsGH9Q9Vn5Vmm8RCxKVF28KFfXB1kiSpt",
+  "firstPool_createdAt": "2024-12-20T08:58:55Z"
+}

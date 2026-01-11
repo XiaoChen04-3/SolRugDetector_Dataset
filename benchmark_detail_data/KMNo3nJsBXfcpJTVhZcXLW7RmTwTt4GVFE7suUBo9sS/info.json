@@ -1,0 +1,22 @@
+{
+  "address": "KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+  "name": "Kamino",
+  "symbol": "KMNO",
+  "decimals": 6,
+  "holder": 54935,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "4WorXNmhWimkzfGiSAyPvieope4ZBCXrFfJxSLhuEbJY",
+  "create_tx": "2EKTQ64R7QS7VcVp9PSHG5VpGRqwbBSrqCExJyZdFkY8hbb3KsXTCivQeFPdXVSvnHGt2FCA5kwgKCParG34WMzQ",
+  "created_time": 1712262940,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9999962861454624",
+  "price": 0.059763924948560275,
+  "market_total": 111,
+  "market_cap": 597637030.5522292,
+  "fdv": 597504563.8804662,
+  "liquidity": 4649179.531551667,
+  "firstPool_id": "6U5LibaXfAo84orySzuok3xchfaMipV7iiZjLDYfrbxb",
+  "firstPool_createdAt": "2024-04-29T16:19:35Z"
+}

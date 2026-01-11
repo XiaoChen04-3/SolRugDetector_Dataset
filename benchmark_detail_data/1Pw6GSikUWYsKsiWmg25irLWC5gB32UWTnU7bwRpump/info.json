@@ -1,0 +1,22 @@
+{
+  "address": "1Pw6GSikUWYsKsiWmg25irLWC5gB32UWTnU7bwRpump",
+  "name": "Degen The Otter",
+  "symbol": "DEGEN",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "PkSgAfZWVR1oLUVTAnd9frf9h97EPHfYz1fL76oBAnspaauZzqHBbarmFcUe9mtSSAkDiZRZe4wVCT6kydtYkXj",
+  "first_mint_time": 1757251828,
+  "creator": "GfgoLq4rzWpE7LoEAAtHey1LorxcQiFPTdEBh9qYPsgs",
+  "create_tx": "PkSgAfZWVR1oLUVTAnd9frf9h97EPHfYz1fL76oBAnspaauZzqHBbarmFcUe9mtSSAkDiZRZe4wVCT6kydtYkXj",
+  "created_time": 1757251828,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.773792591210443e-06,
+  "market_total": 1,
+  "market_cap": 5773.792591210443,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "1Pw6GSikUWYsKsiWmg25irLWC5gB32UWTnU7bwRpump",
+  "firstPool_createdAt": "2025-09-07T13:30:28Z"
+}

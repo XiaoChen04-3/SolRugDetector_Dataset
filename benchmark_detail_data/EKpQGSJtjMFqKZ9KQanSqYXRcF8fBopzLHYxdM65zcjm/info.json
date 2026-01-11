@@ -1,0 +1,22 @@
+{
+  "address": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "name": "dogwifhat",
+  "symbol": "$WIF",
+  "decimals": 6,
+  "holder": 252980,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "wifq4CRwpXCK8NYtKNsQAYoDethT1aR7R1DaKCLFgAd",
+  "create_tx": "4VAGET7z5g7ogVGmbmZ6KBtF6DS8ftLWzD65BXZWQJjwASUqLod7LhGB6mqThcqo97QcC7r7uNmBY8GwsnLAA52n",
+  "created_time": 1700508163,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998839900496377",
+  "price": 0.5317894764288265,
+  "market_total": 270,
+  "market_cap": 531172548.5863716,
+  "fdv": 531489955.41501963,
+  "liquidity": 13629755.929514706,
+  "firstPool_id": "6ojSigXF7nDPyhFRgmn3V9ywhYseKF9J32ZrranMGVSX",
+  "firstPool_createdAt": "2023-12-19T18:33:23Z"
+}

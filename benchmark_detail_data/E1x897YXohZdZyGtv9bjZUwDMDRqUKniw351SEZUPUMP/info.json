@@ -1,0 +1,22 @@
+{
+  "address": "E1x897YXohZdZyGtv9bjZUwDMDRqUKniw351SEZUPUMP",
+  "name": "TOP HAT",
+  "symbol": "HAT",
+  "decimals": 6,
+  "holder": 11,
+  "first_mint_tx": "y9Qvs6Rz17Ts7ZsopkKt8ZAdCTVNBcU97VgbXsFEvTL9K6BAGobrPdBdMLDdLy5R8YUh9wTVC4JSjoihhZgZ6kn",
+  "first_mint_time": 1745206500,
+  "creator": "5v1WGmTuTD3ywPnpTZhPq1ALB9aFDwPqJxJyYc9DJXnF",
+  "create_tx": "y9Qvs6Rz17Ts7ZsopkKt8ZAdCTVNBcU97VgbXsFEvTL9K6BAGobrPdBdMLDdLy5R8YUh9wTVC4JSjoihhZgZ6kn",
+  "created_time": 1745206500,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "258046339088",
+  "price": 0.0001667297560105189,
+  "market_total": 1,
+  "market_cap": 43.02400315554986,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "CDqSnM5phd2UbMbinYMEtCBvQDJkyhfBfDsickbjv7jU",
+  "firstPool_createdAt": "2025-04-21T03:38:16Z"
+}

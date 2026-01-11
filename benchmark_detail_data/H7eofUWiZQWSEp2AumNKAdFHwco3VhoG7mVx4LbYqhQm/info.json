@@ -1,0 +1,22 @@
+{
+  "address": "H7eofUWiZQWSEp2AumNKAdFHwco3VhoG7mVx4LbYqhQm",
+  "name": "Jake Pitbull Williams",
+  "symbol": "JAKE",
+  "decimals": 6,
+  "holder": 8,
+  "first_mint_tx": "rRGKyF1P4GVFWyPkka3L3BhCXgueVEuSDpWS5EEHBNHeoWGa3osb17C9yXs6Bz89HfkhJyD5CSQpLjiLiiZxjhS",
+  "first_mint_time": 1745689583,
+  "creator": "D7T9BcL2rrPfzXkYMjNpWZ5JVoVbxz6Tfw8A5XotVCFj",
+  "create_tx": "5kW4ZRMq4PNbFZUvqCiccsuTYB5gs7waXQ7GuXo3rTa7H6JvH9ABc8QkkBJFNNZLTQasQpggJtEm6uhXC2jo8CxB",
+  "created_time": 1745689583,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "129507032387",
+  "price": 0.001156019813551869,
+  "market_total": 1,
+  "market_cap": 1156019.813551869,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "rcv7pGMktHYNUKf2mYGCnmqJyhXPH6MxUtqZw4FWpSB",
+  "firstPool_createdAt": "2025-04-26T17:56:02Z"
+}

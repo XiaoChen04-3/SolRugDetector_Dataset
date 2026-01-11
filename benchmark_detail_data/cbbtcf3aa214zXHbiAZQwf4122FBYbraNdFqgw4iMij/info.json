@@ -1,0 +1,22 @@
+{
+  "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  "name": "Coinbase Wrapped BTC",
+  "symbol": "cbBTC",
+  "decimals": 8,
+  "holder": 50588,
+  "first_mint_tx": "3yx5cbJEvKMPR2A76WsKnkWdGYoqLduTfBmDe2yxdLRu4SuXL9nSaeGtP5LkQZthX8M3nwRcupFZTJVmWfi4ZMsJ",
+  "first_mint_time": 1729715369,
+  "creator": "t227cdhHdt67b2FzPUEE3R1GKZ6uG9BU2Ubax3H4DR4",
+  "create_tx": "4ExGEjCWfpB5PX8tXaT92T1iiP5E3J9V7qrWqYJKqvRA5UNWPLYoqN45pb6FFQj1Cg3cTXGqPFQcf8wsrde3QS6G",
+  "created_time": 1728406445,
+  "mint_authority": "CTQE6PMesbH4szKR9Nk5moj9WWUr9MVGP734wYX9wy3p",
+  "freeze_authority": "DSFAkPhfrSR95J9oq9Sh8rUetbj5vgFmwiSuHw6rAVnz",
+  "supply": "369032318636",
+  "price": 111151.34489094972,
+  "market_total": 202,
+  "market_cap": 410184385.24616885,
+  "fdv": 410079718.551134,
+  "liquidity": 31520553.49429545,
+  "firstPool_id": "ELbPFBzxERu22EC4D1AAipiy9L6tD8TjCxtYdNsqYQ66",
+  "firstPool_createdAt": "2024-11-07T14:34:00Z"
+}

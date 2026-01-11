@@ -1,0 +1,22 @@
+{
+  "address": "7sTUnJZ29yZ1PxCxH5ribwEwSf8xY9ggefTcYS5Hkip6",
+  "name": "TRUMPNATOR",
+  "symbol": "TRUMPNATOR",
+  "decimals": 9,
+  "holder": 4,
+  "first_mint_tx": "AL8gFsGMpYDU8UbBsxuoNYkUQzmNpyQhsZN9QXznpkfNQfymMXUbtnaCEQr7iRd9HGnNrQBmBwoy7onjifqHr8B",
+  "first_mint_time": 1748403205,
+  "creator": "FLKFWQWYJyjz78WzHSTDbp73ZfPEMRvF2R6YdjsFEzve",
+  "create_tx": "2QWZvwdsicNJzjoYhrEwEmWnF3JoC3rTwPJw34SW87aQy6Nr3o5u4R2QsKkkJ1EFqNpi2vt2H1sYjf3ZKrS8smtp",
+  "created_time": 1748403200,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "10073231825091638",
+  "price": 2.7201049079665263e-07,
+  "market_total": 1,
+  "market_cap": 2.740024732651637,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "9f57enp6NNZVXG66gRn2MrqY74egEB4Ux2WmLa6Gb2Qk",
+  "firstPool_createdAt": "2025-05-28T21:46:51Z"
+}

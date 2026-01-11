@@ -1,0 +1,22 @@
+{
+  "address": "DnNm13iNZKKKhoCgkw2Ta6UKRmtwtoFH2HVHXGsVpump",
+  "name": "fui",
+  "symbol": "fui",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "4TBtd9iNyQssmYFMv6StKmoyyXedeWeNTD4hRv5otN6B9KHgYy3pmZjgcc2zBY68Gkc3gS7EsC8rH7uqEfxZwsKZ",
+  "first_mint_time": 1747941943,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "4TBtd9iNyQssmYFMv6StKmoyyXedeWeNTD4hRv5otN6B9KHgYy3pmZjgcc2zBY68Gkc3gS7EsC8rH7uqEfxZwsKZ",
+  "created_time": 1747941943,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.025191641322048e-06,
+  "market_total": 1,
+  "market_cap": 5025.191641322048,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "DnNm13iNZKKKhoCgkw2Ta6UKRmtwtoFH2HVHXGsVpump",
+  "firstPool_createdAt": "2025-05-22T19:25:43Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "DAv4TaB9Jhbe8ZiZwF7AduUJE1oPTsnGLPffMYVy9tha",
+  "name": "Hyperfy",
+  "symbol": "HYPER",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "5Kf3CLGKDpsMHMGHQSDpEyLiHdeeecDwNi2WLZEbrNEzKxk6FLkZrzit1kPk4bpMX1WQdnMitFUbHpJ9mwmX7NFW",
+  "first_mint_time": 1737118878,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "677SLrZ8gbLNNsWAY9ELqisDwcu7ErpRMktdvkkKsH5abTYzooKtg2y6y7CsF43Jp1XTCUcK4q1DPEE8AacRprp9",
+  "created_time": 1737118873,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "930088990065342",
+  "price": 5.064844615059427e-08,
+  "market_total": 2,
+  "market_cap": 47.108918163956126,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "61o9do4ygDuYbdVmY4DMtLZF5YeLCyQAQuP82jw5iAD6",
+  "firstPool_createdAt": "2025-01-17T13:33:28Z"
+}

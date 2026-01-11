@@ -1,0 +1,22 @@
+{
+  "address": "9AZ5sZPx1Q64rSCatSosXkqiBgLuGTfSRN7i9JY9pump",
+  "name": "Large Group of Retards",
+  "symbol": "GAGGLE",
+  "decimals": 6,
+  "holder": 5,
+  "first_mint_tx": "3RQBRDRudsidwVnTRXKA4F8CaKpyt5zKQdKNkVBr8HqkYcCFLWZQjCHptk1cTFgmA9DXnGF78kbF5xGUD4knpqGa",
+  "first_mint_time": 1745214883,
+  "creator": "BHR4y8oEq5q4wtXkvekVcWYJaFUkVyMrsDzxVr1JjsFD",
+  "create_tx": "3RQBRDRudsidwVnTRXKA4F8CaKpyt5zKQdKNkVBr8HqkYcCFLWZQjCHptk1cTFgmA9DXnGF78kbF5xGUD4knpqGa",
+  "created_time": 1745214883,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "175831219420",
+  "price": 0.0006504438124183155,
+  "market_total": 1,
+  "market_cap": 120.01025096645144,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3o5U1zBrZ81MH2nb9qtD62DHknZ9NN3YD1Auj4Qi95Jj",
+  "firstPool_createdAt": "2025-04-21T05:55:52Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+  "name": "CASH",
+  "symbol": "CASH",
+  "decimals": 6,
+  "holder": 3527,
+  "first_mint_tx": "2ZPHePJmdWMKC1fzpGgzqFVVHJJbzEhn3H6TNPHY7uWTBX8siqCJWjcHYkcESTrKCrWpuJNYNHF3gcnBNCVet47y",
+  "first_mint_time": 1756485212,
+  "creator": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+  "create_tx": "32fXSTyyxTpCWvzryTCzNMY7oB8Z4qdzA5BJh5heiCkixJbse5vztumGfUNrn9VTAkVWc3yMNYGHVXiRTyVTUp5h",
+  "created_time": 1756422814,
+  "mint_authority": "3ZGf3ERiitfTR9RCChchfo7QWmSfH1WArJ3jjrtMXnKa",
+  "freeze_authority": "AyCP3oW19DHZKvx8oU6mvseW2qn7XfmQ5STrXPa6prY5",
+  "supply": "70897918098785",
+  "price": 1.000480582689093,
+  "market_total": 5,
+  "market_cap": 70931990.6103188,
+  "fdv": 70909680.93602808,
+  "liquidity": 19740035.49564451,
+  "firstPool_id": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+  "firstPool_createdAt": "2025-09-12T04:46:41Z"
+}

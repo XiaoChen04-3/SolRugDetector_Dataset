@@ -1,0 +1,22 @@
+{
+  "address": "82ohD8mi1hUEfGromGnzAqzQpn4VnD7MVAt8HQbDZFFb",
+  "name": "DeepSeek AI Agent",
+  "symbol": "DeepSeekAI",
+  "decimals": 6,
+  "holder": 19,
+  "first_mint_tx": "2nhuCw86FVU74MwA71uNX1SUpoF3SByQpzTh6L9mkqsHPvcbJqHsDgqPtYuy6iSUhCEKh7dxuDwRv3dcNpmfQSfh",
+  "first_mint_time": 1738856236,
+  "creator": "24xkmu1tQHrPNXMGH1nKQaFQDTrRSz7amD3A9anoowqa",
+  "create_tx": "2DzTJR4TGhzDn9VorMGrhoLb3RCCHJbMiimEQUfMooAhv6gWWbFvtZPQcpFWyMatMYxPRpx9SJPsgGChaVooUNHa",
+  "created_time": 1738856231,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "816297560823782",
+  "price": 2.9277352e-09,
+  "market_total": 2,
+  "market_cap": 2.9277352,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3YDtfg7sKiKQrzRszp6oHv8Y22oAVLzGQAfrBUoScsJD",
+  "firstPool_createdAt": "2025-02-06T15:43:30Z"
+}

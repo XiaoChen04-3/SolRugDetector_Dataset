@@ -1,0 +1,22 @@
+{
+  "address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+  "name": "USDT",
+  "symbol": "USDT",
+  "decimals": 6,
+  "holder": 2482544,
+  "first_mint_tx": "2BfDDQpaUXyY9TpQBFvQxkhSUn5B8djGLHykkSLK8rhmRaYBweTJMdFeApTyQuPNukd4u4XH7Wdy2j5uJMaCWgAp",
+  "first_mint_time": 1737577814,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+  "freeze_authority": "Q6XprfkF8RQQKoQVG33xT88H7wi8Uk1B1CC7YAs69Gi",
+  "supply": "2739917966218227",
+  "price": 1.0003268493740356,
+  "market_total": 4581,
+  "market_cap": 2740813507.33148,
+  "fdv": 2740342148.6065,
+  "liquidity": 65135132.88448975,
+  "firstPool_id": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+  "firstPool_createdAt": "2021-03-31T02:29:31Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "7p2dw6i5CZgtBtyyJygQ3qfw4GDMHrJQEt4DeP5KWv2o",
+  "name": "IntExp",
+  "symbol": "INTEXP",
+  "decimals": 6,
+  "holder": 7,
+  "first_mint_tx": "43VrEeCvY1aDYnNM5QHabuU5xNjQ9ym9LZ7DS3pPfBCANmBKCQqxpaVcYnwxKR54nMPD9cajrXbbCzYtBx4ejzj4",
+  "first_mint_time": 1745590338,
+  "creator": "25S13Dzogrcq49EMUdhkhsfUBFSSAgTHJTgcWfcY51nG",
+  "create_tx": "321d17hDiMkxYpnptTEd7kPz7JcXmPY2C9nZpJ36qxcYxVhQoQGdqyEwCb5ypbJUx1X8wTvtreeqHYWmahNUUcMK",
+  "created_time": 1745590338,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "230121008567",
+  "price": 3.232205126650733e-06,
+  "market_total": 1,
+  "market_cap": 3230.9649084044436,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "Hn8exsKc8hS59b43Ed6QRean7KwWXjkc8BJ7su88oxtq",
+  "firstPool_createdAt": "2025-04-25T14:16:37Z"
+}

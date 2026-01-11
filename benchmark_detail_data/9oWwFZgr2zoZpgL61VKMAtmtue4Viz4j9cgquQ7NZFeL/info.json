@@ -1,0 +1,22 @@
+{
+  "address": "9oWwFZgr2zoZpgL61VKMAtmtue4Viz4j9cgquQ7NZFeL",
+  "name": "Prxper",
+  "symbol": "Buni",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "21FErnHVh2bs759y6HGdpeu4xjLPQnrfsD5qunZumj8C4Umvs4bK7a3T6cR1v2FuEfVjUxt9EdYGCG7wzS7W1Z25",
+  "first_mint_time": 1741194264,
+  "creator": "Br9zP4M2AJcQtJTdmrwkemZfQ7weMAytGAyjG98o5cJa",
+  "create_tx": "21FErnHVh2bs759y6HGdpeu4xjLPQnrfsD5qunZumj8C4Umvs4bK7a3T6cR1v2FuEfVjUxt9EdYGCG7wzS7W1Z25",
+  "created_time": 1741194264,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1536292933571",
+  "price": 2.185614e-07,
+  "market_total": 2,
+  "market_cap": 142.48210968973743,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "B91b3QgZtpsX7DYcLHaoHyZvaHyCGkny8i5xw9gdP46Q",
+  "firstPool_createdAt": "2025-03-05T17:06:29Z"
+}

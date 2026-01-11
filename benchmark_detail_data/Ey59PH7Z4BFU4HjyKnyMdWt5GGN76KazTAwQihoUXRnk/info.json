@@ -1,0 +1,22 @@
+{
+  "address": "Ey59PH7Z4BFU4HjyKnyMdWt5GGN76KazTAwQihoUXRnk",
+  "name": "Launch Coin on Believe",
+  "symbol": "LAUNCHCOIN",
+  "decimals": 9,
+  "holder": 22275,
+  "first_mint_tx": "ubZRPfbRH1YwsgUEnUCQKviwUwGzfnLa8kosNMPcEZWhS1TVyERW5HqSAuiQqwyKZWDPCMSqSsHp9o9tVfEBngz",
+  "first_mint_time": 1737677901,
+  "creator": "CCeRxvW2bQYYbLxqcjeAZsddjbaeg2ei2tQueewH5ofK",
+  "create_tx": "4e9gj7KPmhDbWzKjpDyiLUmjkzwsYUymCGYhqo3pvp7paXC82mv98Hoem7vuYRTSvnNKeWJpfL9Fy4Zu1PTVz8ak",
+  "created_time": 1737677895,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999872172851864138",
+  "price": 0.06980604548212051,
+  "market_total": 111,
+  "market_cap": 69797122.37949283,
+  "fdv": 69823406.8850582,
+  "liquidity": 1834017.0517079849,
+  "firstPool_id": "YrrUStgPugDp8BbfosqDeFssen6sA75ZS1QJvgnHtmY",
+  "firstPool_createdAt": "2025-01-24T03:39:48Z"
+}

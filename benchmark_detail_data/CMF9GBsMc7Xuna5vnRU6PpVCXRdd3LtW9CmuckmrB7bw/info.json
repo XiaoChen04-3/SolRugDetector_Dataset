@@ -1,0 +1,22 @@
+{
+  "address": "CMF9GBsMc7Xuna5vnRU6PpVCXRdd3LtW9CmuckmrB7bw",
+  "name": "QUEEN",
+  "symbol": "QUEEN",
+  "decimals": 9,
+  "holder": 23,
+  "first_mint_tx": "3CtrswsqJjTubbmwkixZv6X6qx8goSCCDHV1YDQYar57sitHETxXV8kHpEQxNPj8UVFhwVoEBK9ReLxDX2hWnmWq",
+  "first_mint_time": 1748623568,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "3CtrswsqJjTubbmwkixZv6X6qx8goSCCDHV1YDQYar57sitHETxXV8kHpEQxNPj8UVFhwVoEBK9ReLxDX2hWnmWq",
+  "created_time": 1748623568,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "991536138169496479",
+  "price": 1.0513388611493739e-10,
+  "market_total": 1,
+  "market_cap": 0.10480514471930365,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "5ySF4m3VPP59ejf3nvQejcTeDxLVVDf6et6LUj6ZaEqG",
+  "firstPool_createdAt": "2025-05-30T17:00:24Z"
+}

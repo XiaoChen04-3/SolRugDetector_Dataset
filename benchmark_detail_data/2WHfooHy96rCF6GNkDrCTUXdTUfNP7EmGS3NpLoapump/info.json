@@ -1,0 +1,22 @@
+{
+  "address": "2WHfooHy96rCF6GNkDrCTUXdTUfNP7EmGS3NpLoapump",
+  "name": "trog",
+  "symbol": "trog",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "479f3cM3zaCmpvXzB9Vaf2K8XX8qRYRGSCTsxp6QRsvzczvLmgEb6pVThszMqcK2xWXxG96WL7qAUaQ9jCqPHJgs",
+  "first_mint_time": 1747996284,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "479f3cM3zaCmpvXzB9Vaf2K8XX8qRYRGSCTsxp6QRsvzczvLmgEb6pVThszMqcK2xWXxG96WL7qAUaQ9jCqPHJgs",
+  "created_time": 1747996284,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.037904858062452e-06,
+  "market_total": 1,
+  "market_cap": 5037.904858062452,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "2WHfooHy96rCF6GNkDrCTUXdTUfNP7EmGS3NpLoapump",
+  "firstPool_createdAt": "2025-05-23T10:31:24Z"
+}

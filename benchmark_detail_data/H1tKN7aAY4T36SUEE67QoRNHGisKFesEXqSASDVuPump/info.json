@@ -1,0 +1,22 @@
+{
+  "address": "H1tKN7aAY4T36SUEE67QoRNHGisKFesEXqSASDVuPump",
+  "name": "Mount Rushmore",
+  "symbol": "MR",
+  "decimals": 6,
+  "holder": 5,
+  "first_mint_tx": "4BparQWr3rxtp3RTCbW36QoMEdshtjk4waBr2iSRc8VNVHVXnuyvSEd1XjRquqdREH7zwRg8reJPEPA9JnWyebTr",
+  "first_mint_time": 1745253622,
+  "creator": "2nz8s6jYWbHi1ryjMHgBosdRiEaBHVkmBrq6zvtRy4dU",
+  "create_tx": "4BparQWr3rxtp3RTCbW36QoMEdshtjk4waBr2iSRc8VNVHVXnuyvSEd1XjRquqdREH7zwRg8reJPEPA9JnWyebTr",
+  "created_time": 1745253622,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "543769216925",
+  "price": 0.0008131105224297526,
+  "market_total": 1,
+  "market_cap": 8131105.224297526,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7x1ZWwVDQ6k5uBA568BvobxbQwPULMcwmiKFBkjKEXH8",
+  "firstPool_createdAt": "2025-04-21T16:42:55Z"
+}

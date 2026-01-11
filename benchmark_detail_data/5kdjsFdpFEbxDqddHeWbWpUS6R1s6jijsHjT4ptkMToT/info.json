@@ -1,0 +1,22 @@
+{
+  "address": "5kdjsFdpFEbxDqddHeWbWpUS6R1s6jijsHjT4ptkMToT",
+  "name": "FLYCAT MEME",
+  "symbol": "FLYCAT",
+  "decimals": 6,
+  "holder": 21,
+  "first_mint_tx": "siYvmN8BYe4X6ksPvNPTw81ToU4bKwL1JyKAt4AqrqaeaxvwFRHoCX4ukpbagFsC9XHvkkayAyk79xAVTVrmVhY",
+  "first_mint_time": 1732522651,
+  "creator": "HnJ2L5AQJGRLReqR5BqHLFVMFFt9R2i5ceYgUVwrFdne",
+  "create_tx": "siYvmN8BYe4X6ksPvNPTw81ToU4bKwL1JyKAt4AqrqaeaxvwFRHoCX4ukpbagFsC9XHvkkayAyk79xAVTVrmVhY",
+  "created_time": 1732522651,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "888789416693759",
+  "price": 2.6100679e-08,
+  "market_total": 2,
+  "market_cap": 26.100679,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GvYvjiRW2zWjTpbTncujq9r1E5ugXUP7QmiPh1oqanFP",
+  "firstPool_createdAt": "2024-11-25T08:18:49Z"
+}

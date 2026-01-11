@@ -1,0 +1,22 @@
+{
+  "address": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+  "name": "OFFICIAL TRUMP",
+  "symbol": "TRUMP",
+  "decimals": 6,
+  "holder": 629160,
+  "first_mint_tx": "UFec7orzRrt17gDr6NpB1dNGwoKBSHyyEww94KJcZa4gFNYTBH2yWPVZDB4L5Gp4jsrPs9efwxWGdqGai4XKWtG",
+  "first_mint_time": 1737122508,
+  "creator": "5e2qRc1DNEXmyxP8qwPwJhRWjef7usLyi7v5xjqLr5G7",
+  "create_tx": "3RVpxfaDscntzr4abnmjkkN1cDPthzpxG3Pgt6PksmvhzNDFXxCPPxnKByjPJK4vsmXueD3zxuhYq5PpwCuyigLR",
+  "created_time": 1737122459,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999278308466",
+  "price": 5.875907454262461,
+  "market_total": 349,
+  "market_cap": 5875903215.532589,
+  "fdv": 5875222197.546032,
+  "liquidity": 291931916.35217243,
+  "firstPool_id": "A8nPhpCJqtqHdqUk35Uj9Hy2YsGXFkCZGuNwvkD3k7VC",
+  "firstPool_createdAt": "2025-01-17T14:19:03Z"
+}

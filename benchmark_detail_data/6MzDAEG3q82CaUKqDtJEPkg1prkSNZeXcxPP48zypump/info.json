@@ -1,0 +1,22 @@
+{
+  "address": "6MzDAEG3q82CaUKqDtJEPkg1prkSNZeXcxPP48zypump",
+  "name": "Ferrari Coin",
+  "symbol": "Ferrari",
+  "decimals": 6,
+  "holder": 7,
+  "first_mint_tx": "3URQWNW8Edva8tTE5HDkRVq6wNQKdkQH8WCKHBYo3L6kTfwfyrfVSVdyKk4Xgricsxmufntex9ScQa2dGsqRYMkY",
+  "first_mint_time": 1745239384,
+  "creator": "CNxRXoMVca13f8i89dsgo5nAmLqf2au3sMJvih7wsU61",
+  "create_tx": "3URQWNW8Edva8tTE5HDkRVq6wNQKdkQH8WCKHBYo3L6kTfwfyrfVSVdyKk4Xgricsxmufntex9ScQa2dGsqRYMkY",
+  "created_time": 1745239384,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "320451026408",
+  "price": 0.0005578820738507689,
+  "market_total": 1,
+  "market_cap": 178.77388318010256,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "eFGhJbVxexHC993Unfu5nf24XsWQJUaMfJiQeTWkSEU",
+  "firstPool_createdAt": "2025-04-21T12:44:11Z"
+}

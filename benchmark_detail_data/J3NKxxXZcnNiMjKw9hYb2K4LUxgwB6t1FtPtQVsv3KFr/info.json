@@ -1,0 +1,22 @@
+{
+  "address": "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+  "name": "SPX6900 (Wormhole)",
+  "symbol": "SPX",
+  "decimals": 8,
+  "holder": 63828,
+  "first_mint_tx": "BoTkNWSacB11gCgcrp1FkCgXsGJhsVoyHdkXfADSe16VrXMgVoatVz98UFck5FDURnDTbvnbvRtdWH6JcxRq4qP",
+  "first_mint_time": 1721182975,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "BCD75RNBHrJJpW4dXVagL5mPjzRLnVZq4YirJdjEYMV7",
+  "freeze_authority": null,
+  "supply": "10865970327545731",
+  "price": 1.0078869842667524,
+  "market_total": 200,
+  "market_cap": 109516700.6456209,
+  "fdv": 109591160.49535991,
+  "liquidity": 6519460.07460983,
+  "firstPool_id": "AWgdbnmtnngeV6JmNLhxcCTxwYYQsxzrQYvZZKBKW1Qm",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

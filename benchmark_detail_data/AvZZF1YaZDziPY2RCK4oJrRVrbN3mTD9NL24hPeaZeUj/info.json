@@ -1,0 +1,22 @@
+{
+  "address": "AvZZF1YaZDziPY2RCK4oJrRVrbN3mTD9NL24hPeaZeUj",
+  "name": "Syrup USDC",
+  "symbol": "syrupUSDC",
+  "decimals": 6,
+  "holder": 2851,
+  "first_mint_tx": "219DW9XfBxAejm5eG5W3wXP8TnfRSW4uvmVEjcfyQr1VHrHdaTfo69raApZEaFaTpPqdKEFt818YZwRYfr3tzB5X",
+  "first_mint_time": 1747459488,
+  "creator": "Hhg2VPSCkvhQd4pWki2kF2XuM5dV5y3uoPGrU2j6ruAG",
+  "create_tx": "4J3PvMPZ4fJJsNXBSwtmdTzatudzruhhMwNztbTn4w74dfKzHpMmZDp37uTQq9jxLUfefq3vQb3fZ9WLDRDhANMe",
+  "created_time": 1746997695,
+  "mint_authority": "BL428ZGJqpmWRxJx8G3d52eEgTYyWyHj5suUZERdxk1w",
+  "freeze_authority": "GoFoFfEDgALWRTw5dSY3VZQSwbFpvBEhDv1sFAWzYpbf",
+  "supply": "228935080010028",
+  "price": 1.1323761329471493,
+  "market_total": 30,
+  "market_cap": 259510580.4266477,
+  "fdv": 259188879.00880072,
+  "liquidity": 19533334.23503474,
+  "firstPool_id": "6fteKNvMdv7tYmBoJHhj1jx6rHcEwC6RdSEmVpyS613J",
+  "firstPool_createdAt": "2025-05-28T13:16:20Z"
+}

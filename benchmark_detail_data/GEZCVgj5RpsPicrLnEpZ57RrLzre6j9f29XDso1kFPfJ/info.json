@@ -1,0 +1,22 @@
+{
+  "address": "GEZCVgj5RpsPicrLnEpZ57RrLzre6j9f29XDso1kFPfJ",
+  "name": "Dogecpin",
+  "symbol": "DOGE",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "36Ezf1JKtRAgS2NPnXXwBsxhX29Eiqbp5LXv2gm6jHRsBob8FcvjZkKVqwkPCZaSNBGmjgXDDoSdey3hswE5jNWH",
+  "first_mint_time": 1749047902,
+  "creator": "6f99n8ej5LWePV1pTGnkBsJ1Y2C4aPAgKbyxfdpqC39b",
+  "create_tx": "36Ezf1JKtRAgS2NPnXXwBsxhX29Eiqbp5LXv2gm6jHRsBob8FcvjZkKVqwkPCZaSNBGmjgXDDoSdey3hswE5jNWH",
+  "created_time": 1749047902,
+  "mint_authority": null,
+  "freeze_authority": "6f99n8ej5LWePV1pTGnkBsJ1Y2C4aPAgKbyxfdpqC39b",
+  "supply": "999999996715000",
+  "price": 0.19255572103788335,
+  "market_total": 1,
+  "market_cap": 192555720.4053378,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7dujvN18yUtvhzNjEVbaeXPeC9oWQ8jCCXtf3PkYNRsW",
+  "firstPool_createdAt": "2025-06-04T14:39:28Z"
+}

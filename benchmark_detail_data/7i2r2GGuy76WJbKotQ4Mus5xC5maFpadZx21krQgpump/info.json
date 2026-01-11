@@ -1,0 +1,22 @@
+{
+  "address": "7i2r2GGuy76WJbKotQ4Mus5xC5maFpadZx21krQgpump",
+  "name": "FUZZY BEAR",
+  "symbol": "FUZZY",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "35DWoER9qNH5ZuhEz5FczYwwN2gCw3kXR6gxy8YDWxEBHR45ax17DKXydZbgibKKW2f84QsCpHzcCaMyVHAcoZ7e",
+  "first_mint_time": 1746801221,
+  "creator": "BW6o7GezBX4WP7RqZa6X5BgtYNsp9n6teFQqMesmGmuH",
+  "create_tx": "35DWoER9qNH5ZuhEz5FczYwwN2gCw3kXR6gxy8YDWxEBHR45ax17DKXydZbgibKKW2f84QsCpHzcCaMyVHAcoZ7e",
+  "created_time": 1746801221,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999805433414310",
+  "price": 4.880502892981279e-06,
+  "market_total": 1,
+  "market_cap": 4879.553310196941,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7i2r2GGuy76WJbKotQ4Mus5xC5maFpadZx21krQgpump",
+  "firstPool_createdAt": "2025-05-09T14:33:41Z"
+}

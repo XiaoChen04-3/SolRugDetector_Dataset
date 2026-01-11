@@ -1,0 +1,22 @@
+{
+  "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "name": "Fartcoin ",
+  "symbol": "Fartcoin ",
+  "decimals": 6,
+  "holder": 162642,
+  "first_mint_tx": "4x9KdECQzU8cuRjoa3SZch2aqK3PiSYKYAomPmQrYSFgwbnKeN2LV64VPAy46Xezm21oZSg7pPJHC7YS4hGVqz9S",
+  "first_mint_time": 1729231505,
+  "creator": "HyYNVYmnFmi87NsQqWzLJhUTPBKQUfgfhdbBa554nMFF",
+  "create_tx": "4x9KdECQzU8cuRjoa3SZch2aqK3PiSYKYAomPmQrYSFgwbnKeN2LV64VPAy46Xezm21oZSg7pPJHC7YS4hGVqz9S",
+  "created_time": 1729231505,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999982772401788",
+  "price": 0.36826081919334475,
+  "market_total": 447,
+  "market_cap": 368254474.9530083,
+  "fdv": 369104337.50055116,
+  "liquidity": 13727827.434011046,
+  "firstPool_id": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "firstPool_createdAt": "2024-10-18T06:05:05Z"
+}

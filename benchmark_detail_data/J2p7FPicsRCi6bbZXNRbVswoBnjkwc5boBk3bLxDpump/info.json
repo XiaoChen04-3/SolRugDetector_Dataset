@@ -1,0 +1,22 @@
+{
+  "address": "J2p7FPicsRCi6bbZXNRbVswoBnjkwc5boBk3bLxDpump",
+  "name": "World Health Organization",
+  "symbol": "WHO",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "2mtB6kE8yfVHHk3nkijz3EZnRMHiAwqSr8ybcfrv8zcZug9qHyGnjHmKWp7sUPKRhYNL3cFejiwqVkZucLEswWux",
+  "first_mint_time": 1745218795,
+  "creator": "CpzWHUVaoieE3nHbKWYzN5UQKu6WsvM4wDSDvxc73pcS",
+  "create_tx": "2mtB6kE8yfVHHk3nkijz3EZnRMHiAwqSr8ybcfrv8zcZug9qHyGnjHmKWp7sUPKRhYNL3cFejiwqVkZucLEswWux",
+  "created_time": 1745218795,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "34504182997450",
+  "price": 2.8455420843639403e-08,
+  "market_total": 1,
+  "market_cap": 0.9818310480583871,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7JokTxaq2JmiQjUnF4MRnjrbvv9Xdz1qM8o4gsG2fdwS",
+  "firstPool_createdAt": "2025-04-21T07:02:33Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "3qVbCb7VzNMugrrzySK8isioMgkrbYy56CHYtYcCAoo9",
+  "name": "WHALE COIN",
+  "symbol": "WHALECOIN",
+  "decimals": 9,
+  "holder": 21,
+  "first_mint_tx": "3A21HwMc9S3yVbwikKAxBKSkxFwSzB8ievJrRVQ7Gb5NiqB4x7viLnmhTUkQLie1nkoRdSjjmmKUi9FbXSKPy8Zr",
+  "first_mint_time": 1747413818,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "3A21HwMc9S3yVbwikKAxBKSkxFwSzB8ievJrRVQ7Gb5NiqB4x7viLnmhTUkQLie1nkoRdSjjmmKUi9FbXSKPy8Zr",
+  "created_time": 1747413818,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "993841372220637064",
+  "price": 1.1382091240834387e-09,
+  "market_total": 1,
+  "market_cap": 1.1370250073487542,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "9vFVJaAbii4NoyY8PWTWdn1bbzNPkPS4SNGkbCChZPDV",
+  "firstPool_createdAt": "2025-05-16T16:58:42Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "J5bETQN9FmLuFncmgPxU4THndumC4U9d1gfZoa9R5isj",
+  "name": "CatFrogDogShark",
+  "symbol": "CatFrog",
+  "decimals": 6,
+  "holder": 376,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "E4RiGyuLWrKFjFFLSVVM91vTFZjg9KCdjZLz9FeuGgrr",
+  "create_tx": "3zL4KgdyCd95VpvuH9FR3twBKBKT3bcLe9ssJCfqoPSULTZwGdJH9uxxdQcoYRW2o7jZSYJYkc9ZygALkBfv91Mo",
+  "created_time": 1718813666,
+  "mint_authority": "E4RiGyuLWrKFjFFLSVVM91vTFZjg9KCdjZLz9FeuGgrr",
+  "freeze_authority": "E4RiGyuLWrKFjFFLSVVM91vTFZjg9KCdjZLz9FeuGgrr",
+  "supply": "999662511296946473",
+  "price": 3.32513902726459e-10,
+  "market_total": 2,
+  "market_cap": 10.008668472066416,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "2wicZ7QPvUn1RNUHVUsdf8xAH22RBkiXEkGS43RDboJ4",
+  "firstPool_createdAt": "2024-06-24T09:59:40.834Z"
+}

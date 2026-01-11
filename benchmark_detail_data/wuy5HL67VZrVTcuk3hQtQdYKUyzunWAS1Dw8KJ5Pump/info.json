@@ -1,0 +1,22 @@
+{
+  "address": "wuy5HL67VZrVTcuk3hQtQdYKUyzunWAS1Dw8KJ5Pump",
+  "name": "Hooper the Floop",
+  "symbol": "FLOOP",
+  "decimals": 6,
+  "holder": 12,
+  "first_mint_tx": "2Z5KKaK5x42rE3DsJx4ZVicb2Gg7ccs8JGEZKdGRSUmKkxiRGYL7MVpDPVygHgp8SJNw5oftpVS2GmSJrfPzz3a9",
+  "first_mint_time": 1745399825,
+  "creator": "Gvmq4CVbuwhaQQ9PmQKq4qjf2AG3u9P64zTLqJLaAeiE",
+  "create_tx": "2Z5KKaK5x42rE3DsJx4ZVicb2Gg7ccs8JGEZKdGRSUmKkxiRGYL7MVpDPVygHgp8SJNw5oftpVS2GmSJrfPzz3a9",
+  "created_time": 1745399825,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "152730124539",
+  "price": 0.0005896874716891419,
+  "market_total": 1,
+  "market_cap": 5896874.716891419,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "699fzzRUHjSveuQWuMnRqPhbUQZNdiQzskRixrRdVZy2",
+  "firstPool_createdAt": "2025-04-23T09:21:10Z"
+}

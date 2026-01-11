@@ -1,0 +1,22 @@
+{
+  "address": "2hwBMzwRZvwkTNJ5aYdKqmJLwqwVVxUsQJ2SEvHNFP41",
+  "name": "WAYBLE",
+  "symbol": "WAYBLE",
+  "decimals": 9,
+  "holder": 424,
+  "first_mint_tx": "5h8d4oXMeN85Cqpx8R2GYhzTuH4QhCow93kjkXxEsFE7EfsqTy4NYNzBqXeJyWyAzL2HBF4G1VgjbRWieTf6Y3So",
+  "first_mint_time": 1737912760,
+  "creator": "9BKMis3AGPRV17pRpEqtA7sQEyjk9XSrm1wFxrhfaGif",
+  "create_tx": "5h8d4oXMeN85Cqpx8R2GYhzTuH4QhCow93kjkXxEsFE7EfsqTy4NYNzBqXeJyWyAzL2HBF4G1VgjbRWieTf6Y3So",
+  "created_time": 1737912760,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "95449922028183700",
+  "price": 2.242432729979234e-08,
+  "market_total": 1,
+  "market_cap": 2.1559265888883963,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "eErrM9gcCkX6mb3JYDzRAebttswAGHN8aZpeh1nc1wf",
+  "firstPool_createdAt": "2025-01-26T18:00:26Z"
+}

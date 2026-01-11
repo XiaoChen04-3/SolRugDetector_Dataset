@@ -1,0 +1,22 @@
+{
+  "address": "BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups",
+  "name": "Uranus",
+  "symbol": "URANUS",
+  "decimals": 6,
+  "holder": 13747,
+  "first_mint_tx": "27Y1xCkR6xUJgfy5EDg2TbEJVD6Ha7N7tiEokraktCQv6DxjVeEJoKdvuPJSMsZxGSEGgSsiCDnyveHd3RoJT4pL",
+  "first_mint_time": 1751515880,
+  "creator": "5Ljrp8yErX9jJtKxP8CZToT7i6TQod7ri44xGfq3KYPL",
+  "create_tx": "27Y1xCkR6xUJgfy5EDg2TbEJVD6Ha7N7tiEokraktCQv6DxjVeEJoKdvuPJSMsZxGSEGgSsiCDnyveHd3RoJT4pL",
+  "created_time": 1751515880,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "99992695189486",
+  "price": 0.3399545892595733,
+  "market_total": 125,
+  "market_cap": 33992975.62210283,
+  "fdv": 34232324.91491013,
+  "liquidity": 1017222.3373062375,
+  "firstPool_id": "BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups",
+  "firstPool_createdAt": "2025-07-03T04:11:20Z"
+}

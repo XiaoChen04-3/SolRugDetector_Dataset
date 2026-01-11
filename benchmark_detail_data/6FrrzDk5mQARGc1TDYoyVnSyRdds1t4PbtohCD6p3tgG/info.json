@@ -1,0 +1,22 @@
+{
+  "address": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+  "name": "USX",
+  "symbol": "USX",
+  "decimals": 6,
+  "holder": 19763,
+  "first_mint_tx": "bCTgkrPFXQcZrhnZnyBtmQV6AM1ny9Jeggri1t3ro8qa7h8sW4h8b59op33n4e73mHjJDehMt2R1RBSe1qzrUVm",
+  "first_mint_time": 1750514742,
+  "creator": "5RabYeYt19sor9RvExkiRvv1T9rWje5hPW7xeYXB6quQ",
+  "create_tx": "3GSpK81cwj5DWZRhJLLKh8XLoHDPYHKmuXjzjmmua5U37Ae29hAKvnbxL74HgQsutWA9mAsPLXHToZfiDr8P3Asg",
+  "created_time": 1750396835,
+  "mint_authority": "Ze3CQhTMi6KMU3nWZQUegA2JpeFd2eMx1Y2Gswqnto4",
+  "freeze_authority": "Ze3CQhTMi6KMU3nWZQUegA2JpeFd2eMx1Y2Gswqnto4",
+  "supply": "217553982429019",
+  "price": 1.0006815117610097,
+  "market_total": 25,
+  "market_cap": 217702248.02669987,
+  "fdv": 217670375.76677948,
+  "liquidity": 24512431.2333189,
+  "firstPool_id": "2e3WeM4WwdEqwTtRnWN3gJSbhNg1P6Aj2y7kEdfrYbix",
+  "firstPool_createdAt": "2025-08-05T14:57:36Z"
+}

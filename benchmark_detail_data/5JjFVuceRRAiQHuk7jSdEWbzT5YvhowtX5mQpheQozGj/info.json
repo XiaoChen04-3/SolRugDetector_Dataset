@@ -1,0 +1,22 @@
+{
+  "address": "5JjFVuceRRAiQHuk7jSdEWbzT5YvhowtX5mQpheQozGj",
+  "name": "Elon Party",
+  "symbol": "EP",
+  "decimals": 9,
+  "holder": 51,
+  "first_mint_tx": "3bGq3vU2Eb3Mz3QzaAmz91jLXGEEF4TnurvzFmm5wz5zWXGx9wB2wFhwURtX5PocDqou1NJ67p8DiRyBtawHTcy",
+  "first_mint_time": 1749401488,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "3bGq3vU2Eb3Mz3QzaAmz91jLXGEEF4TnurvzFmm5wz5zWXGx9wB2wFhwURtX5PocDqou1NJ67p8DiRyBtawHTcy",
+  "created_time": 1749401488,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999259032318380960",
+  "price": 8.091630985462483e-10,
+  "market_total": 2,
+  "market_cap": 0.8085635348410668,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "bUaRepVdd3cuTF7qNNJR9U8d3bjPMyq8mf2Df4ge5sD",
+  "firstPool_createdAt": "2025-06-08T16:58:41Z"
+}

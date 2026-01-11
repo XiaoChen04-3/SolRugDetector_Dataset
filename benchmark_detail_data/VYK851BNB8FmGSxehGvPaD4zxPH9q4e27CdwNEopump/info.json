@@ -1,0 +1,22 @@
+{
+  "address": "VYK851BNB8FmGSxehGvPaD4zxPH9q4e27CdwNEopump",
+  "name": "Helio",
+  "symbol": "helio",
+  "decimals": 6,
+  "holder": 2,
+  "first_mint_tx": "61Q7t5cEbR6i7tgbtynP8sVvNkidsdKPBeh83DwtBkpiswVVaeobJ1nTk66RQUx644srF2zGyM6Y2hCbh9RRCgFo",
+  "first_mint_time": 1747936034,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "61Q7t5cEbR6i7tgbtynP8sVvNkidsdKPBeh83DwtBkpiswVVaeobJ1nTk66RQUx644srF2zGyM6Y2hCbh9RRCgFo",
+  "created_time": 1747936034,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999999999999",
+  "price": 4.8720361601512165e-06,
+  "market_total": 1,
+  "market_cap": 4872.036160151217,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "VYK851BNB8FmGSxehGvPaD4zxPH9q4e27CdwNEopump",
+  "firstPool_createdAt": "2025-05-22T17:47:14Z"
+}

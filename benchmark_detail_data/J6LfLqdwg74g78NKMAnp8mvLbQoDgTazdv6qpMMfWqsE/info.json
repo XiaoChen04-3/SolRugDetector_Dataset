@@ -1,0 +1,22 @@
+{
+  "address": "J6LfLqdwg74g78NKMAnp8mvLbQoDgTazdv6qpMMfWqsE",
+  "name": "hog",
+  "symbol": "hog",
+  "decimals": 6,
+  "holder": 11,
+  "first_mint_tx": "2mZNNM4SkpTeYj89XzEbh9xGpPFQP948gKXesU4xpdNuwkTifXNn1yysLf93n5Umd788tyPiHb3aY7sLQ9XTurhL",
+  "first_mint_time": 1741191506,
+  "creator": "Br9zP4M2AJcQtJTdmrwkemZfQ7weMAytGAyjG98o5cJa",
+  "create_tx": "2mZNNM4SkpTeYj89XzEbh9xGpPFQP948gKXesU4xpdNuwkTifXNn1yysLf93n5Umd788tyPiHb3aY7sLQ9XTurhL",
+  "created_time": 1741191506,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "4305893661799",
+  "price": 1.0929098047170309e-05,
+  "market_total": 2,
+  "market_cap": 10929.09804717031,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "CAdiYoYkKNbPVB18cMQPtzZsabFMRKj8edzaVoMQy4pt",
+  "firstPool_createdAt": "2025-03-05T16:19:46Z"
+}

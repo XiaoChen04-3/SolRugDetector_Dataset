@@ -1,0 +1,22 @@
+{
+  "address": "85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+  "name": "Wormhole Token",
+  "symbol": "W",
+  "decimals": 6,
+  "holder": 109701,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "27ys3DemQZYJamgFt4WTGFty3B3d7zQFqS51ugRvJEA5",
+  "create_tx": "3SFQ8KbCX4LZdxRNPBbSqeErA56ncESrWgzTKTdf2PGiFMuA55WkHhgcTArG4QvmCGXQmS2Uxrh9zuJYDH5XQvRk",
+  "created_time": 1709843190,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9999980749218830",
+  "price": 0.07301200841683513,
+  "market_total": 80,
+  "market_cap": 730118678.7031666,
+  "fdv": 729974571.1545724,
+  "liquidity": 357162.32727212907,
+  "firstPool_id": "8dFTCTAbtGuHsdDL8WEPrTU6pXFDrU1QSjBTutw8fwZk",
+  "firstPool_createdAt": "2024-04-02T20:59:00Z"
+}

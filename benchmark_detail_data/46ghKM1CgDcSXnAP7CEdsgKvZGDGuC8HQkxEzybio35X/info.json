@@ -1,0 +1,22 @@
+{
+  "address": "46ghKM1CgDcSXnAP7CEdsgKvZGDGuC8HQkxEzybio35X",
+  "name": "2077 CODE",
+  "symbol": "2077",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "32aY644FosfNN9ngS3YgZBq8cPVg79uFSqUChpw3bDghV34YQB7RFb8qLGxka1xr1fMVCCb84DZjmCh5TA3rpd5p",
+  "first_mint_time": 1737102190,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "2poycCddGCKqGpdAATxnNCGCWdRkjSCWHZ7VjEpQRgBsTdwLo4qrbGnYRSVFwSrXo3sy7JHg6vrCTYeJ2w3xQnwn",
+  "created_time": 1737102186,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "922307804181516",
+  "price": 6.770795681716352e-08,
+  "market_total": 2,
+  "market_cap": 67.65725673821197,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GN5AG4PZJBRpikXsM7NcRmfvVhx9QEgX4NYAzuKF4BNn",
+  "firstPool_createdAt": "2025-01-17T08:25:39Z"
+}

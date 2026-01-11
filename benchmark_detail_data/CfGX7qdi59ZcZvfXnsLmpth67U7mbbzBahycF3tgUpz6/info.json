@@ -1,0 +1,22 @@
+{
+  "address": "CfGX7qdi59ZcZvfXnsLmpth67U7mbbzBahycF3tgUpz6",
+  "name": "Japanese Emotional Support Meme",
+  "symbol": "GREENAPPLE",
+  "decimals": 6,
+  "holder": 2,
+  "first_mint_tx": "3ZXqfskfVnkAP2UebcJZPsC8vSPnNrPTYXpzkbF6rtsEQoPsCGGYAjFFqW7zEsgVgSG72TzyyUBjvYmFbYQeYZQ7",
+  "first_mint_time": 1745498361,
+  "creator": "2c5WdJJZtcgtguNqRKaHPi2JqaUXCkVA7w8hwX2yq9Dn",
+  "create_tx": "59fEDM7XfGBdo6VYXm4DENz32DC6dmygk3V9o9JZ661uAFEXgMoH8zzMVApEANmysy61QYFDnrNCTNyJSLDBuGnw",
+  "created_time": 1745498361,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "21910415714",
+  "price": 0.0005749297682085925,
+  "market_total": 1,
+  "market_cap": 574929.7682085925,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "8Ua85MUDeWb7DGYx8HBcqHHsMkBhXbwMTSBpFvN6XjFn",
+  "firstPool_createdAt": "2025-04-24T12:40:50Z"
+}

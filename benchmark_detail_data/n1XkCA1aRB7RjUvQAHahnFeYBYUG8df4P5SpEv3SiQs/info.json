@@ -1,0 +1,22 @@
+{
+  "address": "n1XkCA1aRB7RjUvQAHahnFeYBYUG8df4P5SpEv3SiQs",
+  "name": "SocialCoin",
+  "symbol": "SC",
+  "decimals": 6,
+  "holder": 12,
+  "first_mint_tx": "59vD29L5SUFUG8m9pLRj1mboVTsQ9etAkMX82hVo29QuTLjRrsk3UNENpEUcvNDFTNQzyeK2RF1qfCJT2XdNjghS",
+  "first_mint_time": 1742155670,
+  "creator": "hXGT8JrWChmAms24wxRzGUw21KPwMyfRByVaBDdzJWm",
+  "create_tx": "59vD29L5SUFUG8m9pLRj1mboVTsQ9etAkMX82hVo29QuTLjRrsk3UNENpEUcvNDFTNQzyeK2RF1qfCJT2XdNjghS",
+  "created_time": 1742155670,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "362685957379491",
+  "price": 4.39423e-10,
+  "market_total": 1,
+  "market_cap": 0.439423,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": null,
+  "firstPool_createdAt": null
+}

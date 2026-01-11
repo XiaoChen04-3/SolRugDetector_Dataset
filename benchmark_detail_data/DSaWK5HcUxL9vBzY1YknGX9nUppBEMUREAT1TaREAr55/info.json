@@ -1,0 +1,22 @@
+{
+  "address": "DSaWK5HcUxL9vBzY1YknGX9nUppBEMUREAT1TaREAr55",
+  "name": "Trump Wif Drip",
+  "symbol": "TWD",
+  "decimals": 9,
+  "holder": 44,
+  "first_mint_tx": "2K3idrqvPVSQTK9bnKEcrUwbkJASvPDSTv3S6RPQuN7rJqQmaVuZLbCuoaAeWEBxZs8gi5xtq3bGdxztYRUbErRi",
+  "first_mint_time": 1749141997,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "2K3idrqvPVSQTK9bnKEcrUwbkJASvPDSTv3S6RPQuN7rJqQmaVuZLbCuoaAeWEBxZs8gi5xtq3bGdxztYRUbErRi",
+  "created_time": 1749141997,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998267152758653690",
+  "price": 1.8842718371467605e-09,
+  "market_total": 1,
+  "market_cap": 1.8810066818918143,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "ECfDd342Xu8pFW4zHdmjTioaoFs5MGK9SGh9fvJgSQXU",
+  "firstPool_createdAt": "2025-06-05T17:00:23Z"
+}

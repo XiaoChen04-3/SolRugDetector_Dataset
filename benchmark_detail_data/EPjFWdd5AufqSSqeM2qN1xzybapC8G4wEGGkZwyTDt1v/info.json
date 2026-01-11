@@ -1,0 +1,22 @@
+{
+  "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "name": "USDC",
+  "symbol": "USDC",
+  "decimals": 6,
+  "holder": 5473635,
+  "first_mint_tx": "5bLgbFhs1tugs4YHFHxmoBWdanG8N7sqjAYT9FWPkXpmPhtr2haifoLg65uLBLzdc1sh4FuEfRG6VZ82T1u2xvLX",
+  "first_mint_time": 1721427641,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+  "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+  "supply": "10764512326709085",
+  "price": 1,
+  "market_total": 108954,
+  "market_cap": 10851135346.377209,
+  "fdv": 10762387676.645092,
+  "liquidity": 4765903.792891263,
+  "firstPool_id": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+  "firstPool_createdAt": "2021-03-29T10:05:48Z"
+}

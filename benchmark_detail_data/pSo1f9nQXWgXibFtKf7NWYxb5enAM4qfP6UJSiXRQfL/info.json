@@ -1,0 +1,22 @@
+{
+  "address": "pSo1f9nQXWgXibFtKf7NWYxb5enAM4qfP6UJSiXRQfL",
+  "name": "Phantom Staked SOL",
+  "symbol": "PSOL",
+  "decimals": 9,
+  "holder": 94817,
+  "first_mint_tx": "3cerTiLCEEXEWEZscRkcjSDgHio2BS48uYmZQPE7XXdGrRxzgCbGDUjFedM451QuC6BYhUpF3doe6cWmK1QsAL7S",
+  "first_mint_time": 1743085447,
+  "creator": "9q7mbQgDH4abwdRWSSofeQBq5raHdqQdsBTGN7Z1DTKc",
+  "create_tx": "MgKDLPrmE8yTvPX2Nzm1S61yRH1dN1fh1ajPNMb3grprJc8S5aTZ1rF7HYcr6aWD5dkCc8gh3n9o5yZWr7NuydF",
+  "created_time": 1742983726,
+  "mint_authority": "2zeXA69dFoMLFLdzCfcff35aL7Y7uBZnjKBGWtESgVfS",
+  "freeze_authority": null,
+  "supply": "850895261564017",
+  "price": 199.0760606392944,
+  "market_total": 22,
+  "market_cap": 169397175.1249637,
+  "fdv": 169429104.23177642,
+  "liquidity": 169429104.23177642,
+  "firstPool_id": "3XLkRVg69AgwKAbnSjJpm3PB4QgVeXFEjiXfw5shWMBT",
+  "firstPool_createdAt": "2025-05-06T22:44:38Z"
+}

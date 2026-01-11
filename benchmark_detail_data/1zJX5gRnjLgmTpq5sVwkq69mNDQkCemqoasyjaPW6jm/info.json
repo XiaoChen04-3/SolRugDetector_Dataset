@@ -1,0 +1,22 @@
+{
+  "address": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+  "name": "KLEDAI",
+  "symbol": "KLED",
+  "decimals": 9,
+  "holder": 6817,
+  "first_mint_tx": "5jx8LiA29vyduAYkNdPngTy12tKDfyCRx3C3y6rdLLP6bXc8HdZufDjvDdy3cxRCyA23tTzbhf3CGoQfNW5t4Vd1",
+  "first_mint_time": 1747874523,
+  "creator": "5qWya6UjwWnGVhdSBL3hyZ7B45jbk6Byt1hwd7ohEGXE",
+  "create_tx": "5jx8LiA29vyduAYkNdPngTy12tKDfyCRx3C3y6rdLLP6bXc8HdZufDjvDdy3cxRCyA23tTzbhf3CGoQfNW5t4Vd1",
+  "created_time": 1747874523,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999811483698892462",
+  "price": 0.036847713509949934,
+  "market_total": 50,
+  "market_cap": 36840767.14985958,
+  "fdv": 36852594.35693293,
+  "liquidity": 1242550.813094303,
+  "firstPool_id": "1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
+  "firstPool_createdAt": "2025-05-22T00:42:03Z"
+}

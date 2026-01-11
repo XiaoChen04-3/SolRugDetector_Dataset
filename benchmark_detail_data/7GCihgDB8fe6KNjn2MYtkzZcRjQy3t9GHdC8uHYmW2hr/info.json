@@ -1,0 +1,22 @@
+{
+  "address": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
+  "name": "POPCAT",
+  "symbol": "POPCAT",
+  "decimals": 9,
+  "holder": 140147,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "Gda3vwfRN62ambyyvRN7uSwpUVPzsAVJy7Zk5ue3BuuD",
+  "create_tx": "6mgGCGa3YSEMpgabCVmaiiG9AuKcUPV5KahAPRBfgiqmStBAs8Ab8JnuZzsKLNZALkPRNUQcEaM22fEovFxWub9",
+  "created_time": 1702413767,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "979938908590375875",
+  "price": 0.15326918208516707,
+  "market_total": 224,
+  "market_cap": 150194435.02195102,
+  "fdv": 150449842.40357143,
+  "liquidity": 10027650.574802294,
+  "firstPool_id": "6rBoG7ShzBDbAxDVrPg3KqxRBDcatwezi86kbELGT2ar",
+  "firstPool_createdAt": "2024-03-25T19:07:52Z"
+}

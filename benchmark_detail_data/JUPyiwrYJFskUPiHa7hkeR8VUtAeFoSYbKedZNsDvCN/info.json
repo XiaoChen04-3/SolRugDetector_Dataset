@@ -1,0 +1,22 @@
+{
+  "address": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "name": "Jupiter",
+  "symbol": "JUP",
+  "decimals": 6,
+  "holder": 874343,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "JUPhop9E8ZfdJ5FNHhxQt4uAih822Vs4QpqsWcewFbq",
+  "create_tx": "4h5iBF43gC88BKrjkuC8RytGtKeMzj7Z93go9tPa3GCgnjgw1sQUsV4N44LCTxDuQ9KL8Sut88Jt1EunXNqptzbZ",
+  "created_time": 1706172863,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "6999010825451239",
+  "price": 0.3665223748369899,
+  "market_total": 556,
+  "market_cap": 2565294069.639577,
+  "fdv": 2565644953.5240455,
+  "liquidity": 6379488.843486599,
+  "firstPool_id": "2pspvjWWaf3dNgt3jsgSzFCNvMGPb7t8FrEYvLGjvcCe",
+  "firstPool_createdAt": "2024-01-29T17:33:29Z"
+}

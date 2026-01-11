@@ -1,0 +1,22 @@
+{
+  "address": "4e3NuooxJ4DCF2y3AvykAA6z4uWh56CrScDZT9AKpump",
+  "name": "WOJAK",
+  "symbol": "WOJAK",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "2iZwYfvtWQhem9RaTqU9FDxq9sYBvuCVmzhDuQwve1uV3KbP3w9eHmZ6V9Ntkex2aqm1PhQNxEutwSmRniHgVyon",
+  "first_mint_time": 1745244520,
+  "creator": "7X9mRbpRtqno6cXsnYUwz2xsuWTqAGScT2ETUXKAJtfM",
+  "create_tx": "2iZwYfvtWQhem9RaTqU9FDxq9sYBvuCVmzhDuQwve1uV3KbP3w9eHmZ6V9Ntkex2aqm1PhQNxEutwSmRniHgVyon",
+  "created_time": 1745244520,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "219442435775",
+  "price": 0.0013507289308698379,
+  "market_total": 1,
+  "market_cap": 13507289.308698379,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "KJjHWVAQszC3qLHr1Szrj3ePmPGS7uH4HNHmeRMsHbS",
+  "firstPool_createdAt": "2025-04-21T14:09:44Z"
+}

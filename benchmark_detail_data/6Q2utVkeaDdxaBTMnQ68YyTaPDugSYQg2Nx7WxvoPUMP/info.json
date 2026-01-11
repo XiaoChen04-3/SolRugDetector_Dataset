@@ -1,0 +1,22 @@
+{
+  "address": "6Q2utVkeaDdxaBTMnQ68YyTaPDugSYQg2Nx7WxvoPUMP",
+  "name": "CLITTY COIN",
+  "symbol": "CLITTY",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "4PLeZTEvkbTUriyWEPkmPPmbpxpmXibxPMSWKcVpvfwZNdag2JnvZsecHFDNshDe86wY6wPkkM6AfLVAqtWBg3KQ",
+  "first_mint_time": 1745220869,
+  "creator": "FteHXEF8BJk6Qrj3qPU9r7fkCwf7Rg4QE4D9QLUkNXwW",
+  "create_tx": "4PLeZTEvkbTUriyWEPkmPPmbpxpmXibxPMSWKcVpvfwZNdag2JnvZsecHFDNshDe86wY6wPkkM6AfLVAqtWBg3KQ",
+  "created_time": 1745220869,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "154055523140",
+  "price": 9.724004164722542e-05,
+  "market_total": 1,
+  "market_cap": 14.9803654861187,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "D3oConQPSKcvmEtat68ypgfee3fttFFEyQzUv9rdYzf5",
+  "firstPool_createdAt": "2025-04-21T07:35:18Z"
+}

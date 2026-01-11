@@ -1,0 +1,22 @@
+{
+  "address": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+  "name": "TROLL",
+  "symbol": "TROLL",
+  "decimals": 6,
+  "holder": 49337,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "AB5EUPJjBSAoGqWCAQ3EHPSTbBarsAMEf6TJi7tibo2D",
+  "create_tx": "2iVL4ofvPdTYWHQyrZNjHzDzmiGiKPtgYD3BKVvpnbzF6BLtZFVGCjnMNivrE26hL3j4tkbv128Q426S2XW66HM7",
+  "created_time": 1710100402,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998943449234733",
+  "price": 0.08750283942792204,
+  "market_total": 193,
+  "market_cap": 87410388.2619545,
+  "fdv": 87577074.2796749,
+  "liquidity": 2559541.116524773,
+  "firstPool_id": "2dDRYU6dByYuUKVYRUjpLyGXj1YMYAmCPqZnqDBsVTqS",
+  "firstPool_createdAt": "2025-04-20T13:22:51Z"
+}

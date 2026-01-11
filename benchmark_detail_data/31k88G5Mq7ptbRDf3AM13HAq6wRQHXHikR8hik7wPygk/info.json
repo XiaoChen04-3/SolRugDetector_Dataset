@@ -1,0 +1,22 @@
+{
+  "address": "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk",
+  "name": "Graphite",
+  "symbol": "GP",
+  "decimals": 9,
+  "holder": 11687,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "59335027557033543",
+  "price": 0.5464944260492783,
+  "market_total": 115,
+  "market_cap": 32426261.82939916,
+  "fdv": 32445641.66752888,
+  "liquidity": 654601.946987423,
+  "firstPool_id": "EKQ92d7ZxV8CQHqg94PEmb5kcm85jAV9C789qzg95tWY",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

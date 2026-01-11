@@ -1,0 +1,22 @@
+{
+  "address": "DUSDt4AeLZHWYmcXnVGYdgAzjtzU5mXUVnTMdnSzAttM",
+  "name": "StandX DUSD",
+  "symbol": "DUSD",
+  "decimals": 6,
+  "holder": 5164,
+  "first_mint_tx": "2GGSiMR8go2eLPkeRwG8TtBuVcfKq6KoEit857CBGdZuPLAsFJW6SGyELs2d324sSd2VoHw9kieE7hCwuN7uhRcy",
+  "first_mint_time": 1734950433,
+  "creator": "8BRbk69F5dnPrxvnnWMhmWVyqECWnGcYDfMT8G96JzBh",
+  "create_tx": "5W8CvwZCZbioA14FqxkFPEbog6qBy5GyGadxJwq3vemcx1gZweziQXP1hzeHBGCBpJzXWvLtiRqwDtXdq4iXYVJh",
+  "created_time": 1734942532,
+  "mint_authority": "H4Mp7WL282pdbY9V9N7AJnsQwB5yyrU1E7svfsH2Ur5h",
+  "freeze_authority": "H4Mp7WL282pdbY9V9N7AJnsQwB5yyrU1E7svfsH2Ur5h",
+  "supply": "18039710173301",
+  "price": null,
+  "market_total": 6,
+  "market_cap": 206402946,
+  "fdv": 18020872.316106375,
+  "liquidity": 2291671.3986714412,
+  "firstPool_id": "DbsTAmxnFAWRvigSks6DahpKi5Ypz3w2BMKEejTJcGGm",
+  "firstPool_createdAt": "2025-01-08T02:53:15Z"
+}

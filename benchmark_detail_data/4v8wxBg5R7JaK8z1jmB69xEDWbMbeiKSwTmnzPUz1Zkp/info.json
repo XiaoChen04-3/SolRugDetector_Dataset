@@ -1,0 +1,22 @@
+{
+  "address": "4v8wxBg5R7JaK8z1jmB69xEDWbMbeiKSwTmnzPUz1Zkp",
+  "name": "MOBCAT",
+  "symbol": "MOBCAT",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "3Lv8XH5RTpAsJ3s2ggNrMJtwDEEqTGzdYMnUEssiPqq5KQFcuyqHwvzGCyXj3bKBw6MfWhVterQHXQ49CbDDbwNd",
+  "first_mint_time": 1737115417,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "3HrderuxKvVFcqQGANxn3vz3TVGZDzrEChzq4cipoy87vAfz4nV8eDKQNCATmQrAQykTxFYgtYtY5p5Js4mw8kB2",
+  "created_time": 1737115412,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "950226320151989",
+  "price": 4.04536345933671e-08,
+  "market_total": 2,
+  "market_cap": 40.45363403000574,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "Bvd7EwzKmZpwMbi3mFCbzWjnBreYb7x7mugteQWcBsAM",
+  "firstPool_createdAt": "2025-01-17T12:06:43Z"
+}

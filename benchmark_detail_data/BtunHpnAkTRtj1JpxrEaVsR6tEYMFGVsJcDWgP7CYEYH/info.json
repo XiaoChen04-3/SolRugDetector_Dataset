@@ -1,0 +1,22 @@
+{
+  "address": "BtunHpnAkTRtj1JpxrEaVsR6tEYMFGVsJcDWgP7CYEYH",
+  "name": "sealsToken",
+  "symbol": "SEALS",
+  "decimals": 6,
+  "holder": 5,
+  "first_mint_tx": "55JxsrTLwojzfthvbvnGkGEJcCsyyCbs53EcEuupU9dLXss1KirT2MvHNbeSJNRcoLrbNFGtSdQFVmvpzDTJpVui",
+  "first_mint_time": 1741193110,
+  "creator": "Br9zP4M2AJcQtJTdmrwkemZfQ7weMAytGAyjG98o5cJa",
+  "create_tx": "55JxsrTLwojzfthvbvnGkGEJcCsyyCbs53EcEuupU9dLXss1KirT2MvHNbeSJNRcoLrbNFGtSdQFVmvpzDTJpVui",
+  "created_time": 1741193110,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1474323742582",
+  "price": 1.857192e-07,
+  "market_total": 2,
+  "market_cap": 185.7192,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "9yUYgGbkSyibEE8AwwhbrVZVYD2c8W3zYZczWyBxM5ET",
+  "firstPool_createdAt": "2025-03-05T16:46:59Z"
+}

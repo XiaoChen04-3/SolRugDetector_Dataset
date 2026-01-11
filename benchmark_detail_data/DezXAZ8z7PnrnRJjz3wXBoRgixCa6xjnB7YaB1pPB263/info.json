@@ -1,0 +1,22 @@
+{
+  "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "name": "Bonk",
+  "symbol": "Bonk",
+  "decimals": 5,
+  "holder": 985514,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "8799531339340452203",
+  "price": 1.4602882163859451e-05,
+  "market_total": 622,
+  "market_cap": 1284985192.8023975,
+  "fdv": 1287241308.457117,
+  "liquidity": 8186059.76091033,
+  "firstPool_id": "GBMoNx84HsFdVK63t8BZuDgyZhSBaeKWB4pHHpoeRM9z",
+  "firstPool_createdAt": "2023-05-11T17:09:10Z"
+}

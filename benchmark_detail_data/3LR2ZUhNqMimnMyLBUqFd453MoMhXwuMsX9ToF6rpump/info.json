@@ -1,0 +1,22 @@
+{
+  "address": "3LR2ZUhNqMimnMyLBUqFd453MoMhXwuMsX9ToF6rpump",
+  "name": "coned dog",
+  "symbol": "cDOG",
+  "decimals": 6,
+  "holder": 135,
+  "first_mint_tx": "2PbbZ5XtG24mJ851bdqzB6xk2pNPtQ298AhD5yuSNdQCmtcbXxXfGctiFTaV2VAoDAUXzrXP5uq84c7EoVt2cT5Q",
+  "first_mint_time": 1723654598,
+  "creator": "5BuAkwHKSPr876fpuyxCNdwL9cyEmQYR9yCPFigtNdsG",
+  "create_tx": "2PbbZ5XtG24mJ851bdqzB6xk2pNPtQ298AhD5yuSNdQCmtcbXxXfGctiFTaV2VAoDAUXzrXP5uq84c7EoVt2cT5Q",
+  "created_time": 1723654598,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "997349578528564",
+  "price": 5.112679158660807e-06,
+  "market_total": 1,
+  "market_cap": 5112.67390364055,
+  "fdv": 5098.220895146953,
+  "liquidity": 4955.160250110728,
+  "firstPool_id": "3LR2ZUhNqMimnMyLBUqFd453MoMhXwuMsX9ToF6rpump",
+  "firstPool_createdAt": "2024-08-14T16:56:38Z"
+}

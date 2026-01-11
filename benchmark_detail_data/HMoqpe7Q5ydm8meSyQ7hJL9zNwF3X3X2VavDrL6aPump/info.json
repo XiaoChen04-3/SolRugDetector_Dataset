@@ -1,0 +1,22 @@
+{
+  "address": "HMoqpe7Q5ydm8meSyQ7hJL9zNwF3X3X2VavDrL6aPump",
+  "name": "META",
+  "symbol": "META",
+  "decimals": 6,
+  "holder": 7,
+  "first_mint_tx": "46ThkEZ2ARY8kikrY2rGGcGpAUhJbesTBLAinEMPFpdFvNrLVk4DwGubYpMpS9miYqm5Ssq2G6m69NNWBV5NdkM4",
+  "first_mint_time": 1745518873,
+  "creator": "3VoTsHVWApR4t4sKJHbRGs2YGzE7qGQEwU85GkohueNe",
+  "create_tx": "46ThkEZ2ARY8kikrY2rGGcGpAUhJbesTBLAinEMPFpdFvNrLVk4DwGubYpMpS9miYqm5Ssq2G6m69NNWBV5NdkM4",
+  "created_time": 1745518873,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "191276354496",
+  "price": 0.00013676431315223043,
+  "market_total": 1,
+  "market_cap": 1367643.1315223044,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "HXwnv8dtJ2o3j3DJskZGUbduykpjob7RGvFYTBSsVhNY",
+  "firstPool_createdAt": "2025-04-24T18:24:52Z"
+}

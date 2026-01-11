@@ -1,0 +1,22 @@
+{
+  "address": "PtaAwp1r5MGF4Bvm97VLufpobJWwyn8RR2YerT4omPa",
+  "name": "LF999",
+  "symbol": "999",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "63KqzPoAoTPCEPt29h1iFQxSZ9QENYoghTEH5uc4Wavr2ioqeJSPcKQ6vCPstu9RCr6rnAi7VQMH1SngytYeLKYL",
+  "first_mint_time": 1736686866,
+  "creator": "DfExcwUCaRBXAgEMymh7E7Mu2Zpvfpt9uSWEAMUnXCBx",
+  "create_tx": "63KqzPoAoTPCEPt29h1iFQxSZ9QENYoghTEH5uc4Wavr2ioqeJSPcKQ6vCPstu9RCr6rnAi7VQMH1SngytYeLKYL",
+  "created_time": 1736686866,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999999944668",
+  "price": 5.505345129152732e-06,
+  "market_total": 1,
+  "market_cap": 5505.345129152732,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "PtaAwp1r5MGF4Bvm97VLufpobJWwyn8RR2YerT4omPa",
+  "firstPool_createdAt": "2025-01-12T13:01:06Z"
+}

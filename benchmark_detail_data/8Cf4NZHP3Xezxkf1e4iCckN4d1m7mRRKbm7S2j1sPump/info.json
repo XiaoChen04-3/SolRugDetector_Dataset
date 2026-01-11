@@ -1,0 +1,22 @@
+{
+  "address": "8Cf4NZHP3Xezxkf1e4iCckN4d1m7mRRKbm7S2j1sPump",
+  "name": "Pierbattista Pizzaballa",
+  "symbol": "Pope",
+  "decimals": 6,
+  "holder": 8,
+  "first_mint_tx": "4Ph1WrRdJSLKCaN4fbeCBAzmLUBym3bpMZKdDSteKFnzNVLFeYdNifj53ekvKFL5KdmmyjFtaoaojQYwdJQCQtJX",
+  "first_mint_time": 1745499091,
+  "creator": "GT9ifbUgGbRoVYi41mSAeNaWtE1tej7TnsGo5V28VeYS",
+  "create_tx": "4Ph1WrRdJSLKCaN4fbeCBAzmLUBym3bpMZKdDSteKFnzNVLFeYdNifj53ekvKFL5KdmmyjFtaoaojQYwdJQCQtJX",
+  "created_time": 1745499091,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "298372972820",
+  "price": 0.00019465159403846453,
+  "market_total": 1,
+  "market_cap": 142.71075987797536,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7DEzcmR2aA9r6oUJode5s8qEPEmVQLaKPPVi2gnbcGyX",
+  "firstPool_createdAt": "2025-04-24T12:53:02Z"
+}

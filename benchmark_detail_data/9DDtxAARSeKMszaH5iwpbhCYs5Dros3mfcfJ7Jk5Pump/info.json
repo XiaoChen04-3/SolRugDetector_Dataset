@@ -1,0 +1,22 @@
+{
+  "address": "9DDtxAARSeKMszaH5iwpbhCYs5Dros3mfcfJ7Jk5Pump",
+  "name": "$APPLE",
+  "symbol": "$APPLE",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "5tswwb6qeuen1izcjbUfib7VrePdYczQ4KhHCiyQNTnBPAqztqwdsz8HwV3xK76n5fxHxNjjadJyJ6tVXfPChMY8",
+  "first_mint_time": 1745226358,
+  "creator": "7CNzvyya7z5vxYWnu2CZ55M43SGCBXYtBc9e8hyDBLb9",
+  "create_tx": "5tswwb6qeuen1izcjbUfib7VrePdYczQ4KhHCiyQNTnBPAqztqwdsz8HwV3xK76n5fxHxNjjadJyJ6tVXfPChMY8",
+  "created_time": 1745226358,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "139121855123",
+  "price": 0.0008557822961003001,
+  "market_total": 1,
+  "market_cap": 119.05802061575002,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "CHTxykMkN54fjpCtj9jXguZa3bt9ps3wFeBSdmJy9aw5",
+  "firstPool_createdAt": "2025-04-21T09:07:00Z"
+}

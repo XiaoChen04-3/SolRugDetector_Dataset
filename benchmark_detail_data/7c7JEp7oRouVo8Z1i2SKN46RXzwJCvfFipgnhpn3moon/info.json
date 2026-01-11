@@ -1,0 +1,22 @@
+{
+  "address": "7c7JEp7oRouVo8Z1i2SKN46RXzwJCvfFipgnhpn3moon",
+  "name": "Turn Signal The Cat",
+  "symbol": "TURN",
+  "decimals": 6,
+  "holder": 19,
+  "first_mint_tx": "44ZTK6nGafGFwHrJAGA8y17Sxgu22DKegUgJ2Jk2A7NdKyndw2pDXmJ65wDJ1MFqvbKgqWtQ1Jz8M41A8GksFTTG",
+  "first_mint_time": 1740850092,
+  "creator": "4RSevmpj311wA6V1RpT8wLv7fUvqv39SkmLf1Hw1pCT6",
+  "create_tx": "44ZTK6nGafGFwHrJAGA8y17Sxgu22DKegUgJ2Jk2A7NdKyndw2pDXmJ65wDJ1MFqvbKgqWtQ1Jz8M41A8GksFTTG",
+  "created_time": 1740850092,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1882126626974",
+  "price": 3.960914371825389e-09,
+  "market_total": 1,
+  "market_cap": 3.960914371825389,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FL4dDv9mh1WQkw3Yn6BhL7LZzGFHRYfEHbVVpVt6SDSm",
+  "firstPool_createdAt": "2025-03-01T17:30:55Z"
+}

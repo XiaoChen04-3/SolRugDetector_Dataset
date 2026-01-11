@@ -1,0 +1,22 @@
+{
+  "address": "HPa6FbDi9HroY8tiXxoPLpJ2hRqZQToT7Ezkvq8sLoPq",
+  "name": "Tosan",
+  "symbol": "TOSN",
+  "decimals": 9,
+  "holder": 766,
+  "first_mint_tx": "KL71YHmtLd6RFe9VWsV1eJ2Wr4FNanBkqzjvo9YFF5KADATrGZ4aBz6QJBEsp6Zw883E7yoKGmF3s5RJ4vDNEbJ",
+  "first_mint_time": 1742400166,
+  "creator": "8rA23m8nzNs6JM8S8RwE26gM7RbXvTKesSVzZjp4uUqN",
+  "create_tx": "KL71YHmtLd6RFe9VWsV1eJ2Wr4FNanBkqzjvo9YFF5KADATrGZ4aBz6QJBEsp6Zw883E7yoKGmF3s5RJ4vDNEbJ",
+  "created_time": 1742400166,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9998886438887996",
+  "price": 0.004080474626480464,
+  "market_total": 2,
+  "market_cap": 40804.74626480035,
+  "fdv": 40757.8654961577,
+  "liquidity": 521.0945563766903,
+  "firstPool_id": "8v4XjZMdBsdzXby7mYW5zbf1CHRzyumLWYEzq4TvePkC",
+  "firstPool_createdAt": "2025-03-19T16:11:58Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump",
+  "name": "The Spirit of Gambling",
+  "symbol": "Tokabu",
+  "decimals": 6,
+  "holder": 11783,
+  "first_mint_tx": "5Fffdjpb7Cqt5w3T9B5GLEzpgJNqvRwyqysdKsbUW9xDFp1dBaipk3B1AE7MrxpX5ya2KPPHeQivLsYaQ3LtH2QZ",
+  "first_mint_time": 1749247401,
+  "creator": "Bti9iNjbkUBFPYcVM9nbxUbdPeMrGZe7Yi3KhP9Luguu",
+  "create_tx": "5Fffdjpb7Cqt5w3T9B5GLEzpgJNqvRwyqysdKsbUW9xDFp1dBaipk3B1AE7MrxpX5ya2KPPHeQivLsYaQ3LtH2QZ",
+  "created_time": 1749247401,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998683032832729",
+  "price": 0.0081405160633342,
+  "market_total": 61,
+  "market_cap": 8129795.270954147,
+  "fdv": 8372495.503637364,
+  "liquidity": 579895.3684825595,
+  "firstPool_id": "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump",
+  "firstPool_createdAt": "2025-06-06T22:03:21Z"
+}

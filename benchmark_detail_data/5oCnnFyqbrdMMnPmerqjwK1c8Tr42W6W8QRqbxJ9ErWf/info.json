@@ -1,0 +1,22 @@
+{
+  "address": "5oCnnFyqbrdMMnPmerqjwK1c8Tr42W6W8QRqbxJ9ErWf",
+  "name": "Peponkey",
+  "symbol": "peponkey",
+  "decimals": 8,
+  "holder": 25,
+  "first_mint_tx": "2PvS9HqEFp1tMAKE4RmDD5Hn783amTsRqicx5SwnUnKr6u41vzTBkCksN33Q4SRuLD7k4CN7BeGHgmkgC4xSnpKb",
+  "first_mint_time": 1746125836,
+  "creator": "AFZwfykZ2wks5rKyGJ71Q7ZsiVkVfFEFzPnNsscaLkXA",
+  "create_tx": "2PvS9HqEFp1tMAKE4RmDD5Hn783amTsRqicx5SwnUnKr6u41vzTBkCksN33Q4SRuLD7k4CN7BeGHgmkgC4xSnpKb",
+  "created_time": 1746125836,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "987222977936196264",
+  "price": 6.714043263984948e-09,
+  "market_total": 2,
+  "market_cap": 66.30796175500332,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GexuPAFvtEFsdnsRYnL2fKHyvnchAdeQLfMqL9pTHjiF",
+  "firstPool_createdAt": "2025-05-01T19:00:21Z"
+}

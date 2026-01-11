@@ -1,0 +1,22 @@
+{
+  "address": "nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+  "name": "Nosana",
+  "symbol": "NOS",
+  "decimals": 6,
+  "holder": 49558,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "99999848169071",
+  "price": 0.4761159875044677,
+  "market_total": 46,
+  "market_cap": 47611526.50436639,
+  "fdv": 47389621.90047699,
+  "liquidity": 563701.7404658706,
+  "firstPool_id": "BMXnmmfSjsCxJWAMHxLxSvTjMM9pSo6PS7y1sCznjHnR",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

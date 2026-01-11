@@ -1,0 +1,22 @@
+{
+  "address": "9gzQ29gfbvsRkprk4PLF7hp1FM2k5WYgDA75XsbAPump",
+  "name": "COCA COLA",
+  "symbol": "COCACOLA",
+  "decimals": 6,
+  "holder": 5,
+  "first_mint_tx": "566ZFrrYzy1Uf4okvEetQTxHc3e8fcr1z5whDk6NZCCbeziLE1UQ5guvUoTtbSis3KZRaHFF9u3g25fSwpTfKoFn",
+  "first_mint_time": 1745260908,
+  "creator": "9zTQ8zwTNmJffA822ZWVZXpjdx668HZEuNFm5GsVHXna",
+  "create_tx": "566ZFrrYzy1Uf4okvEetQTxHc3e8fcr1z5whDk6NZCCbeziLE1UQ5guvUoTtbSis3KZRaHFF9u3g25fSwpTfKoFn",
+  "created_time": 1745260908,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "387821775651685",
+  "price": 5.307726098610701e-06,
+  "market_total": 1,
+  "market_cap": 53077.26098610701,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "C4Wm9vruQ6vDq6GMPpErbRBhWRsRkGzpE9Qs6xmMS93V",
+  "firstPool_createdAt": "2025-04-21T18:42:41Z"
+}

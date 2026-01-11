@@ -1,0 +1,22 @@
+{
+  "address": "HSgyBJJohh8WLGZymy4nicBYdpBgk9P3Qx11HgqnaGMf",
+  "name": "MAGA",
+  "symbol": "MAGA",
+  "decimals": 6,
+  "holder": 857,
+  "first_mint_tx": "6mC2sVpDKDPvX1me7EC9rLLBAU66VHYjDXck4FnKDRt1FCWt81nvWpyGE8rGKkSv9ZEHPN9JgFQgRoCAePGj1Tc",
+  "first_mint_time": 1737411597,
+  "creator": "FJawfeGTDBvx46qTBLJKSoEWwbh3w3UGEbJxLvwTnesm",
+  "create_tx": "6mC2sVpDKDPvX1me7EC9rLLBAU66VHYjDXck4FnKDRt1FCWt81nvWpyGE8rGKkSv9ZEHPN9JgFQgRoCAePGj1Tc",
+  "created_time": 1737411597,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "996140792509544",
+  "price": 1.3547702896656899e-05,
+  "market_total": 1,
+  "market_cap": 13497.21041304091,
+  "fdv": 13502.903278352218,
+  "liquidity": 11207.826912198514,
+  "firstPool_id": "4V99p3mvLMTfz9Hcc8qoHfZQM1utRUs7yC5XF1Xfepfe",
+  "firstPool_createdAt": "2025-01-20T22:37:37Z"
+}

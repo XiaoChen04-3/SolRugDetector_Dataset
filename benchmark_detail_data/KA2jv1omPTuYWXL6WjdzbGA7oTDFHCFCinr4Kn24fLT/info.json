@@ -1,0 +1,22 @@
+{
+  "address": "KA2jv1omPTuYWXL6WjdzbGA7oTDFHCFCinr4Kn24fLT",
+  "name": "FAKE DOGE",
+  "symbol": "FOGE",
+  "decimals": 9,
+  "holder": 40,
+  "first_mint_tx": "5psJmVgb4TXyeHsTJaN3wRHTNTNs2Chbvq2t3tyZzHNgBbtA8xzRXmjo8QQpHuDxW7Y2EuzxkTBvCspzPqY2imzL",
+  "first_mint_time": 1749832542,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "5psJmVgb4TXyeHsTJaN3wRHTNTNs2Chbvq2t3tyZzHNgBbtA8xzRXmjo8QQpHuDxW7Y2EuzxkTBvCspzPqY2imzL",
+  "created_time": 1749832542,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999970246744953796",
+  "price": 1.070104518470646e-08,
+  "market_total": 1,
+  "market_cap": 10.70104518470646,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "4gchkapLCmyvMUkDRCLPamJRrhK8H1Pq3dNGzDSjjC9M",
+  "firstPool_createdAt": "2025-06-13T16:58:19Z"
+}

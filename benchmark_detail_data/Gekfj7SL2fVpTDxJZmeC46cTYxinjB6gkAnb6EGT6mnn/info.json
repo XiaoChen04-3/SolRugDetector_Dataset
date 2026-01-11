@@ -1,0 +1,22 @@
+{
+  "address": "Gekfj7SL2fVpTDxJZmeC46cTYxinjB6gkAnb6EGT6mnn",
+  "name": "DoubleZero Staked SOL",
+  "symbol": "dzSOL",
+  "decimals": 9,
+  "holder": 21731,
+  "first_mint_tx": "2WXovfdZ1emzGf2g2XM2JzpeFQyHwoFYo18A1pYqT3Zfuv4adF6Q21cG1LTe4MPe6STcaSrPSeQHMiThCqF4EHZG",
+  "first_mint_time": 1750785538,
+  "creator": "dzfeL3J2rUsPiuW6GNFNS5gx4VEzjrREhhrnyrx1NeQ",
+  "create_tx": "98kEmjLSBom83V2kYkE8Ln2Ley1PiS4969A2j69DeTcRg1aoAymuQVNRVESLas1SHRdjYnU1gjUHyzeXZ1sG5qS",
+  "created_time": 1750204376,
+  "mint_authority": "4cpnpiwgBfUgELVwNYiecwGti45YHSH3R72CPkFTiwJt",
+  "freeze_authority": null,
+  "supply": "9449693193722069",
+  "price": 195.43416384769586,
+  "market_total": 11,
+  "market_cap": 601659503.0779458,
+  "fdv": 1846396648.096461,
+  "liquidity": 1846396648.096461,
+  "firstPool_id": "3fV1sdGeXaNEZj6EPDTpub82pYxcRXwt2oie6jkSzeWi",
+  "firstPool_createdAt": "2025-06-17T23:53:08Z"
+}

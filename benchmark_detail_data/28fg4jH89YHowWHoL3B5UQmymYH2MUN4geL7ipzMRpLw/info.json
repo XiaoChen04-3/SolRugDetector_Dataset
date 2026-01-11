@@ -1,0 +1,22 @@
+{
+  "address": "28fg4jH89YHowWHoL3B5UQmymYH2MUN4geL7ipzMRpLw",
+  "name": "CATWIFGAT",
+  "symbol": "CATWIFGAT",
+  "decimals": 9,
+  "holder": 43,
+  "first_mint_tx": "22CiEL1qiadoN931UU98BC1h8JYUzAGyvchWuNBPeXyr3SYmSEbhHkcrGjXUanDVVzbmJ3KAJVK57CoQBrqF5nTQ",
+  "first_mint_time": 1750092851,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "22CiEL1qiadoN931UU98BC1h8JYUzAGyvchWuNBPeXyr3SYmSEbhHkcrGjXUanDVVzbmJ3KAJVK57CoQBrqF5nTQ",
+  "created_time": 1750092851,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "996335687879561713",
+  "price": 6.858112269427627e-11,
+  "market_total": 1,
+  "market_cap": 0.06840056681248032,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "ACnZCiEEr6MQCho9XF6Ezc81RfMNUzsEiJtvZWL7rFsy",
+  "firstPool_createdAt": "2025-06-16T16:59:57Z"
+}

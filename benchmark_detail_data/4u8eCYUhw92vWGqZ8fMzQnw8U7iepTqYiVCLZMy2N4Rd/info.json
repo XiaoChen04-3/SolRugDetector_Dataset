@@ -1,0 +1,22 @@
+{
+  "address": "4u8eCYUhw92vWGqZ8fMzQnw8U7iepTqYiVCLZMy2N4Rd",
+  "name": "WALT DISNEY",
+  "symbol": "DISNEY",
+  "decimals": 6,
+  "holder": 30,
+  "first_mint_tx": "58XnssvFZkgnQd8PuSLpjueWoHHUpGQTezcBjwS8tsJ5EsUb1PgtGp5nq2SfVwQn6LRwKgGqtbvWtE6Z5Vb9sNaF",
+  "first_mint_time": 1754238493,
+  "creator": "NSwf1zezSwXJ8mgSCp8P5m2WAuxzrXDuwFcsqRLRvZn",
+  "create_tx": "4vCvf6QZJ91J9REbEEaqw5seCFEjYjNSw17Spfr9Eo7shuQGjUMc6wZEfLsmwFF8rCGmNkoRuoXkzw15g9fZYLw6",
+  "created_time": 1754238493,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999992651121",
+  "price": 1.1308895274489515e-05,
+  "market_total": 1,
+  "market_cap": 11308.895262661734,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "8PvCwKXCqZDkqA3DghNrgNKfMa938padN5uU1PXHp3Aq",
+  "firstPool_createdAt": "2025-08-03T16:29:05Z"
+}

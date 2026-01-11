@@ -1,0 +1,22 @@
+{
+  "address": "JEDyFRaD2wNkhKL1KKjs45FfAbrkEGjJXBX4xdMupump",
+  "name": "GREED",
+  "symbol": "GREED",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "3ff4Ee6KEK26Y6DK3pJpKnYBwe7sZkvQ5NdAFQLkB8nWFmLcbBj65bhSwK9btxaJBj3PgjQQBPbWu7vPfym6McEv",
+  "first_mint_time": 1739915350,
+  "creator": "DfExcwUCaRBXAgEMymh7E7Mu2Zpvfpt9uSWEAMUnXCBx",
+  "create_tx": "3ff4Ee6KEK26Y6DK3pJpKnYBwe7sZkvQ5NdAFQLkB8nWFmLcbBj65bhSwK9btxaJBj3PgjQQBPbWu7vPfym6McEv",
+  "created_time": 1739915350,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999999995154",
+  "price": 4.871142520234986e-06,
+  "market_total": 1,
+  "market_cap": 4871.142520234986,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "JEDyFRaD2wNkhKL1KKjs45FfAbrkEGjJXBX4xdMupump",
+  "firstPool_createdAt": "2025-02-18T21:49:10Z"
+}

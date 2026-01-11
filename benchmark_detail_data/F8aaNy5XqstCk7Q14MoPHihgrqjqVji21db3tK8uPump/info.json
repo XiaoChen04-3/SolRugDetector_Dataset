@@ -1,0 +1,22 @@
+{
+  "address": "F8aaNy5XqstCk7Q14MoPHihgrqjqVji21db3tK8uPump",
+  "name": "WeChat",
+  "symbol": "WeChat",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "3p2eZz9K6KrePsstDGrwGH4QMNWuUEmwjpgrhLAUujywFgpmSvmaPqFkU7R24M9LkqYR1tqcGARWZEJM1zzq3C6h",
+  "first_mint_time": 1745204051,
+  "creator": "Dw3DJJX44GsmAYYbJQ9yyN9segmgHbHKa1REGtpV6eVW",
+  "create_tx": "3p2eZz9K6KrePsstDGrwGH4QMNWuUEmwjpgrhLAUujywFgpmSvmaPqFkU7R24M9LkqYR1tqcGARWZEJM1zzq3C6h",
+  "created_time": 1745204051,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "206072963347",
+  "price": 0.001352548899737863,
+  "market_total": 1,
+  "market_cap": 278.72375984070584,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GxxwxRHwR5AtS72DihcLN3H6zdnCYhnrKd4tmEYpiY45",
+  "firstPool_createdAt": "2025-04-21T02:55:00Z"
+}

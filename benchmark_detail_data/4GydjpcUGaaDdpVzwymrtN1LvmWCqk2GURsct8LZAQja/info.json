@@ -1,0 +1,22 @@
+{
+  "address": "4GydjpcUGaaDdpVzwymrtN1LvmWCqk2GURsct8LZAQja",
+  "name": "KOSPI INDEX",
+  "symbol": "KS11",
+  "decimals": 9,
+  "holder": 8,
+  "first_mint_tx": "3gHsv6suqo2NdDoBbWARwB8814CMj4bdm82fih45nQP3k2N8ENG3Rgu3Qt2Etrtyy54dweH1HCdhq64P6AQMqt9e",
+  "first_mint_time": 1735584873,
+  "creator": "7wzej6tSMKKpKeGJX3BvftdKwULNeroRjYP7KVSniy9r",
+  "create_tx": "4qUS6h5sMcR8DhZcme24S6EmgGENsF48aa7XUL8eNbbHSDKUsCXrEgTRxVKSsPfbC7JoUByDvp4n97yFL6cMFUKQ",
+  "created_time": 1735584867,
+  "mint_authority": "7wzej6tSMKKpKeGJX3BvftdKwULNeroRjYP7KVSniy9r",
+  "freeze_authority": "EnRHsULAFEKhjeuqGD1TskzeM3ZoUBj9hcmsV3L34zbV",
+  "supply": "1000000000000000000",
+  "price": 0.00011254420593768264,
+  "market_total": 1,
+  "market_cap": 112544.20593768264,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "MWEPYfe6jmNtSW3eajCiNJHyzRRz6Ryy9fmMeZEqadb",
+  "firstPool_createdAt": "2024-12-30T18:57:44Z"
+}

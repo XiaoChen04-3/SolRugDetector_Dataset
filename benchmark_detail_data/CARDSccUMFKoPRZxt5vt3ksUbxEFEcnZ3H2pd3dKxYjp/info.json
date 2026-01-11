@@ -1,0 +1,22 @@
+{
+  "address": "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp",
+  "name": "Collector Crypt",
+  "symbol": "CARDS",
+  "decimals": 6,
+  "holder": 9573,
+  "first_mint_tx": "wiWn7qYbphFfgeDup5gUUWvZLA3z2PomdziEZxNt45zYso7FaY13smrDJSVi4GvXR1F24wJ7VTnYJYzHMeeJNzR",
+  "first_mint_time": 1756252301,
+  "creator": "redFWCNFJDg86S3CAbuGGjAr9hQCimcr7xz7v3oEpuj",
+  "create_tx": "wiWn7qYbphFfgeDup5gUUWvZLA3z2PomdziEZxNt45zYso7FaY13smrDJSVi4GvXR1F24wJ7VTnYJYzHMeeJNzR",
+  "created_time": 1756252301,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1999987746951034",
+  "price": 0.1134718095528021,
+  "market_total": 108,
+  "market_cap": 226942228.72996548,
+  "fdv": 226046595.1455664,
+  "liquidity": 1099081.7027088753,
+  "firstPool_id": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
+  "firstPool_createdAt": "2025-08-29T18:54:39Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "6zPhNvAHpvbSeEx5akLut846chwz5haYwCqLqDJMpump",
+  "name": "Official WALMART COIN",
+  "symbol": "WALMART",
+  "decimals": 6,
+  "holder": 34,
+  "first_mint_tx": "5BQ2eyzmPTdCJpdNjc1reg5h28wo6ZkRTfuRDVFsAdjJXZmYCEuDtnkPpfBYjsGRrULtZEjoXDNriDTEkGzoKncx",
+  "first_mint_time": 1745201782,
+  "creator": "4UteGXMMmtkBHkHLbQUDhGZf2BMXGFRJMQ2EkGnoVH49",
+  "create_tx": "5BQ2eyzmPTdCJpdNjc1reg5h28wo6ZkRTfuRDVFsAdjJXZmYCEuDtnkPpfBYjsGRrULtZEjoXDNriDTEkGzoKncx",
+  "created_time": 1745201782,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "949659756358",
+  "price": 0.0006949595473983288,
+  "market_total": 1,
+  "market_cap": 660.4438114341372,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "DEGuJP9EuGN9U9sXmPzFaB5d5C1ZBqzFjnExjGdE2pt8",
+  "firstPool_createdAt": "2025-04-21T02:18:43Z"
+}

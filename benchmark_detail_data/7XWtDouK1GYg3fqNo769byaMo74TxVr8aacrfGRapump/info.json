@@ -1,0 +1,22 @@
+{
+  "address": "7XWtDouK1GYg3fqNo769byaMo74TxVr8aacrfGRapump",
+  "name": "totti",
+  "symbol": "totti",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "ctRDd7pjcdbGrxcTAzYm7ZUREbdaVDWCR9jcTGsZS4fCWCLDY6vWNCXGx9b7P2sQqLPvsFyXjdPmYiooP3yXmTB",
+  "first_mint_time": 1747995651,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "ctRDd7pjcdbGrxcTAzYm7ZUREbdaVDWCR9jcTGsZS4fCWCLDY6vWNCXGx9b7P2sQqLPvsFyXjdPmYiooP3yXmTB",
+  "created_time": 1747995651,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.0775041850436e-06,
+  "market_total": 1,
+  "market_cap": 5077.5041850436,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7XWtDouK1GYg3fqNo769byaMo74TxVr8aacrfGRapump",
+  "firstPool_createdAt": "2025-05-23T10:20:51Z"
+}

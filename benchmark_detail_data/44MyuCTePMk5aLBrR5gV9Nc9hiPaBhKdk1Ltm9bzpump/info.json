@@ -1,0 +1,22 @@
+{
+  "address": "44MyuCTePMk5aLBrR5gV9Nc9hiPaBhKdk1Ltm9bzpump",
+  "name": "ThreX AI",
+  "symbol": "ThreXAI",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "2jQnKHtRSP6puUUpGSRRzqkuUnAUVLpSKXFLGC6z4gSJT2XZ6NX7oLfrFQFftBB4MsoTNwB2xUAxM5G5oBWfvWWP",
+  "first_mint_time": 1745228153,
+  "creator": "91xszAXY7SPcCuFk6UycfXbARAb7fKU1JDef5MVJc6KW",
+  "create_tx": "2jQnKHtRSP6puUUpGSRRzqkuUnAUVLpSKXFLGC6z4gSJT2XZ6NX7oLfrFQFftBB4MsoTNwB2xUAxM5G5oBWfvWWP",
+  "created_time": 1745228153,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "120482091169",
+  "price": 0.0012931081253115084,
+  "market_total": 1,
+  "market_cap": 172.5968263222678,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3KkqP1nqE11a8z5GnCLFBDfstjCWo6VrdKJQ8cgbmFh4",
+  "firstPool_createdAt": "2025-04-21T09:36:44Z"
+}

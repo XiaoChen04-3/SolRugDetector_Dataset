@@ -1,0 +1,22 @@
+{
+  "address": "6nMYXyXb3MAzHoAJU4GjqBUj7kDXJBugFdHi8cASPUMP",
+  "name": "All Will Retire",
+  "symbol": "AWR",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "aBKPuCavneQBHfCMM1A6aQPGa21dsM8UdED2bgRAT4hNsevJdL1ajZQbN8NFZjnqir26iXuvheJqeATKtmG7C2a",
+  "first_mint_time": 1745497222,
+  "creator": "3qis3eG4JPqk4Eoxg8R9ogJ7doEETSZmKxqWjCWaWe79",
+  "create_tx": "aBKPuCavneQBHfCMM1A6aQPGa21dsM8UdED2bgRAT4hNsevJdL1ajZQbN8NFZjnqir26iXuvheJqeATKtmG7C2a",
+  "created_time": 1745497222,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "576991989627",
+  "price": 3.622039705641811e-05,
+  "market_total": 1,
+  "market_cap": 21.425344240152636,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FEpGuUJiN2YeGkaEDoi7k4h82muPq4H2WTe8ySvCXCNW",
+  "firstPool_createdAt": "2025-04-24T12:21:38Z"
+}

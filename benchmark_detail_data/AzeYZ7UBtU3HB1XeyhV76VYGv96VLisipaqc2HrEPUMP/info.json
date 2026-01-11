@@ -1,0 +1,22 @@
+{
+  "address": "AzeYZ7UBtU3HB1XeyhV76VYGv96VLisipaqc2HrEPUMP",
+  "name": "stupid coin",
+  "symbol": "shit",
+  "decimals": 6,
+  "holder": 2,
+  "first_mint_tx": "54o7D8DLnAZ8cwPNAQWrGwigYYnhA2QEkeyDiUVo2PUSMLzf5ULwngRfs8WnjRdNh4smcCc6C3HDAAsTvZnsEToo",
+  "first_mint_time": 1745690252,
+  "creator": "AeVFx7hScNvFKLZbdBSKMWkH7ktHLMoUmpHVPUU9pLZH",
+  "create_tx": "54o7D8DLnAZ8cwPNAQWrGwigYYnhA2QEkeyDiUVo2PUSMLzf5ULwngRfs8WnjRdNh4smcCc6C3HDAAsTvZnsEToo",
+  "created_time": 1745690252,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "162506947721",
+  "price": 8.215176296401358e-06,
+  "market_total": 1,
+  "market_cap": 82151.76296401359,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "GtdGLxnLiW26ntdhYHwZR77GkHeXmniPTVwUgdyKeqS9",
+  "firstPool_createdAt": "2025-04-26T17:59:33Z"
+}

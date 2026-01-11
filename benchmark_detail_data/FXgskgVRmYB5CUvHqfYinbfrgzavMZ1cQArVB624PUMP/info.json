@@ -1,0 +1,22 @@
+{
+  "address": "FXgskgVRmYB5CUvHqfYinbfrgzavMZ1cQArVB624PUMP",
+  "name": "POPE KILLER",
+  "symbol": "JD VANCE",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "3kgRGK4Yrkh85Lni682GdvbWXchtNFRW1Z3n8NbHQHPpYFcdaURNiYcN9Erg1qa9uZpaKpbqDf5NrS65mfh3Rhuy",
+  "first_mint_time": 1745249350,
+  "creator": "AqJ5LYLHhvUjo2iaYbTrRvGfRjnFigmbjqf4fNW6vucC",
+  "create_tx": "3kgRGK4Yrkh85Lni682GdvbWXchtNFRW1Z3n8NbHQHPpYFcdaURNiYcN9Erg1qa9uZpaKpbqDf5NrS65mfh3Rhuy",
+  "created_time": 1745249350,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "472112295550",
+  "price": 6.170601165758356e-06,
+  "market_total": 1,
+  "market_cap": 2.9132166812896836,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FK3H6dcQ7iUaP3ZaQejNEFwm84txF94Js83ErUd4XKbW",
+  "firstPool_createdAt": "2025-04-21T15:30:35Z"
+}

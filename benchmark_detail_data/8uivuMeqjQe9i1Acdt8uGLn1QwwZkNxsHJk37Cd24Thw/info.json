@@ -1,0 +1,22 @@
+{
+  "address": "8uivuMeqjQe9i1Acdt8uGLn1QwwZkNxsHJk37Cd24Thw",
+  "name": "Solaria",
+  "symbol": "SOLARIA",
+  "decimals": 6,
+  "holder": 650,
+  "first_mint_tx": "494j8DR21b4oDMstQgDLDewNY1YLiFwjE1h2PFb3eTBge7mvDD8xuRTuWMLfrL9dxzdGdaFXqgPiQpagYrJdhCRe",
+  "first_mint_time": 1729463382,
+  "creator": "62tgGe6zSuzpLQSEMAmaDNCwhMZ2sugdtWFT2WGpQgJX",
+  "create_tx": "494j8DR21b4oDMstQgDLDewNY1YLiFwjE1h2PFb3eTBge7mvDD8xuRTuWMLfrL9dxzdGdaFXqgPiQpagYrJdhCRe",
+  "created_time": 1729463382,
+  "mint_authority": "62tgGe6zSuzpLQSEMAmaDNCwhMZ2sugdtWFT2WGpQgJX",
+  "freeze_authority": null,
+  "supply": "996443843028938",
+  "price": 6.611427705375076e-07,
+  "market_total": 1,
+  "market_cap": 661.3838301172589,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "ArUtZtm9aUCxevSP2cox1jpk966zysk4j4YM1D7nA8tu",
+  "firstPool_createdAt": "2024-10-20T23:17:04Z"
+}

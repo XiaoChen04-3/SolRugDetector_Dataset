@@ -1,0 +1,22 @@
+{
+  "address": "USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
+  "name": "World Liberty Financial USD",
+  "symbol": "USD1",
+  "decimals": 6,
+  "holder": 66565,
+  "first_mint_tx": "2WpzBtPXaJCGVobK17nq97kJZhLRS6NoqxyrAvZjL6vYJeQZo5xGEtZ333MqY3nqVpAiah7FLTTCqh8LsGEvbAre",
+  "first_mint_time": 1753709179,
+  "creator": "Hhg2VPSCkvhQd4pWki2kF2XuM5dV5y3uoPGrU2j6ruAG",
+  "create_tx": "32Fy3jpHxYS9nbFWDwA2gW7Q7YM5uxNx8KpaW7ice4PqfU3VCpHo6h6Xt5NYH8J7P1CwazTQG8S2ts6ff3V7TRYw",
+  "created_time": 1752528060,
+  "mint_authority": "4Lo5Xpfq5fG9Z9XFFo3FxaFej18zEMfHBABaV8teAACw",
+  "freeze_authority": "84ssq8Ud2WRzxVCuEmPa9xLPBUt4odmB8wuE8svZkh71",
+  "supply": "175483880955177",
+  "price": 1.000146976845004,
+  "market_total": 48641,
+  "market_cap": 175509687.15589485,
+  "fdv": 175476538.15837187,
+  "liquidity": 31212963.028522175,
+  "firstPool_id": "EYHkrey91AGZ6jvyCXDuMLNUSr7w1aZU1Y4Ae1JAkae8",
+  "firstPool_createdAt": "2025-08-22T18:31:37Z"
+}

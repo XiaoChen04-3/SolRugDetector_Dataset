@@ -1,0 +1,22 @@
+{
+  "address": "5zCETicUCJqJ5Z3wbfFPZqtSpHPYqnggs1wX7ZRpump",
+  "name": "Illusion of Life",
+  "symbol": "SPARK",
+  "decimals": 6,
+  "holder": 10654,
+  "first_mint_tx": "4iyLmUk1eu4jDEiLVyoH2frnr6icHLkHdWJhcdPSf8LGEKvJVS6tWSQKUhV3TDWweUu7ve2SCq1Xt8rFh8ZWcntT",
+  "first_mint_time": 1754379336,
+  "creator": "4X3dEAesyaLYi8xe7nbaF3MHH6YDGhwpSVy3YZagkd37",
+  "create_tx": "4iyLmUk1eu4jDEiLVyoH2frnr6icHLkHdWJhcdPSf8LGEKvJVS6tWSQKUhV3TDWweUu7ve2SCq1Xt8rFh8ZWcntT",
+  "created_time": 1754379336,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999918608738944",
+  "price": 0.002821904461618158,
+  "market_total": 97,
+  "market_cap": 2821686.3088376033,
+  "fdv": 2802615.9036187036,
+  "liquidity": 268877.19611265685,
+  "firstPool_id": "5zCETicUCJqJ5Z3wbfFPZqtSpHPYqnggs1wX7ZRpump",
+  "firstPool_createdAt": "2025-08-05T07:35:36Z"
+}

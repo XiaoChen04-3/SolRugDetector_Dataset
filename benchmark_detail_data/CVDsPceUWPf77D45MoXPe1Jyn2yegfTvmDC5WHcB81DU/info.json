@@ -1,0 +1,22 @@
+{
+  "address": "CVDsPceUWPf77D45MoXPe1Jyn2yegfTvmDC5WHcB81DU",
+  "name": "bady numogram",
+  "symbol": "$BABYGNON",
+  "decimals": 6,
+  "holder": 76,
+  "first_mint_tx": "41LALHPyWL8rKk9TJFM28mWByy5baRiVErzQbVmWxFSG67ad6PiNMvE1AaCYR65GHtkvPXFZDHm96aoGj8wege9U",
+  "first_mint_time": 1729972840,
+  "creator": "56fTLvhNNBQDY84CJDUTkex3RKUmFmVt5Q12rXXR3vFM",
+  "create_tx": "41LALHPyWL8rKk9TJFM28mWByy5baRiVErzQbVmWxFSG67ad6PiNMvE1AaCYR65GHtkvPXFZDHm96aoGj8wege9U",
+  "created_time": 1729972840,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9950420870808868",
+  "price": 6.677759272652662e-09,
+  "market_total": 2,
+  "market_cap": 66.77759272652662,
+  "fdv": null,
+  "liquidity": 38.218020033163505,
+  "firstPool_id": "FNPkLhzVWDJtKyM8CNg5bfJLS5ByEV7KtVV87iDWGz2D",
+  "firstPool_createdAt": "2024-10-26T20:05:32Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump",
+  "name": "unstable coin",
+  "symbol": "USDUC",
+  "decimals": 6,
+  "holder": 12673,
+  "first_mint_tx": "9R6FC4QDkzQ37QtnVsBoaoh97ETRjwxWYbUv193XCLyWc2RvxNK1moHsHW5vAJLgowdRHiZs8xXQnCDVxhyYKV9",
+  "first_mint_time": 1747606449,
+  "creator": "5DDEaV8fD1d5Ygn7P2Naq1WzWJAULa5TX2GBJxicZM9g",
+  "create_tx": "9R6FC4QDkzQ37QtnVsBoaoh97ETRjwxWYbUv193XCLyWc2RvxNK1moHsHW5vAJLgowdRHiZs8xXQnCDVxhyYKV9",
+  "created_time": 1747606449,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999913101714595",
+  "price": 0.020134883412738332,
+  "market_total": 111,
+  "market_cap": 20133133.725892935,
+  "fdv": 20020322.81248845,
+  "liquidity": 830531.2920284853,
+  "firstPool_id": "CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump",
+  "firstPool_createdAt": "2025-05-18T22:14:09Z"
+}

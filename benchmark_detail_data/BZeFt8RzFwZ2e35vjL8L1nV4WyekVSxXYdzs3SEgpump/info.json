@@ -1,0 +1,22 @@
+{
+  "address": "BZeFt8RzFwZ2e35vjL8L1nV4WyekVSxXYdzs3SEgpump",
+  "name": "macdog",
+  "symbol": "macdog",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "3qQYr36BnmfRKjcDXfjV2JWr4fjiZGfyiyqXdBMCTE9cdECAaKWLcbVe2KSyEHLeLX2M8iUWp9SCgfZGtujb7Tef",
+  "first_mint_time": 1748028777,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "3qQYr36BnmfRKjcDXfjV2JWr4fjiZGfyiyqXdBMCTE9cdECAaKWLcbVe2KSyEHLeLX2M8iUWp9SCgfZGtujb7Tef",
+  "created_time": 1748028777,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 4.878240281957149e-06,
+  "market_total": 1,
+  "market_cap": 4878.240281957149,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "BZeFt8RzFwZ2e35vjL8L1nV4WyekVSxXYdzs3SEgpump",
+  "firstPool_createdAt": "2025-05-23T19:32:57Z"
+}

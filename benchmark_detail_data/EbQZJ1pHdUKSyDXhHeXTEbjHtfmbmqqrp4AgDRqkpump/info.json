@@ -1,0 +1,22 @@
+{
+  "address": "EbQZJ1pHdUKSyDXhHeXTEbjHtfmbmqqrp4AgDRqkpump",
+  "name": "420easterhitlerbirthday",
+  "symbol": "TRINITY",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "XEz7QWp7ev9jmzsr2zGGuop3tz3K6utEY6MBZm2fURyQJq7AYKevVz24prHZPhNjnXrKttS5xJbVQmYNK43tinN",
+  "first_mint_time": 1745176046,
+  "creator": "BHR4y8oEq5q4wtXkvekVcWYJaFUkVyMrsDzxVr1JjsFD",
+  "create_tx": "XEz7QWp7ev9jmzsr2zGGuop3tz3K6utEY6MBZm2fURyQJq7AYKevVz24prHZPhNjnXrKttS5xJbVQmYNK43tinN",
+  "created_time": 1745176046,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "89176500772",
+  "price": 2.517978258356203e-08,
+  "market_total": 1,
+  "market_cap": 251.7978258356203,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FL8XmrG6xBS277bYq3G42xDEstwgStLjmbKrzSyrDWsN",
+  "firstPool_createdAt": "2025-04-20T19:08:13Z"
+}

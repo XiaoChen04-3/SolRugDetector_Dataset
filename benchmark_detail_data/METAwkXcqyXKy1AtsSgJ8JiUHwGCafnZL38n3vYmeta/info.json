@@ -1,0 +1,22 @@
+{
+  "address": "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta",
+  "name": "MetaDAO",
+  "symbol": "META",
+  "decimals": 6,
+  "holder": 3363,
+  "first_mint_tx": "cdrJcWC37k9UEVHBoUGQ1JGcqHBiRnKPAxPZLLyiG9dQUEdSmWNXLBNvnpemLT3WuxoiwRPEPkysKJyCdq3pZxU",
+  "first_mint_time": 1754525722,
+  "creator": "613BRiXuAEn7vibs2oAYzpGW9fXgjzDNuFMM4wPzLdY",
+  "create_tx": "cdrJcWC37k9UEVHBoUGQ1JGcqHBiRnKPAxPZLLyiG9dQUEdSmWNXLBNvnpemLT3WuxoiwRPEPkysKJyCdq3pZxU",
+  "created_time": 1754525722,
+  "mint_authority": "BxgkvRwqzYFWuDbRjfTYfgTtb41NaFw1aQ3129F79eBT",
+  "freeze_authority": null,
+  "supply": "22835659993647",
+  "price": 7.5301819217556085,
+  "market_total": 44,
+  "market_cap": 156933101.1266097,
+  "fdv": 171227234.73152074,
+  "liquidity": 2208801.2076048357,
+  "firstPool_id": "7TxBeKtqSiZHZJ9MDX4CZt85WeYU4YzJKahYxEVQT67x",
+  "firstPool_createdAt": "2025-08-11T03:58:44Z"
+}

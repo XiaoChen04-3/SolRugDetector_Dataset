@@ -1,0 +1,22 @@
+{
+  "address": "EQQdjSjQQq38aQqw1CVzKRToeF9RDkFozptHcXSAAjMA",
+  "name": "Catfish",
+  "symbol": "CATFISH",
+  "decimals": 6,
+  "holder": 7,
+  "first_mint_tx": "5eQGP71Y8YaJEihXXwjLREf41sUy59Eap4rrydA58grL1yzZfDtLy8gXqoTZjPebhjiWNQ7kUe5uK6yJskHXzvJn",
+  "first_mint_time": 1741190698,
+  "creator": "Br9zP4M2AJcQtJTdmrwkemZfQ7weMAytGAyjG98o5cJa",
+  "create_tx": "5eQGP71Y8YaJEihXXwjLREf41sUy59Eap4rrydA58grL1yzZfDtLy8gXqoTZjPebhjiWNQ7kUe5uK6yJskHXzvJn",
+  "created_time": 1741190698,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "2349035255728",
+  "price": 3.6861914e-09,
+  "market_total": 2,
+  "market_cap": 0.01178316515743193,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "AeV6dSuZT9R3fLFTRs1NpYFQtpfpFVkvBBwz9EaHzhK5",
+  "firstPool_createdAt": "2025-03-05T16:06:53Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+  "name": "Pyth Network",
+  "symbol": "PYTH",
+  "decimals": 6,
+  "holder": 311718,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9999983054581946",
+  "price": 0.11433593275459446,
+  "market_total": 151,
+  "market_cap": 1143357390.0757654,
+  "fdv": 1140542924.5205631,
+  "liquidity": 168751.20876821538,
+  "firstPool_id": "2sTMN9A1D1qeZLF95XQgJCUPiKe5DiV52jLfZGqMP46m",
+  "firstPool_createdAt": "2023-11-20T21:02:44Z"
+}

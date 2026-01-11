@@ -1,0 +1,22 @@
+{
+  "address": "CYii3dmD8kdHFhcBZ7DosAh87sKLamGdFYYhB1RRpump",
+  "name": "famu",
+  "symbol": "famu",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "5iLRomPdfbKCZCxLdyjSdct9DRAwPVAQm5mxFGY1UcBdg4nU3opF8kLDmdXZxzqBjYNc9XE1jgVrCo4s83nzpWq6",
+  "first_mint_time": 1747995507,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "5iLRomPdfbKCZCxLdyjSdct9DRAwPVAQm5mxFGY1UcBdg4nU3opF8kLDmdXZxzqBjYNc9XE1jgVrCo4s83nzpWq6",
+  "created_time": 1747995507,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "1000000000000000",
+  "price": 5.199822486144468e-06,
+  "market_total": 1,
+  "market_cap": 5199.822486144468,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "CYii3dmD8kdHFhcBZ7DosAh87sKLamGdFYYhB1RRpump",
+  "firstPool_createdAt": "2025-05-23T10:18:27Z"
+}

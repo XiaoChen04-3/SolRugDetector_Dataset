@@ -1,0 +1,22 @@
+{
+  "address": "X69GKB2fLN8tSUxNTMneGAQw79qDw9KcPQp3RoAk9cf",
+  "name": "Gremly",
+  "symbol": "$GREMLY",
+  "decimals": 4,
+  "holder": 16771,
+  "first_mint_tx": "3j4syRHsbS6N1kHBAFhti3zF4WXsXyptCD3mGAM6eABP7pWQbHASYs1GdbiwgQb7dG6zu3mE9jG5jdTkrSzhNaUY",
+  "first_mint_time": 1744827802,
+  "creator": "AhiWB1hkqTykPo9zoWMDDp8fu2cmc6CCRuU2AtVL2wnt",
+  "create_tx": "3j4syRHsbS6N1kHBAFhti3zF4WXsXyptCD3mGAM6eABP7pWQbHASYs1GdbiwgQb7dG6zu3mE9jG5jdTkrSzhNaUY",
+  "created_time": 1744827802,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "4049163032998160453",
+  "price": 1.254034507694777e-09,
+  "market_total": 27,
+  "market_cap": 507779.6469329861,
+  "fdv": 508069.81419089466,
+  "liquidity": 68354.89940219806,
+  "firstPool_id": "HLNwfTqQbmrPaQEfQ3z8f78obevHumhY1BB6UrLKjyXd",
+  "firstPool_createdAt": "2025-05-29T13:07:58Z"
+}

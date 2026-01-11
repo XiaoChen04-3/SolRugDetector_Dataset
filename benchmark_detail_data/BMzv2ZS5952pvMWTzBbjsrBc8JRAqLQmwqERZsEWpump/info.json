@@ -1,0 +1,22 @@
+{
+  "address": "BMzv2ZS5952pvMWTzBbjsrBc8JRAqLQmwqERZsEWpump",
+  "name": "Ghibli Vance",
+  "symbol": "Vance",
+  "decimals": 6,
+  "holder": 972,
+  "first_mint_tx": "3owbVorsnaoR9gDinjMqAV8VN67see6NGdLkF2uGnZjPF5yVzBeRdBqoJxdeUBhZDWpKVqQstJbbSYyZxNiNckbb",
+  "first_mint_time": 1743952041,
+  "creator": "3PC5geEFHgPC8vxNcSQK6ubnyPdcuQC5Wiu3KbG4PNay",
+  "create_tx": "3owbVorsnaoR9gDinjMqAV8VN67see6NGdLkF2uGnZjPF5yVzBeRdBqoJxdeUBhZDWpKVqQstJbbSYyZxNiNckbb",
+  "created_time": 1743952041,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "996912088122835",
+  "price": 3.62371528380586e-06,
+  "market_total": 2,
+  "market_cap": 3612.5283071311196,
+  "fdv": 3606.8835395558494,
+  "liquidity": 3573.0594818549107,
+  "firstPool_id": "BMzv2ZS5952pvMWTzBbjsrBc8JRAqLQmwqERZsEWpump",
+  "firstPool_createdAt": "2025-04-06T15:07:21Z"
+}

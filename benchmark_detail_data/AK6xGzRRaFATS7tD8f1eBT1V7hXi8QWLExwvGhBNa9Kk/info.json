@@ -1,0 +1,22 @@
+{
+  "address": "AK6xGzRRaFATS7tD8f1eBT1V7hXi8QWLExwvGhBNa9Kk",
+  "name": "Just a Chill Rizzler",
+  "symbol": "CHILLRIZZ",
+  "decimals": 9,
+  "holder": 352,
+  "first_mint_tx": "fTfNJQYQ39axKQ8FUAPbZqmfnPwsMXz4mctzssK2RpyMBJdSygM38KXV3BXBTHVg5cz9w31pv6LDCns5Vet8A2T",
+  "first_mint_time": 1733159294,
+  "creator": "BmpUDgucDFNkdtegJPNo3skVAtHMF36t3yuwTBGbvvXb",
+  "create_tx": "fTfNJQYQ39axKQ8FUAPbZqmfnPwsMXz4mctzssK2RpyMBJdSygM38KXV3BXBTHVg5cz9w31pv6LDCns5Vet8A2T",
+  "created_time": 1733159294,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "576132534366564016",
+  "price": 6.252818909901554e-13,
+  "market_total": 1,
+  "market_cap": 0.0006252818909901555,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "WGq6KhxAjMdJmkCZnwdZoZP1eJfzYdg9EtDv4m2R7Bb",
+  "firstPool_createdAt": "2024-12-02T17:11:20Z"
+}

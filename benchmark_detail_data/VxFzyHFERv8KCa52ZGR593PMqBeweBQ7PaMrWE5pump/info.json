@@ -1,0 +1,22 @@
+{
+  "address": "VxFzyHFERv8KCa52ZGR593PMqBeweBQ7PaMrWE5pump",
+  "name": "Success Kid",
+  "symbol": "SAMMY",
+  "decimals": 6,
+  "holder": 9,
+  "first_mint_tx": "3R69BFEmdGjMU84HsFbuvy28GPouzw6TBSm8txd2Ys6k6yzJUuoEmGxWE2DAwogyraXgFZhREeEJ8QbRU4VXGvon",
+  "first_mint_time": 1745243766,
+  "creator": "AaBMxaeCcTQEB6sZC482aMcaxcSiK8ErAmFqspMwazr3",
+  "create_tx": "3R69BFEmdGjMU84HsFbuvy28GPouzw6TBSm8txd2Ys6k6yzJUuoEmGxWE2DAwogyraXgFZhREeEJ8QbRU4VXGvon",
+  "created_time": 1745243766,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "269234100578",
+  "price": 2.26814786186573e-05,
+  "market_total": 1,
+  "market_cap": 226814.786186573,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "7jDEdU8RbwvqqnNCbvLKw9dBrNfiLjS2XTPR1rwesVa8",
+  "firstPool_createdAt": "2025-04-21T13:57:01Z"
+}

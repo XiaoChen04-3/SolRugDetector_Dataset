@@ -1,0 +1,22 @@
+{
+  "address": "mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+  "name": "Marinade staked SOL (mSOL)",
+  "symbol": "mSOL",
+  "decimals": 9,
+  "holder": 150973,
+  "first_mint_tx": "4mfVygLeoQBY5GUPUmn5teq8SRdz8oycn27nxyiy7kNpi9Zvb4fNsXzw29eRUHF7mjMy2qvyhwv6d4LN8frWNncG",
+  "first_mint_time": 1721182660,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "3JLPCS1qM2zRw3Dp6V4hZnYHd4toMNPkNesXdX9tg6KM",
+  "freeze_authority": null,
+  "supply": "3138396461118504",
+  "price": 255.63714567851676,
+  "market_total": 160,
+  "market_cap": 802040021.549253,
+  "fdv": 802000650.2493969,
+  "liquidity": 802000650.2493969,
+  "firstPool_id": "8szGkuLTAux9XMgZ2vtY39jVSowEcpBfFfD8hXSEqdGC",
+  "firstPool_createdAt": "2022-07-13T04:40:36.317Z"
+}

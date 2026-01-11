@@ -1,0 +1,22 @@
+{
+  "address": "8caHC64unZgDeEZrWxsRGVkNZmn1yjp9Tu1VHvriZGzo",
+  "name": "LIBTARD",
+  "symbol": "LIBTARD",
+  "decimals": 9,
+  "holder": 57,
+  "first_mint_tx": "2F76SNi1rXjZ5FpUwREzmBe2jD3Jygf67sCE3jHRS1H5Q25eV88rdLbDYfJp2ZawT3DFWWaADwmYHW13DowyYyM9",
+  "first_mint_time": 1745527669,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "2F76SNi1rXjZ5FpUwREzmBe2jD3Jygf67sCE3jHRS1H5Q25eV88rdLbDYfJp2ZawT3DFWWaADwmYHW13DowyYyM9",
+  "created_time": 1745527669,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999858440536400122",
+  "price": 3.5635524288230713e-09,
+  "market_total": 1,
+  "market_cap": 3.563281521163777,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "DsSGfv3X6Uc6kCsPPUzB3Xis4bm5MgCfyic36PybCkvJ",
+  "firstPool_createdAt": "2025-04-24T20:58:51Z"
+}

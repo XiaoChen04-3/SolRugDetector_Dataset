@@ -1,0 +1,22 @@
+{
+  "address": "Cq9xqk4Pr7CD1bNbebZBQ5Qn6geUknzHacFN7GHrsHuu",
+  "name": "Pengsu",
+  "symbol": "Pengsu",
+  "decimals": 6,
+  "holder": 10,
+  "first_mint_tx": "2M4WDFaxE4APQnfEBYXTd9tHYjinxXRwSkDxJgaALoY3KfKDL49u6Ga1xG38fRMNFtVM66aERaRUNfi9usguqemx",
+  "first_mint_time": 1741192164,
+  "creator": "Br9zP4M2AJcQtJTdmrwkemZfQ7weMAytGAyjG98o5cJa",
+  "create_tx": "2M4WDFaxE4APQnfEBYXTd9tHYjinxXRwSkDxJgaALoY3KfKDL49u6Ga1xG38fRMNFtVM66aERaRUNfi9usguqemx",
+  "created_time": 1741192164,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "4987155281040",
+  "price": 3.9049363724262286e-06,
+  "market_total": 2,
+  "market_cap": 3904.9363724262284,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3bfjsDA9qs6ZZ4qjXs9viikrs8xuDqyL8NpGEfBg4bsz",
+  "firstPool_createdAt": "2025-03-05T16:31:04Z"
+}

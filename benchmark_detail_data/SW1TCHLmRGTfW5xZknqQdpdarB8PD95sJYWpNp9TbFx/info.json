@@ -1,0 +1,22 @@
+{
+  "address": "SW1TCHLmRGTfW5xZknqQdpdarB8PD95sJYWpNp9TbFx",
+  "name": "Switchboard",
+  "symbol": "SWTCH",
+  "decimals": 9,
+  "holder": 8818,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "55VUchVexE3ujeCu8zB6qPhmyo1Lhg9ahAdHqn32P7W",
+  "freeze_authority": null,
+  "supply": "999999812995019495",
+  "price": 0.12479129028236371,
+  "market_total": 61,
+  "market_cap": 124791266.9457709,
+  "fdv": 124799134.46120742,
+  "liquidity": 648593.0267527108,
+  "firstPool_id": "6urvuvb6XxjqVgCzEaHMTVJ8PkS2PQ91at455Vgt89ME",
+  "firstPool_createdAt": "2025-08-27T07:22:31Z"
+}

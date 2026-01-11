@@ -1,0 +1,22 @@
+{
+  "address": "FetYBjuH6CFDzWUJaYKVLZnnxuHKFsBTkgCCDdN378v4",
+  "name": "THE 1%",
+  "symbol": "THE1%",
+  "decimals": 9,
+  "holder": 29,
+  "first_mint_tx": "3prAWRPrDrvs8go7A8nANWMoB8eAWB2opUymStNXEs2thKq2rLLcAG1MCPMRfVLpS1tv2Tk49qqPoxsukoM2YLuj",
+  "first_mint_time": 1748019458,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "3prAWRPrDrvs8go7A8nANWMoB8eAWB2opUymStNXEs2thKq2rLLcAG1MCPMRfVLpS1tv2Tk49qqPoxsukoM2YLuj",
+  "created_time": 1748019458,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999467593303939860",
+  "price": 5.171689831915287e-11,
+  "market_total": 1,
+  "market_cap": 0.05168936389699265,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "BMAeNd1xDtCbMzSnBqGki4oRnYNLySoCZLTs6u5Ux8LC",
+  "firstPool_createdAt": "2025-05-23T16:59:45Z"
+}

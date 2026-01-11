@@ -1,0 +1,22 @@
+{
+  "address": "USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+  "name": "USDS",
+  "symbol": "USDS",
+  "decimals": 6,
+  "holder": 9982,
+  "first_mint_tx": "5Dt2mSFj9vG2Fr3uFxKcFyPMHUM9dC1fyt7Q8pYhhK19Pd6dY5F3gQp2qdUtSka8VWjxJL4xEwxujrMMgSC3Nv3J",
+  "first_mint_time": 1730978291,
+  "creator": "CstHfoyxMuQmct2FscAkDxHx2Sfuj57opZhPiA1suscd",
+  "create_tx": "3YtiiTd9c9W6AocejwbXnGDBSijrZD7UHrBr78J15zNe6ME7jKhpEgzqZBb1VNPkYymubSch6b3Qf23ueo7GeXBE",
+  "created_time": 1730241106,
+  "mint_authority": "Bjui9tuxKGsiF5FDwosfUsRUXg9RZCKidbThfm6CRtRt",
+  "freeze_authority": "66xDajRZ7MTrgePf27NdugVwDBFhKCCY9EYZ7B9CdDWj",
+  "supply": "43431350789722",
+  "price": 0.9997423143910733,
+  "market_total": 38,
+  "market_cap": 43420159.15564724,
+  "fdv": 43421442.90275951,
+  "liquidity": 36823557.95610387,
+  "firstPool_id": "AxqAWNZqozhTn2pkDPgpf5kc5DeBuhLKKNWnt3dLrxdi",
+  "firstPool_createdAt": "2024-11-18T19:27:06Z"
+}

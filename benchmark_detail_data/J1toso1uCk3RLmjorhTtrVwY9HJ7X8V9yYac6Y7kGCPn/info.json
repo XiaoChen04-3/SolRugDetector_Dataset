@@ -1,0 +1,22 @@
+{
+  "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+  "name": "Jito Staked SOL",
+  "symbol": "JitoSOL",
+  "decimals": 9,
+  "holder": 192288,
+  "first_mint_tx": "4y9dn4NYn8YShobsSSpfK5J87HQQUak5bEScTRSAwDGVvM6LXa22o7RKGuR5Y7Bf59mSftA5xbiMikG1dnVuefys",
+  "first_mint_time": 1721182150,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "6iQKfEyhr3bZMotVkW6beNZz5CPAkiwvgV2CTje9pVSS",
+  "freeze_authority": null,
+  "supply": "11537283895774763",
+  "price": 237.4802443463042,
+  "market_total": 235,
+  "market_cap": 2739872896.618526,
+  "fdv": 2738705409.795616,
+  "liquidity": 2738705409.795616,
+  "firstPool_id": "Jito4APyf642JPZPx3hGc6WWJ8zPKtRbRs4P815Awbb",
+  "firstPool_createdAt": "2024-05-28T07:19:22.813Z"
+}

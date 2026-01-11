@@ -1,0 +1,22 @@
+{
+  "address": "A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump",
+  "name": "FWOG",
+  "symbol": "FWOG",
+  "decimals": 6,
+  "holder": 70936,
+  "first_mint_tx": "4aJkHub1ESrWjDHKbyHSLms4myggyHd5WErrBhHTeHU36zYjHTbzJd9gZpkezJuwPLq13PPvAzgXVd7v44MiE93Q",
+  "first_mint_time": 1722302534,
+  "creator": "BT2sdwJeDWqXNUNBJwtKWBD7RjquACfjo1rT9vpZLUSA",
+  "create_tx": "4aJkHub1ESrWjDHKbyHSLms4myggyHd5WErrBhHTeHU36zYjHTbzJd9gZpkezJuwPLq13PPvAzgXVd7v44MiE93Q",
+  "created_time": 1722302534,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "975580736719260",
+  "price": 0.022832087150662924,
+  "market_total": 148,
+  "market_cap": 22274544.403282084,
+  "fdv": 22195882.541101925,
+  "liquidity": 1937671.5675633745,
+  "firstPool_id": "AB1eu2L1Jr3nfEft85AuD2zGksUbam1Kr8MR3uM2sjwt",
+  "firstPool_createdAt": "2024-07-30T01:34:17Z"
+}

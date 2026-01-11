@@ -1,0 +1,22 @@
+{
+  "address": "FswW8ZxtduTGwmQpGjtMxjLM8977EXLmYR3BD8u8Pump",
+  "name": "Coo",
+  "symbol": "coo",
+  "decimals": 6,
+  "holder": 5,
+  "first_mint_tx": "5AcCtPWAdTu81hafMgqq3NWvNK8Q3C4XQAPpKVk6u3FNtaJZpSRGGqkhPiC1QuYk4K8uCUBRVJ8cDmz4zufKhZ9L",
+  "first_mint_time": 1745230257,
+  "creator": "BHR4y8oEq5q4wtXkvekVcWYJaFUkVyMrsDzxVr1JjsFD",
+  "create_tx": "5AcCtPWAdTu81hafMgqq3NWvNK8Q3C4XQAPpKVk6u3FNtaJZpSRGGqkhPiC1QuYk4K8uCUBRVJ8cDmz4zufKhZ9L",
+  "created_time": 1745230257,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "393066406276",
+  "price": 2.663463690024774e-06,
+  "market_total": 1,
+  "market_cap": 26634.63690024774,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "2XwxYxnJ8EnF1TwqZiAoPHKCxXjSc2i2Rnf7GU98z8D6",
+  "firstPool_createdAt": "2025-04-21T10:11:40Z"
+}

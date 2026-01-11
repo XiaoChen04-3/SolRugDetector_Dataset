@@ -1,0 +1,22 @@
+{
+  "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "name": "PayPal USD",
+  "symbol": "PYUSD",
+  "decimals": 6,
+  "holder": 44980,
+  "first_mint_tx": "4M4NiUskctcsP2HQJPXRv5iWb6ody6wc269vaN62Zm84jqXYn17P5fJzC6q4XSrXGrirsvCAuSG3HyoxgLEeLAPa",
+  "first_mint_time": 1721239172,
+  "creator": "F64NDwsvzu2i3KSYDhrPaZVJQDXZeZ37cZWLN1LduBNY",
+  "create_tx": "4D1xonRin6LKLnJ6YoJ5qiSw7wSE57XMee7DnmS1CWP9hSzZXzWDCyDnRLE2Rf83TxGXMMdBYV35ZVG3kVBTnXnz",
+  "created_time": 1713815881,
+  "mint_authority": "FtrZqgM9begkaLHq3f4hGEUrAK1jjJpkc8hZ1hVk3EDN",
+  "freeze_authority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+  "supply": "1082704717647616",
+  "price": 0.9998943414707078,
+  "market_total": 66,
+  "market_cap": 1082590320.6594915,
+  "fdv": 1082495448.565012,
+  "liquidity": 30820265.920640424,
+  "firstPool_id": "39GrsozbzM9Sg1U7EDnEtQ69fsVF3pmVtmV2DGDAQQJ5",
+  "firstPool_createdAt": "2024-06-10T06:02:15.894Z"
+}

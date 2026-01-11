@@ -1,0 +1,22 @@
+{
+  "address": "4AiH3TqJNyEhz56QBTFUAz3tToNhHB6A4ZucPJFM6QuT",
+  "name": "KLERED",
+  "symbol": "KLERED",
+  "decimals": 9,
+  "holder": 183,
+  "first_mint_tx": "2qHXnTTEmdTGJmBUkccPVdbiy1fdCSKAgenUiiZwgH4F2dqqFjnnEk3SgG6ajpFgzu8iKBDKWNdy4rWv7Mn5acMG",
+  "first_mint_time": 1737220469,
+  "creator": "9BKMis3AGPRV17pRpEqtA7sQEyjk9XSrm1wFxrhfaGif",
+  "create_tx": "2qHXnTTEmdTGJmBUkccPVdbiy1fdCSKAgenUiiZwgH4F2dqqFjnnEk3SgG6ajpFgzu8iKBDKWNdy4rWv7Mn5acMG",
+  "created_time": 1737220469,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "99755884787628077",
+  "price": 9.754569442315445e-08,
+  "market_total": 1,
+  "market_cap": 9.754569442315445,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "6u14GctPgcq4jbDiXtrBqx9omUVMpLxN6u1x63HPBZGk",
+  "firstPool_createdAt": "2025-01-18T17:17:35Z"
+}

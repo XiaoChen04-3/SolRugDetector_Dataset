@@ -1,0 +1,22 @@
+{
+  "address": "FL6gsqt8Pyf8buLcnrLZFiK3yy6PpAxWzmitAsKYpump",
+  "name": "NatroLabs",
+  "symbol": "Natro",
+  "decimals": 6,
+  "holder": 13,
+  "first_mint_tx": "3efYurNa4UQKQk95tADTKn4UbJXeSBQF8ptWN5E3dn4CruwHo4sRYx3jLb4ktgM2daXFAWAXUs8rmtiFuBCu3tXY",
+  "first_mint_time": 1747935986,
+  "creator": "3YCigud92CKjp6fnRNFBC1uXWYbybkBzzjyECZN1GUTm",
+  "create_tx": "3efYurNa4UQKQk95tADTKn4UbJXeSBQF8ptWN5E3dn4CruwHo4sRYx3jLb4ktgM2daXFAWAXUs8rmtiFuBCu3tXY",
+  "created_time": 1747935986,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999954859507262",
+  "price": 4.226193468026207e-06,
+  "market_total": 1,
+  "market_cap": 4226.002695570654,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FL6gsqt8Pyf8buLcnrLZFiK3yy6PpAxWzmitAsKYpump",
+  "firstPool_createdAt": "2025-05-22T17:46:26Z"
+}

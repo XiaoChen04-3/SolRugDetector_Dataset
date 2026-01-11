@@ -1,0 +1,22 @@
+{
+  "address": "3mj2weFx75i4kogL9r9Wmgf763HAMAaEZzzaXq3PPump",
+  "name": "Flappy Fartcoin",
+  "symbol": "FFARTCOIN",
+  "decimals": 6,
+  "holder": 4,
+  "first_mint_tx": "2oCwQznyDTELrf7hpoDfG3ATeova5mYLbXuSezC4btdyWv9X5AG1NVbvXMBLgnt1TTEmp4fVr2ZdkimuTui6ywpS",
+  "first_mint_time": 1745216747,
+  "creator": "Hg4cYyia3AF5Lg2Rcb5sySTZ5SE56MJLKhitVWHkVrba",
+  "create_tx": "2oCwQznyDTELrf7hpoDfG3ATeova5mYLbXuSezC4btdyWv9X5AG1NVbvXMBLgnt1TTEmp4fVr2ZdkimuTui6ywpS",
+  "created_time": 1745216747,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "134926498820",
+  "price": 0.0005160292062655133,
+  "market_total": 1,
+  "market_cap": 5160269.927319135,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "E64f2eZXhak6yoB6cqfLfvEs67piczfJ6Rq9pvpc5UjA",
+  "firstPool_createdAt": "2025-04-21T06:26:57Z"
+}

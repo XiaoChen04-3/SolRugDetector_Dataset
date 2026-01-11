@@ -1,0 +1,22 @@
+{
+  "address": "2u1tszSeqZ3qBWF3uNGPFc8TzMk2tdiwknnRMWGWjGWH",
+  "name": "Global Dollar",
+  "symbol": "USDG",
+  "decimals": 6,
+  "holder": 4473,
+  "first_mint_tx": "2A74EqVFh1qcaDCHLrqMLK6UqV5sm8RdcLedfeq4JHbAFWbLpCtkzT2UcbmwyVaYHgT4RGAb22rgceN9atLAxL1M",
+  "first_mint_time": 1739779391,
+  "creator": "Ad5YH3AoPHXeHxxWt5uFTZHw9HFGKV9wDfQCV19wN4dH",
+  "create_tx": "c7gtrRpHxg9nvMF6HQ7EyRnJHjoqYtZNLpekDJHu4QYPttBdWvY3NmUHSracJGL3XtDzEmu9T4YayzregkxYXdz",
+  "created_time": 1736188711,
+  "mint_authority": "FaUuUey48WswbN9C4b5u98gcgyQxH4Y4CD1EnTGdKYtB",
+  "freeze_authority": "2apBGMsS6ti9RyF5TwQTDswXBWskiJP2LD4cUEDqYJjk",
+  "supply": "632855181657072",
+  "price": 0.999923799281473,
+  "market_total": 20,
+  "market_cap": 632806957.6375062,
+  "fdv": 632673951.5920322,
+  "liquidity": 20425130.886294927,
+  "firstPool_id": "9RqDTfwCx2SgxsvKpspQHc38HUo3B6hRd3oR9JR966Ps",
+  "firstPool_createdAt": "2025-03-04T23:02:09Z"
+}

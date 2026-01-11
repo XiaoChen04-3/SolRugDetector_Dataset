@@ -1,0 +1,22 @@
+{
+  "address": "CfXsQnKGejcmV396tij3WCUZvQ9eAT7mzD3jHHU6pump",
+  "name": "Chill Fly Rich Guy",
+  "symbol": "JRG",
+  "decimals": 6,
+  "holder": 2,
+  "first_mint_tx": "3hfmRR1Fx4CqoYLofZGDvRnaCU24aUFHDkZanv3eE1exVCXGMQCSFmxzDMLLiAZN2KFGFJojCDauW7yxVht8bfTr",
+  "first_mint_time": 1736687415,
+  "creator": "DfExcwUCaRBXAgEMymh7E7Mu2Zpvfpt9uSWEAMUnXCBx",
+  "create_tx": "3hfmRR1Fx4CqoYLofZGDvRnaCU24aUFHDkZanv3eE1exVCXGMQCSFmxzDMLLiAZN2KFGFJojCDauW7yxVht8bfTr",
+  "created_time": 1736687415,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999999944668",
+  "price": 5.297103710823452e-06,
+  "market_total": 1,
+  "market_cap": 5297.103710823452,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "CfXsQnKGejcmV396tij3WCUZvQ9eAT7mzD3jHHU6pump",
+  "firstPool_createdAt": "2025-01-12T13:10:15Z"
+}

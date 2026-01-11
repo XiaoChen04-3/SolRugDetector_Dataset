@@ -1,0 +1,22 @@
+{
+  "address": "DeG237cLU3QWhH4fTzyB5ciFHJ6cQ4ZifYeppxTasbgo",
+  "name": "Elonwifhat",
+  "symbol": "ELON",
+  "decimals": 6,
+  "holder": 1682,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "DCKmjM1NFK5TVGmugFQw3KXMQhoNPkGsc1RvrV1fmi3t",
+  "create_tx": "rBeXRQn1EVdbAoRYApY7acodwzAXakEDe6XCa85BZYRKdbnfrLwMstvTafM4vJtVkrToVwSBWqk1YxWESLMccpb",
+  "created_time": 1710263962,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "92159863067765095",
+  "price": 5.827478289115714e-08,
+  "market_total": 1,
+  "market_cap": 5387.842734732657,
+  "fdv": null,
+  "liquidity": 0.19376285991350398,
+  "firstPool_id": "EKaBb9xpjvTbsynLucKtwLaZAWBjdumzm2zTFbHcFjNF",
+  "firstPool_createdAt": "2024-06-10T06:20:37Z"
+}

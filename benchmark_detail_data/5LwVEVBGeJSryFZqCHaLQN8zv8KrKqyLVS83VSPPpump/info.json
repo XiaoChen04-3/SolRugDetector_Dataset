@@ -1,0 +1,22 @@
+{
+  "address": "5LwVEVBGeJSryFZqCHaLQN8zv8KrKqyLVS83VSPPpump",
+  "name": "Disney++",
+  "symbol": "Disney++",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "5KMkBDdjNoQwygNM3gBcHHojSJqz8DZahv1KFtgpBgc7BJPd5opfCxnccRPWiiFWYdimMA3KKan2vfbPGJ2V2TYF",
+  "first_mint_time": 1745587763,
+  "creator": "9di29gYZ5peS6WnzFxagv12s1ZY1cq7mbB6NppGr2bCg",
+  "create_tx": "5KMkBDdjNoQwygNM3gBcHHojSJqz8DZahv1KFtgpBgc7BJPd5opfCxnccRPWiiFWYdimMA3KKan2vfbPGJ2V2TYF",
+  "created_time": 1745587763,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "147388529341",
+  "price": 5.9494400360098266e-06,
+  "market_total": 1,
+  "market_cap": 59494.40036009827,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "BniuwZMYkyB4tS8Hhq1ag4ScdKWie3ULxwhX7VwLCC5n",
+  "firstPool_createdAt": "2025-04-25T13:30:30Z"
+}

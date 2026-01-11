@@ -1,0 +1,22 @@
+{
+  "address": "HM8BkX1cNXUY9mMWDEdxzUnn2okBbqHjivLVAaTWEZRF",
+  "name": "COINYE WEST",
+  "symbol": "COINYE",
+  "decimals": 9,
+  "holder": 57,
+  "first_mint_tx": "2NHbG1csG6xzspXEg2uXWXyQhKR6w8HyfBa8c79G6o64vPXyKJ259EV91C3xVq9Xtxw56gCwXGMCB8hSLgBCaxTC",
+  "first_mint_time": 1745786391,
+  "creator": "FJQ4yafbWzWb66mRBMzkdJRP85oTh45jPrrAg2mmbLNz",
+  "create_tx": "2NHbG1csG6xzspXEg2uXWXyQhKR6w8HyfBa8c79G6o64vPXyKJ259EV91C3xVq9Xtxw56gCwXGMCB8hSLgBCaxTC",
+  "created_time": 1745786391,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998215357392502008",
+  "price": 0.00011520729095521952,
+  "market_total": 1,
+  "market_cap": 115155.5558197156,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "A5fp9gKYURoXrrhZ4RH4BQ8kCKiczvVkYrY5wTK1WjDC",
+  "firstPool_createdAt": "2025-04-27T20:57:31Z"
+}

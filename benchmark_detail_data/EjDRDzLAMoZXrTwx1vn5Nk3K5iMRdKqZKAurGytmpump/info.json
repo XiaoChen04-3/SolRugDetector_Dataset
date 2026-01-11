@@ -1,0 +1,22 @@
+{
+  "address": "EjDRDzLAMoZXrTwx1vn5Nk3K5iMRdKqZKAurGytmpump",
+  "name": "How to Make Money Online",
+  "symbol": "CRYPTO",
+  "decimals": 6,
+  "holder": 469,
+  "first_mint_tx": "5vnhKc5Sby45hYdAZxqWh7w6B5QKp74tt3JNJf4F7CYu4XA1bwSUyJTcvQY618RHs9KN77ZQLcvKQdM6he9s75vd",
+  "first_mint_time": 1738093426,
+  "creator": "CYeYQTMjwUrMwQDan26Ybe1tGzQ23pKEvKD3A3YeDKLG",
+  "create_tx": "5vnhKc5Sby45hYdAZxqWh7w6B5QKp74tt3JNJf4F7CYu4XA1bwSUyJTcvQY618RHs9KN77ZQLcvKQdM6he9s75vd",
+  "created_time": 1738093426,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "994038858952606",
+  "price": 5.467170729764712e-06,
+  "market_total": 1,
+  "market_cap": 5434.580153914406,
+  "fdv": 4683.105378843306,
+  "liquidity": 4185.1065408529175,
+  "firstPool_id": "EjDRDzLAMoZXrTwx1vn5Nk3K5iMRdKqZKAurGytmpump",
+  "firstPool_createdAt": "2025-01-28T19:43:46Z"
+}

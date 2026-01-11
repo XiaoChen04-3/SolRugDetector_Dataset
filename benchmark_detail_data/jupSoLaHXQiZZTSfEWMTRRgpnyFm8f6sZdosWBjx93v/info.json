@@ -1,0 +1,22 @@
+{
+  "address": "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v",
+  "name": "Jupiter Staked SOL",
+  "symbol": "JupSOL",
+  "decimals": 9,
+  "holder": 30199,
+  "first_mint_tx": "3H6vMpHPBXffi4KZGjhvBqmdKtTaxfRiUDAWuDez1w7FuqYxiw9M6XkV2RwXW2jzq6fzt5ALZceL662kb4n4KTeQ",
+  "first_mint_time": 1721186127,
+  "creator": "4ZnT2fWrXTNrLAzNjWxwCMkAsozqqAVneYy7bn1BAZid",
+  "create_tx": "NFPxUnvdNTv3g6v5ZzcrFgntGVtAvio6HjPxbCQTYKJmV13tWSqP1ReviY3Es72N9b26xpsUYojQotjUgfA1Lyc",
+  "created_time": 1711358884,
+  "mint_authority": "EMjuABxELpYWYEwjkKmQKBNCwdaFAy4QYAs6W9bDQDNw",
+  "freeze_authority": null,
+  "supply": "4294273179190902",
+  "price": 219.93400527345787,
+  "market_total": 132,
+  "market_cap": 944465457.9110868,
+  "fdv": 944273254.5323288,
+  "liquidity": 944273254.5323288,
+  "firstPool_id": "8VpRhuxa7sUUepdY3kQiTmX9rS5vx4WgaXiAnXq4KCtr",
+  "firstPool_createdAt": "2024-05-28T07:15:07.803Z"
+}

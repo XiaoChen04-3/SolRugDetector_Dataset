@@ -1,0 +1,22 @@
+{
+  "address": "39JFGdswmaHdJBJeR9tPvNzwN3HS6EzQ8BZoh785pump",
+  "name": "Call The Normies",
+  "symbol": "NORMIE",
+  "decimals": 6,
+  "holder": 11,
+  "first_mint_tx": "4STpbAKygo5ytTFzybLsQU6VjxWhNjfihePPYBqkzta8zLjvo6EC1Xnbe5wMLiX5wyexiMmXE1aSvZSyydnAAbhL",
+  "first_mint_time": 1732363361,
+  "creator": "AnNpVcbCJyu8aMsXwf6z2zNNXBxJMFADbiYeRm8wELj6",
+  "create_tx": "4STpbAKygo5ytTFzybLsQU6VjxWhNjfihePPYBqkzta8zLjvo6EC1Xnbe5wMLiX5wyexiMmXE1aSvZSyydnAAbhL",
+  "created_time": 1732363361,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "6295135434993",
+  "price": 1.749114651896911e-08,
+  "market_total": 2,
+  "market_cap": 17.49114651896911,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "4PKY55gxCpxRgV8F1G5cE9HC45FSf1QNsfDhvPAJWHSn",
+  "firstPool_createdAt": "2024-11-23T12:05:54Z"
+}

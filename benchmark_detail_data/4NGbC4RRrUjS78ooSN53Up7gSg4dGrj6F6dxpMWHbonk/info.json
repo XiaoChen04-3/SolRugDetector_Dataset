@@ -1,0 +1,22 @@
+{
+  "address": "4NGbC4RRrUjS78ooSN53Up7gSg4dGrj6F6dxpMWHbonk",
+  "name": "Pandu Pandas",
+  "symbol": "PANDU",
+  "decimals": 6,
+  "holder": 23939,
+  "first_mint_tx": "2gCZcKacttTuQQP4i88nBMpCyZ8Vu9LvgGsmomTjYHsHMAqCFV4ujESCvtkiBAkNQvg5oRdRpmACsg3j7QTbM1Hn",
+  "first_mint_time": 1757011873,
+  "creator": "ATLw3hVRcyLHuZXqENMP9zyAi2YCkyZiZ3BnykQZiLze",
+  "create_tx": "2gCZcKacttTuQQP4i88nBMpCyZ8Vu9LvgGsmomTjYHsHMAqCFV4ujESCvtkiBAkNQvg5oRdRpmACsg3j7QTbM1Hn",
+  "created_time": 1757011873,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "99976409893414260",
+  "price": 0.00010268838094422342,
+  "market_total": 70,
+  "market_cap": 10266415.66457075,
+  "fdv": 10206834.049923599,
+  "liquidity": 368784.6135363373,
+  "firstPool_id": "4NGbC4RRrUjS78ooSN53Up7gSg4dGrj6F6dxpMWHbonk",
+  "firstPool_createdAt": "2025-09-04T18:51:13Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "BEYrqoPiNMUsvr3Duir9HRnMa53dZfxnvXH79ZyEbQW2",
+  "name": "Act I : The AI Prophecy",
+  "symbol": "ACT",
+  "decimals": 6,
+  "holder": 7,
+  "first_mint_tx": "3dst1FomNr2Fi6gwQc4zyCtkTeEfEonYAAs32wgFPBEk5VzuhMA5sTLHzUso7YgG8qHBgmeuHWCw6en7ogg2trm8",
+  "first_mint_time": 1737112344,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "27kcUwbmnjbbnxo1k7CLRHVWymTiBvF14Nt3WR7Kyzi19Yx3fkixddmjkq6hvhVDQekXmfw2wMPRUdUyrTcW8VB7",
+  "created_time": 1737112342,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "950218132956353",
+  "price": 2.5463362031959894e-08,
+  "market_total": 2,
+  "market_cap": 24.19574832880062,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "5bEcfuJFS4KeUjioqWfRs893KTEHyisC6qxhm4BJ8oSU",
+  "firstPool_createdAt": "2025-01-17T11:15:10Z"
+}

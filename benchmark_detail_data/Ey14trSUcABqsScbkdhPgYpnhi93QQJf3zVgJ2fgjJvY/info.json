@@ -1,0 +1,22 @@
+{
+  "address": "Ey14trSUcABqsScbkdhPgYpnhi93QQJf3zVgJ2fgjJvY",
+  "name": "zerebro",
+  "symbol": "ZEREBRO",
+  "decimals": 6,
+  "holder": 6,
+  "first_mint_tx": "56yBGrT2m1NkCN5Up22rGx7Tj9tP1nQAN2EPtLmcRN1HQhSKuZXp35nb1gEi6UX7pN5m3KkAkM9UY3oZWeCHb2Nm",
+  "first_mint_time": 1737103741,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "eX6cnaM4UPhoxUUgPoQbKmzNWMxqrgND5rZ7Cu2nT1u3PwBb1bQed4xDyXhaK2SgTx3cL9P1HKeJkhmJPUDtBgo",
+  "created_time": 1737103738,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "917719031956534",
+  "price": 9.860741e-09,
+  "market_total": 2,
+  "market_cap": 9.85896762445273,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "J3FDqUtSSQHZmqAr6hZhT7nyrh19nq6QTSGajEoFdNUT",
+  "firstPool_createdAt": "2025-01-17T09:37:48Z"
+}

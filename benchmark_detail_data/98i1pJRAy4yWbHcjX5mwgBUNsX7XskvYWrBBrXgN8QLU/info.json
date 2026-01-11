@@ -1,0 +1,22 @@
+{
+  "address": "98i1pJRAy4yWbHcjX5mwgBUNsX7XskvYWrBBrXgN8QLU",
+  "name": "Madlads",
+  "symbol": "MLSTRAT",
+  "decimals": 9,
+  "holder": 2458,
+  "first_mint_tx": "3biLgaXrkLLhYvUKGEiMupHhscx1JHMhc8gho11xyvNeKWaiB9ZzLDafxp3z8eJuXt6v9hAbMotMQR8NjLkfno3U",
+  "first_mint_time": 1759189925,
+  "creator": "6fj2dinN5dErXNowmTWdMWdKszQkk3gwfcRqE3162n12",
+  "create_tx": "2J42dHySh9gDo6QNAUNMUhnGy3EQF8Nqbc1ids38SADDgHooEiXUKbQpYHDbEThpqGL6HTQ7yGkBHCPWNMciKpH5",
+  "created_time": 1759189923,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "984780261744882411",
+  "price": 0.0005576200895570436,
+  "market_total": 23,
+  "market_cap": 557620.0895570436,
+  "fdv": 563098.3805973106,
+  "liquidity": 119937.28143937848,
+  "firstPool_id": "CeDC8MKCLBURUHdhrWe9xbYw9prSHBZ3BxbSKYFMiHcz",
+  "firstPool_createdAt": "2025-09-29T23:52:15Z"
+}

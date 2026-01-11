@@ -1,0 +1,22 @@
+{
+  "address": "6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
+  "name": "GeorgePlaysClashRoyale",
+  "symbol": "Clash",
+  "decimals": 6,
+  "holder": 6953,
+  "first_mint_tx": "4C9Ai8PtRFxyqH27w3H8Q59bnudVf7rDkLvCYeWFUyrFXDcRC31WUnP21aAks1ZqW8fKKdP67kEE7wyV712FihC5",
+  "first_mint_time": 1757983013,
+  "creator": "5pYBpTkovK2zyidKrJhCWCLU9AQfF3rSRjq6YCXWH8Yf",
+  "create_tx": "4C9Ai8PtRFxyqH27w3H8Q59bnudVf7rDkLvCYeWFUyrFXDcRC31WUnP21aAks1ZqW8fKKdP67kEE7wyV712FihC5",
+  "created_time": 1757983013,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999366472606",
+  "price": 0.057748726835645726,
+  "market_total": 17,
+  "market_cap": 57748703.29626787,
+  "fdv": 59060532.108317114,
+  "liquidity": 598374.8179051573,
+  "firstPool_id": "6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
+  "firstPool_createdAt": "2025-09-16T00:36:53Z"
+}

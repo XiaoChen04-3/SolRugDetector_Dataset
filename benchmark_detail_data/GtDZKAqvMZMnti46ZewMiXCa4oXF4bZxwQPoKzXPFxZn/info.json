@@ -1,0 +1,22 @@
+{
+  "address": "GtDZKAqvMZMnti46ZewMiXCa4oXF4bZxwQPoKzXPFxZn",
+  "name": "nubcat",
+  "symbol": "nub",
+  "decimals": 9,
+  "holder": 23498,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "F5ZHEzFRmC3aXeKtnhJSikvT2f4ddVig8frAWYFcqQfU",
+  "create_tx": "48jadDiU295VCuD88DMdpKNHJrGkZ66q2gGK68bH81s8N6Bf8YTa4u4kccb2erc5CfETh3C84spgc5eysdsB8HkL",
+  "created_time": 1711328480,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999924305205773705",
+  "price": 0.013737316658901289,
+  "market_total": 63,
+  "market_cap": 13736276.817997733,
+  "fdv": 13679550.900523925,
+  "liquidity": 1121413.4689299706,
+  "firstPool_id": "9p16zdXWfpCKkCvbqsuXr2EtgXg2Gd523StpxL4Ve23u",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

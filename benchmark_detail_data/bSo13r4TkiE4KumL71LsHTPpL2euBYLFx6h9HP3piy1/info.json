@@ -1,0 +1,22 @@
+{
+  "address": "bSo13r4TkiE4KumL71LsHTPpL2euBYLFx6h9HP3piy1",
+  "name": "BlazeStake Staked SOL (bSOL)",
+  "symbol": "bSOL",
+  "decimals": 9,
+  "holder": 58860,
+  "first_mint_tx": "2K6gQqwKRRAkVUpveUwVnt1QrwgoG4krRuT8dXY8Fzy5X9FUAoCWQtEJDAqDmjJSKFKFZ6VTWnDU8QY7iwDexy4R",
+  "first_mint_time": 1721182136,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "6WecYymEARvjG5ZyqkrVQ6YkhPfujNzWpSPwNKXHCbV2",
+  "freeze_authority": null,
+  "supply": "906936425575552",
+  "price": 240.2942802838615,
+  "market_total": 102,
+  "market_cap": 217931494.519437,
+  "fdv": 218000574.347159,
+  "liquidity": 218000574.347159,
+  "firstPool_id": "stk9ApL5HeVAwPLr3TLhDXdZS8ptVu7zp6ov8HFDuMi",
+  "firstPool_createdAt": "2024-05-28T07:16:14.106Z"
+}

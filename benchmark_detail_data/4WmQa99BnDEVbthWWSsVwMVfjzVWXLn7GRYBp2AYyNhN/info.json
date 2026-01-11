@@ -1,0 +1,22 @@
+{
+  "address": "4WmQa99BnDEVbthWWSsVwMVfjzVWXLn7GRYBp2AYyNhN",
+  "name": "Josh Coin",
+  "symbol": "JOSH",
+  "decimals": 6,
+  "holder": 72,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "12EJsBzaJV3Zf87xQk29MVg6QzYU6RTfWGhvvuakHHoR",
+  "create_tx": "54PPi3LDhy4Q3SkAZA5Xq7zA8snA4joxH89a8B9ZHr1zhY4xZWJ3y88UheHQtjr4jeTUX8zAcdWbo6MY5VtLy8Ay",
+  "created_time": 1720457749,
+  "mint_authority": "12EJsBzaJV3Zf87xQk29MVg6QzYU6RTfWGhvvuakHHoR",
+  "freeze_authority": "12EJsBzaJV3Zf87xQk29MVg6QzYU6RTfWGhvvuakHHoR",
+  "supply": "10000250202518799288",
+  "price": null,
+  "market_total": 2,
+  "market_cap": null,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "3M5Tm9kV5pQPvfk2iA4jnnonuv14PGRZqPXUWbBm6hrX",
+  "firstPool_createdAt": "2024-07-08T17:00:05Z"
+}

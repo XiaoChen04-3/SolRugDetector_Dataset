@@ -1,0 +1,22 @@
+{
+  "address": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+  "name": "Jupiter Perps LP",
+  "symbol": "JLP",
+  "decimals": 6,
+  "holder": 66575,
+  "first_mint_tx": "2NKJh9Hi92aZM1PfTTPEe1snt6JDAXQt3TYU7ymYv1CncKT5aXcT7bpJnUbkmLodmxEGEzTHgoL2EA1E3YcpeDm8",
+  "first_mint_time": 1721182659,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+  "freeze_authority": "AVzP2GeRmqGphJsMxWoqjpUifPpCret7LqWhD8NWQK49",
+  "supply": "399738565206879",
+  "price": 5.484798394869437,
+  "market_total": 300,
+  "market_cap": 2190747666.2383018,
+  "fdv": 2190404361.3347125,
+  "liquidity": 20368340.59638046,
+  "firstPool_id": "96GCoubLr9Zk6oPEb1wnzuY7PXRqaGF9oP6DSCMPpFE2",
+  "firstPool_createdAt": "2024-02-20T16:18:24Z"
+}

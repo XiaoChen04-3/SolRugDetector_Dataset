@@ -1,0 +1,22 @@
+{
+  "address": "CN9by3wPnoxddmHHSMAiWwypPke2ZCTkjYZ5nDqkPUMP",
+  "name": "American Cannabis Society Token",
+  "symbol": "ACST",
+  "decimals": 6,
+  "holder": 8,
+  "first_mint_tx": "49t7pKJQCYMtDUX3qxUdwbAujaMbBWaY6VbF4A14VgikaqwVQAiB2brCLWJHVzVKwExh2TqXhZnfm51HTp7FDChh",
+  "first_mint_time": 1745218268,
+  "creator": "4WV8UmV1pSXLx5s71LduuharjpWBiLgUAQydiREXLTSw",
+  "create_tx": "49t7pKJQCYMtDUX3qxUdwbAujaMbBWaY6VbF4A14VgikaqwVQAiB2brCLWJHVzVKwExh2TqXhZnfm51HTp7FDChh",
+  "created_time": 1745218268,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "108493445319575",
+  "price": 3.0973131496108994e-06,
+  "market_total": 1,
+  "market_cap": 336.13528399181837,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "56dATm1jCLKUqt7P6xpZRjvjd7zHbR8RGPdZ8vRdqEKg",
+  "firstPool_createdAt": "2025-04-21T06:52:07Z"
+}

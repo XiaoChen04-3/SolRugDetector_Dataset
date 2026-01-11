@@ -1,0 +1,22 @@
+{
+  "address": "9ww4SGht8FfjYEmsPa4T93oEDtasxipoFey7kCaTpump",
+  "name": "JOE ROGAN",
+  "symbol": "ROGAN",
+  "decimals": 6,
+  "holder": 24,
+  "first_mint_tx": "Rehzi8HxYuxfnbryam2WwHWWxDnU1935vykZ7BhMAKdAD9YMzjGGDQNtUUnd4GMvnjuUzU7u1KF2nRQcNDUJDtq",
+  "first_mint_time": 1732346900,
+  "creator": "8QqptksKwdVkkr2Jo7RfMF8o3AhSjU13PQh51WMg5qx8",
+  "create_tx": "Rehzi8HxYuxfnbryam2WwHWWxDnU1935vykZ7BhMAKdAD9YMzjGGDQNtUUnd4GMvnjuUzU7u1KF2nRQcNDUJDtq",
+  "created_time": 1732346900,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "666951234669916",
+  "price": 7.610900723901457e-08,
+  "market_total": 2,
+  "market_cap": 76.10900723901457,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "FX3n9A8spYeoimFakBi9KNphYhefbEsvgJSasR6eGFna",
+  "firstPool_createdAt": "2024-11-23T07:30:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "J27UYHX5oeaG1YbUGQc8BmJySXDjNWChdGB2Pi2TMDAq",
+  "name": "PMX",
+  "symbol": "PMX",
+  "decimals": 9,
+  "holder": 5689,
+  "first_mint_tx": "48XXaGn5KwqrxntQTfXfehpJpjySBLe6BXvK5bdTo6XUBZdnQAhjwjtdfSXL8r8dqTJURvgDW8vfxaN2neSWjywe",
+  "first_mint_time": 1747332675,
+  "creator": "5qWya6UjwWnGVhdSBL3hyZ7B45jbk6Byt1hwd7ohEGXE",
+  "create_tx": "48XXaGn5KwqrxntQTfXfehpJpjySBLe6BXvK5bdTo6XUBZdnQAhjwjtdfSXL8r8dqTJURvgDW8vfxaN2neSWjywe",
+  "created_time": 1747332675,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999983316061468637",
+  "price": 0.015150622645173108,
+  "market_total": 52,
+  "market_cap": 15150371.811118819,
+  "fdv": 14611440.176700927,
+  "liquidity": 1152638.0883716866,
+  "firstPool_id": "J27UYHX5oeaG1YbUGQc8BmJySXDjNWChdGB2Pi2TMDAq",
+  "firstPool_createdAt": "2025-05-15T18:11:15Z"
+}

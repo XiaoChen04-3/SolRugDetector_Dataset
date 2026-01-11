@@ -1,0 +1,22 @@
+{
+  "address": "48k28C8nQAg4hwMu1PNVeMeoRUYdghCYHNyU2mZRpump",
+  "name": "Hound",
+  "symbol": "SNIF",
+  "decimals": 6,
+  "holder": 41,
+  "first_mint_tx": "2zCpfUSG8hxhCPhxL2omnRFtsAs7uygXALbivJxqD7EEVejkG6Kqh9iudtzJWku7HepLjsBKguiSvdQ6B3wRmmvx",
+  "first_mint_time": 1722131623,
+  "creator": "9C7tPxsX8YgSpjA8vA3pAusKMZfp3rtqUr1JJdTxGMsc",
+  "create_tx": "2zCpfUSG8hxhCPhxL2omnRFtsAs7uygXALbivJxqD7EEVejkG6Kqh9iudtzJWku7HepLjsBKguiSvdQ6B3wRmmvx",
+  "created_time": 1722131623,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "998782130546422",
+  "price": 3.640785550901595e-06,
+  "market_total": 1,
+  "market_cap": 3636.3515493921236,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "HA9RUtVx4gF6y2vTvstZ8Re8Aq25JwjCVbczdawkvw8",
+  "firstPool_createdAt": "2024-07-28T01:56:25Z"
+}

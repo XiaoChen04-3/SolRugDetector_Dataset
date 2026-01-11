@@ -1,0 +1,22 @@
+{
+  "address": "DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+  "name": "DRIFT",
+  "symbol": "DRIFT",
+  "decimals": 6,
+  "holder": 28107,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "2xN6e9Z7qT6KPAWSMNKt2WPDbeCcSDADdXqUXsh3UVfK",
+  "create_tx": "utBUmnvBAGFmWYk25Y83Xjc1gkyuEXuj6ZHnkxAeJCg6MhSX6M8d5VLQYqBhEv3HewNXQDph9pZz4HeMwECVGUT",
+  "created_time": 1714691368,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999999797855512",
+  "price": 0.48888087094446897,
+  "market_total": 58,
+  "market_cap": 488880772.14276546,
+  "fdv": 489177939.57930535,
+  "liquidity": 321579.9921026542,
+  "firstPool_id": "7gpjEGSznykiEY62tkiikX3eMH9e2FiVpgFrF9nAM1A3",
+  "firstPool_createdAt": "2024-05-14T21:54:19Z"
+}

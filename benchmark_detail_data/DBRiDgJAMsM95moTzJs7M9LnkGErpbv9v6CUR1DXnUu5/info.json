@@ -1,0 +1,22 @@
+{
+  "address": "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5",
+  "name": "deBridge",
+  "symbol": "DBR",
+  "decimals": 6,
+  "holder": 90249,
+  "first_mint_tx": "47VERsnW4nyRf76TtGHP8tbiD3kELv7fpFnWHAi4ENCxePypkKGuwkNLTwHH24PXbebDd2BnL3eDDPEFBJxVgUWk",
+  "first_mint_time": 1721836383,
+  "creator": "AVAP6WUpowZpD9td8ScqKBmyFcSZu4d5PZAhH8sF86a1",
+  "create_tx": "47VERsnW4nyRf76TtGHP8tbiD3kELv7fpFnWHAi4ENCxePypkKGuwkNLTwHH24PXbebDd2BnL3eDDPEFBJxVgUWk",
+  "created_time": 1721836383,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "9999961203078708",
+  "price": 0.03171834962125086,
+  "market_total": 37,
+  "market_cap": 317182265.63819486,
+  "fdv": 316557048.1236851,
+  "liquidity": 3631384.4141349304,
+  "firstPool_id": "3Tz1hb9FfnVQZH8uRWdQ8Y8PE6z8c7hH1F8eJXHus3ra",
+  "firstPool_createdAt": "2024-10-14T17:34:47Z"
+}

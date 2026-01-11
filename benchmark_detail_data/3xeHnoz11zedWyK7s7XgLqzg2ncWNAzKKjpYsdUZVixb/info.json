@@ -1,0 +1,22 @@
+{
+  "address": "3xeHnoz11zedWyK7s7XgLqzg2ncWNAzKKjpYsdUZVixb",
+  "name": "Minatrix",
+  "symbol": "$MINTRX",
+  "decimals": 6,
+  "holder": 11,
+  "first_mint_tx": "my8iWUGVdJJHziZqqnu4WB4m57ttFix3TUUAnPVQQorxPtByJ4ezLb6PkFMtg6qhftgMoNrWFfxYCHq5p1MH1C7",
+  "first_mint_time": 1743429987,
+  "creator": "8ujcoxRgYQifwbURts8tAed8TbzKVsiRoxGw12P3GKGC",
+  "create_tx": "my8iWUGVdJJHziZqqnu4WB4m57ttFix3TUUAnPVQQorxPtByJ4ezLb6PkFMtg6qhftgMoNrWFfxYCHq5p1MH1C7",
+  "created_time": 1743429987,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "920153832972004",
+  "price": 1.3764641e-06,
+  "market_total": 1,
+  "market_cap": 1376.4641,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "8Zfa2ED79NZ6zM8x7LRDQsRkt1AQMTMqaJARFhkZmnKf",
+  "firstPool_createdAt": "2025-03-31T14:12:25Z"
+}

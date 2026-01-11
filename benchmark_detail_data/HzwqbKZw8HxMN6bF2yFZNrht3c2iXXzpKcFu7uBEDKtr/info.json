@@ -1,0 +1,22 @@
+{
+  "address": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+  "name": "EURC",
+  "symbol": "EURC",
+  "decimals": 6,
+  "holder": 34667,
+  "first_mint_tx": "5nwKzvqUskfsasTSmDuy8qhb87EjFBsTt4U9nhnJ2Q4kMWWfuRGBAM4x3sJX3Yapj3x1zgqvtfV5c7bJWaen9WTU",
+  "first_mint_time": 1744397281,
+  "creator": "Hdh5hGZ6gZWpNioJTN8VW6ty92QiZGEpebKQewUJhNob",
+  "create_tx": "5P38EZDms4M5FB6tJRDhSU1J1Nb2P6Txgu3qKwsn3U5Wrv3rHQ2ZG3C2Vnv6hYUqtMQ2fvRxkEytgwnNN6fQC8Qv",
+  "created_time": 1700591566,
+  "mint_authority": "Hy9168u7b2Toujh8SJKtKK8DWbyaBbXPzxm337R4o4XY",
+  "freeze_authority": "6FF2CPcL6fat16QVJH6W27DeBcX7TSqbwY3a5wtyVJLC",
+  "supply": "70020181495296",
+  "price": 1.1612268979305556,
+  "market_total": 67,
+  "market_cap": 81309318.15031707,
+  "fdv": 81364891.40070988,
+  "liquidity": 991393.9070758597,
+  "firstPool_id": "5x91Aaegvx1JmW7g8gDfWqwb6kPF7CdNunqNoYCdLjk1",
+  "firstPool_createdAt": "2023-12-15T21:32:07Z"
+}

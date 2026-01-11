@@ -1,0 +1,22 @@
+{
+  "address": "DuLieXvezDcJe6Yyuvi8Y8Pt9oBExknBFuiuDJJrpump",
+  "name": "JusticeForChubbs",
+  "symbol": "JFC",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "5PxZd6BdD19AE4sEiZ5MqZwpNt2yBUXvUiNeEDWB5NiXqb3LVwDWRWpi9zHzfQtpjdfdbRcxz6VqQqJzPqm7GwQ2",
+  "first_mint_time": 1736709260,
+  "creator": "DfExcwUCaRBXAgEMymh7E7Mu2Zpvfpt9uSWEAMUnXCBx",
+  "create_tx": "5PxZd6BdD19AE4sEiZ5MqZwpNt2yBUXvUiNeEDWB5NiXqb3LVwDWRWpi9zHzfQtpjdfdbRcxz6VqQqJzPqm7GwQ2",
+  "created_time": 1736709260,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "999978917102636",
+  "price": 5.294539218907114e-06,
+  "market_total": 1,
+  "market_cap": 5294.539218907114,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "DuLieXvezDcJe6Yyuvi8Y8Pt9oBExknBFuiuDJJrpump",
+  "firstPool_createdAt": "2025-01-12T19:14:20Z"
+}

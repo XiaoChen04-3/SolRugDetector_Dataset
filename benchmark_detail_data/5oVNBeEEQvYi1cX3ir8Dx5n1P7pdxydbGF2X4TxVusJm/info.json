@@ -1,0 +1,22 @@
+{
+  "address": "5oVNBeEEQvYi1cX3ir8Dx5n1P7pdxydbGF2X4TxVusJm",
+  "name": "Infinity",
+  "symbol": "INF",
+  "decimals": 9,
+  "holder": 43502,
+  "first_mint_tx": "3rCfu2iNSziZjc9L1EfbYi7Sxyq6jHsjPMmXSxw2a4bEUqqUd6x6WmAHetW4dnC1LxPxQPy2i3TXX3KvyQ4MvjTS",
+  "first_mint_time": 1721182318,
+  "creator": null,
+  "create_tx": null,
+  "created_time": null,
+  "mint_authority": "AYhux5gJzCoeoc1PoJ1VxwPDe22RwcvpHviLDD1oCGvW",
+  "freeze_authority": null,
+  "supply": "1352153441549109",
+  "price": 263.4697764690302,
+  "market_total": 101,
+  "market_cap": 356169369.2255289,
+  "fdv": 355433717.39345354,
+  "liquidity": 355433717.39345354,
+  "firstPool_id": "4D5HirrrbwvjJbiYfoegyPLhWnxWU3inFhzKLZdpsDNz",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

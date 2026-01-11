@@ -1,0 +1,22 @@
+{
+  "address": "2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "name": "Pudgy Penguins",
+  "symbol": "PENGU",
+  "decimals": 6,
+  "holder": 543968,
+  "first_mint_tx": "5mSLwwmFe7rmREBvhp4YR8B5hveTHQ6NhRkJrcY5ZUVmXeMC8rdsHRRkxj8s4EG6NGYJ1PTYL2ssRuQ28V2gsBKo",
+  "first_mint_time": 1732922104,
+  "creator": "GziA3ZgkmnUcK9vuscnDpzLTcpHTSnmyQ6JwPKP5oSkR",
+  "create_tx": "T7Pho4QA6LgTD2ziKmcGCeGKZYuYitDhEyoVdAi1r97P4PH4UYFiveTUtqaGXLSA4BiPTQfDLXjUziwszYv4C5m",
+  "created_time": 1732922021,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "76723438081752886",
+  "price": 0.020661588328725704,
+  "market_total": 381,
+  "market_cap": 1585228106.9289637,
+  "fdv": 1585195932.075328,
+  "liquidity": 11438947.731154481,
+  "firstPool_id": "W57hgHMeMLV97e5svYzHQDamHoXGD9WrD8RBscqTZL8",
+  "firstPool_createdAt": "2024-12-16T12:40:16Z"
+}

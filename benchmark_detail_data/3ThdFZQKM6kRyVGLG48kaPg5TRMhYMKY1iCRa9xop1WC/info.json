@@ -1,0 +1,22 @@
+{
+  "address": "3ThdFZQKM6kRyVGLG48kaPg5TRMhYMKY1iCRa9xop1WC",
+  "name": "eUSX",
+  "symbol": "eUSX",
+  "decimals": 6,
+  "holder": 15021,
+  "first_mint_tx": "2Zz9fWFCSsYMEFDnAjCZwXEbf1qBtWGNZynpYBseey6aYDs3pdMRtiokXDX3dLNbmbAQmfTEFP9ChyqbChCgVPWh",
+  "first_mint_time": 1752770105,
+  "creator": "5RabYeYt19sor9RvExkiRvv1T9rWje5hPW7xeYXB6quQ",
+  "create_tx": "5T4g2cBcGaYQZ7cSFHCW2ZSNVrG4AWQvg3bL29MLqXfzWCXQsHsQE4BaF1WXPqrrXELdneQ98qVVwLXfoGaVMT5z",
+  "created_time": 1750776470,
+  "mint_authority": "2aHdm37djj4c21ztMRBmmo4my6RtzN5Nn58Y39rpWbRM",
+  "freeze_authority": null,
+  "supply": "88984455652194",
+  "price": 1.0050644616175808,
+  "market_total": 16,
+  "market_cap": 89431375.41813484,
+  "fdv": 90114883.8515132,
+  "liquidity": 226.84483368023896,
+  "firstPool_id": "AUr5EVRwGDsKB2EeS1V63ncjHXDNRDLVfBP47qNvPoVf",
+  "firstPool_createdAt": "2025-08-05T15:10:12Z"
+}

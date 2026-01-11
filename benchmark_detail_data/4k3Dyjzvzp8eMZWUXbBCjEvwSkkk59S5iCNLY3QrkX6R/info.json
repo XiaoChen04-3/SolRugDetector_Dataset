@@ -1,0 +1,22 @@
+{
+  "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+  "name": "Raydium",
+  "symbol": "RAY",
+  "decimals": 6,
+  "holder": 252008,
+  "first_mint_tx": null,
+  "first_mint_time": null,
+  "creator": "DZjhkGTBWow83VUnfhzXj9ggkNzBu64f5nvk5pRLeD86",
+  "create_tx": "2ct5iwTaYdZ7RuNTqbSwyQs21jYTXATNhPvrznQ8an9sdshw3Hojg1rz6GgciM3tqgeazuDZdtyx7fgukRCAPqc2",
+  "created_time": 1712522701,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "554998076214356",
+  "price": 1.7881398090177911,
+  "market_total": 431,
+  "market_cap": 992414168.3643388,
+  "fdv": 992879300.4371912,
+  "liquidity": 17868730.79090868,
+  "firstPool_id": "AWTtKpyXz71dZaJGLqR2JSGoRY7t86YRui45Ym7rv9NX",
+  "firstPool_createdAt": "2024-06-10T06:00:28.246Z"
+}

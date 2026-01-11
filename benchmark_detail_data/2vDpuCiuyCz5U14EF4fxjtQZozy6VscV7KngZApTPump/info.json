@@ -1,0 +1,22 @@
+{
+  "address": "2vDpuCiuyCz5U14EF4fxjtQZozy6VscV7KngZApTPump",
+  "name": "Odaily",
+  "symbol": "Odaily",
+  "decimals": 6,
+  "holder": 1,
+  "first_mint_tx": "5g8NRD1aycuCkW96Q38XqR9o74wWnMubKMgt23PSbQyzhFiPjUoeqDrcb3qXnrpxscmxdEK51RW8uUaseAhyWRq7",
+  "first_mint_time": 1745232217,
+  "creator": "4WV8UmV1pSXLx5s71LduuharjpWBiLgUAQydiREXLTSw",
+  "create_tx": "5g8NRD1aycuCkW96Q38XqR9o74wWnMubKMgt23PSbQyzhFiPjUoeqDrcb3qXnrpxscmxdEK51RW8uUaseAhyWRq7",
+  "created_time": 1745232217,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "160735921410",
+  "price": 0.0016154869161652285,
+  "market_total": 1,
+  "market_cap": 259.66677799561745,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "H9whH76F9Tk8MJoAcVsifASetcrJdcHakRbFMNvzRNeq",
+  "firstPool_createdAt": "2025-04-21T10:44:40Z"
+}

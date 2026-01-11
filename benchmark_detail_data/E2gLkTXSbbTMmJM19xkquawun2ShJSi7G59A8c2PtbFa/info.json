@@ -1,0 +1,22 @@
+{
+  "address": "E2gLkTXSbbTMmJM19xkquawun2ShJSi7G59A8c2PtbFa",
+  "name": "WEED Token",
+  "symbol": "WEED",
+  "decimals": 6,
+  "holder": 13641,
+  "first_mint_tx": "2cQEVHQoRD7JGvZ9UpbAiAJBBheQee8CzQ2UH4G2ZRvP8N43yquGZgnEFojxU9FQbTDggomcG7BNAgNagnfXCG4i",
+  "first_mint_time": 1758585436,
+  "creator": "88KR6btH3VNturtUEETX1SAgrs6fpnwYUdatXYow9acv",
+  "create_tx": "45tNyaqxhNL4BNPNQsdyJtxNR2H9CtKfp1Cp3ahuRnwBGmdYSUAhqXvLnJRmLZ9cFyZehq1b1pw4tHFxZ2hEF2f1",
+  "created_time": 1758584888,
+  "mint_authority": "EoBoa35JPnkeHWJGLkWMf1LWFCy9icuQTa8yA34Ghf3J",
+  "freeze_authority": null,
+  "supply": "117624541043350",
+  "price": 0.059565365889003734,
+  "market_total": 84,
+  "market_cap": 2186.406320321771,
+  "fdv": 6841166.385023944,
+  "liquidity": 220169.03019877113,
+  "firstPool_id": "LbA5XBytCboXY4xESYdXhnh4UTVNMcp5jcjGAEDNVJc",
+  "firstPool_createdAt": "2025-09-30T01:04:43Z"
+}

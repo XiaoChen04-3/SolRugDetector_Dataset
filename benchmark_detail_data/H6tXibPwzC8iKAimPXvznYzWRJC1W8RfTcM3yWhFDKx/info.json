@@ -1,0 +1,22 @@
+{
+  "address": "H6tXibPwzC8iKAimPXvznYzWRJC1W8RfTcM3yWhFDKx",
+  "name": "Unicorn Fart Dust",
+  "symbol": "UFD",
+  "decimals": 6,
+  "holder": 8,
+  "first_mint_tx": "38qQhFouR9L8KCGA1Gq47fw1aXB2Fzg3M3PYgU5MKRJhoTXjLciHXFgTnSQmJjcdmqtWTpNhZ4J2FyBjePB9wEv1",
+  "first_mint_time": 1737101160,
+  "creator": "DWiocR2bgtMMcijVLCbigTaEGvFktorCaNUhh7jyoGKP",
+  "create_tx": "3zZwaWv3q36kV2nX2mpRRGEXBRrfvbqUF4kr9uwpcAtLESkfh9aXVYza6GaLdvY22fa4cCfnc5dSbREpWE57Sqb6",
+  "created_time": 1737101158,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "950202868313301",
+  "price": 1.7466780343242085e-08,
+  "market_total": 2,
+  "market_cap": 17.46670907028283,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "bo1uVYz7d5pR67mdMnsXb26zecKH7ZNAndtouEpHHzk",
+  "firstPool_createdAt": "2025-01-17T08:08:52Z"
+}

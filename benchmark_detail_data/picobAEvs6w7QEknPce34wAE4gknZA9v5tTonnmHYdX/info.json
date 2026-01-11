@@ -1,0 +1,22 @@
+{
+  "address": "picobAEvs6w7QEknPce34wAE4gknZA9v5tTonnmHYdX",
+  "name": "picoSOL",
+  "symbol": "picoSOL",
+  "decimals": 9,
+  "holder": 3960,
+  "first_mint_tx": "5i9sPSPNYv5Zi5es4qR1HtvSBKxNvPjEfMpbMUp75dQCCeqXNximLUeWwVTX3isi4tU7mL9d9yMw9GFzQqp1fdd5",
+  "first_mint_time": 1721351445,
+  "creator": "Hm2S3WfiEbBwuQoSwWVGg1ttSWQuNNqPPmiRy9t1pCov",
+  "create_tx": "LBSiNvTDMo4rhG4dEC735nj95rypez1hFbgXnkeTTWhJc5V71Zqanaz3EcWG8dLAtrXxQaFV8bBY7vgFjRy7H9B",
+  "created_time": 1710377069,
+  "mint_authority": "4At8nQXanWgRvjbrVXmxMBBdfz39txWVm4SiXEoP1kGh",
+  "freeze_authority": null,
+  "supply": "119973198239680",
+  "price": 222.14202560940967,
+  "market_total": 7,
+  "market_cap": 26665964.12302662,
+  "fdv": 26677749.66034984,
+  "liquidity": 26677749.66034984,
+  "firstPool_id": "8Dv3hNYcEWEaa4qVx9BTN1Wfvtha1z8cWDUXb7KVACVe",
+  "firstPool_createdAt": "2024-05-28T08:02:59.448Z"
+}

@@ -1,0 +1,22 @@
+{
+  "address": "AEeBJrquvgjuZhEJss5V3M3UsBwQMXdwYsYzzTQqpump",
+  "name": "TELEGRAM",
+  "symbol": "TELEGRAM",
+  "decimals": 6,
+  "holder": 3,
+  "first_mint_tx": "2CWcwqRsAH5F4TDt3d1VtYTFzYmBdHUFbi27vV6Nyh8EdWGFPi9tEYmirW6U1fjqwELt4pjbjqM17aeDEWWQZRQa",
+  "first_mint_time": 1745226119,
+  "creator": "6fkkfBhSxqFHfKcMR5vRwK7wn7WJ68xy5y39GshSvwQg",
+  "create_tx": "2CWcwqRsAH5F4TDt3d1VtYTFzYmBdHUFbi27vV6Nyh8EdWGFPi9tEYmirW6U1fjqwELt4pjbjqM17aeDEWWQZRQa",
+  "created_time": 1745226119,
+  "mint_authority": null,
+  "freeze_authority": null,
+  "supply": "171434535613",
+  "price": 2.0257851557037196e-08,
+  "market_total": 1,
+  "market_cap": 0.0034728953741977606,
+  "fdv": null,
+  "liquidity": null,
+  "firstPool_id": "67R28faFpTSqFcrmEk4YeYU8B359ghMi43Mf4ECziFQn",
+  "firstPool_createdAt": "2025-04-21T09:03:09Z"
+}
