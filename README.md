@@ -1,6 +1,6 @@
 # SolRugDetector_Dataset
 
-Official dataset for the paper: **"SolRugDetector: Dissecting Rug Pull Scams on Solana"**.
+Official dataset for the paper: **"SolRugDetector: Investigating Rug Pulls on Solana"**.
 
 ## 📌 Introduction
 
